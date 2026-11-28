@@ -13,6 +13,7 @@
                   "id": "4B007000450074004C00540044003000640073006C004F00390063002B0033004C00460076003200440051003D003D00",
                   "date": "2025-09-20T09:00:00Z",
                   "venue": "valdebebas",
+                  "video": "https://youtu.be/hnspnJ7Qous",
                   "home": {
                     "slug": "realmadrid",
                     "score": 132
@@ -32,6 +33,7 @@
                   "id": "6600460036004F006D006F00640044006C00500037006E0055004D005A0064004100790069005800590077003D003D00",
                   "date": "2025-09-28T09:30:00Z",
                   "venue": "antela",
+                  "video": "https://youtu.be/aFzknxnw43o",
                   "home": {
                     "slug": "alcobendas",
                     "score": 84
@@ -51,6 +53,7 @@
                   "id": "4C002B00790062003400510068004600730031004E00440033006C00630053007300740061003700540051003D003D00",
                   "date": "2025-10-05T16:15:00Z",
                   "venue": "triangulo-oro",
+                  "video": "https://youtu.be/SALk6vzg5mk",
                   "home": {
                     "slug": "patrocinio",
                     "score": 84
@@ -70,6 +73,7 @@
                   "id": "570039003700420062004C00340065004B0031006300500072003300530068003100470053003600590051003D003D00",
                   "date": "2025-10-18T17:00:00Z",
                   "venue": "antela",
+                  "video": "https://youtu.be/sfdMjKufGTo",
                   "home": {
                     "slug": "alcobendas",
                     "score": 60
@@ -89,6 +93,7 @@
                   "id": "37004B00360032006E0054005700340058004B00450068005000700064005A00330070006F006700330041003D003D00",
                   "date": "2025-10-26T11:00:00Z",
                   "venue": "arroyo",
+                  "video": "https://youtu.be/X2FDQsrYkyc",
                   "home": {
                     "slug": "fuenlabrada",
                     "score": 86
@@ -108,6 +113,7 @@
                   "id": "5A0046004900340062006B003900500052005500490066007A0071002F0036007A0059006E003900460077003D003D00",
                   "date": "2025-11-09T17:00:00Z",
                   "venue": "antela",
+                  "video": "https://youtu.be/pLz7bA03PwQ",
                   "home": {
                     "slug": "alcobendas",
                     "score": 71
@@ -127,6 +133,7 @@
                   "id": "6A0061006C0073004300680058004A004C0062006A006C003900430053007A003800790062007200750051003D003D00",
                   "date": "2025-11-16T14:30:00Z",
                   "venue": "ceip-san-jose",
+                  "video": "https://youtu.be/pMm3kJcVirs",
                   "home": {
                     "slug": "rozas",
                     "score": 62
@@ -146,6 +153,7 @@
                   "id": "4B004A006E00310057006B006E003400330038002B0038006800510037007A003400450055006400320051003D003D00",
                   "date": "2025-11-30T10:30:00Z",
                   "venue": "magariños",
+                  "video": "https://youtu.be/wnIlTg-M_7A",
                   "home": {
                     "slug": "estudiantes",
                     "score": 103
@@ -184,6 +192,7 @@
                   "id": "32004200430079004D0046006100720077006A00420051003700370075006B00420054004C0052004B0077003D003D00",
                   "date": "2025-12-14T17:00:00Z",
                   "venue": "antela",
+                  "video": "https://youtu.be/uxgLujPrkt0",
                   "home": {
                     "slug": "alcobendas",
                     "score": 51
@@ -195,6 +204,51 @@
                   "downloaded": true
                 }
               ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "playoffs",
+      "rounds": [
+        {
+          "id": "j01",
+          "games": [
+            {
+              "id": "54007A007800300057004E004F006B00530050005300420033006700790078006E00470068007500650041003D003D00",
+              "date": "2026-04-19T16:30:00Z",
+              "venue": "diaz-miguel",
+              "video": "https://youtu.be/rFkqu-vmDsg",
+              "home": {
+                "slug": "zentro",
+                "score": 101
+              },
+              "away": {
+                "slug": "alcobendas",
+                "score": 46
+              },
+              "downloaded": true
+            }
+          ]
+        },
+        {
+          "id": "j02",
+          "games": [
+            {
+              "id": "340032006F005200640032004E00610054007A002F006B00670044002B00450063005A007A004800530051003D003D00",
+              "date": "2026-04-25T11:15:00Z",
+              "venue": "antela",
+              "video": "https://youtu.be/vsUpa_ruBD8",
+              "home": {
+                "slug": "alcobendas",
+                "score": 68
+              },
+              "away": {
+                "slug": "zentro",
+                "score": 105
+              },
+              "downloaded": true
             }
           ]
         }
@@ -248,6 +302,7 @@
               "id": "640076002F0067003200740053005A00580044004300650038005800330057007800610044003700300051003D003D00",
               "date": "2026-05-24T09:15:00Z",
               "venue": "antela",
+              "video": "https://youtu.be/f7yVj_eW8xI",
               "home": {
                 "slug": "alcobendas",
                 "score": 68
@@ -267,6 +322,7 @@
               "id": "6300590075003000460077005600620063004C0055006C005000540075006A00390036005A007900640067003D003D00",
               "date": "2026-05-31T16:00:00Z",
               "venue": "antela",
+              "video": "https://youtu.be/D1Pi5W__kZI",
               "home": {
                 "slug": "alcobendas",
                 "score": 75
@@ -286,6 +342,7 @@
               "id": "33003600780072006B006F007700640054003800550036003100330074004E007000610073004800620051003D003D00",
               "date": "2026-05-14T18:30:00Z",
               "venue": "antela",
+              "video": "https://youtu.be/MQDhN5svKF4",
               "home": {
                 "slug": "alcobendas",
                 "score": 79
@@ -305,6 +362,7 @@
               "id": "3200330031007600410050004600710042007600650049005400580072004A006600510062006C00450067003D003D00",
               "date": "2026-05-27T18:30:00Z",
               "venue": "circular",
+              "video": "https://youtu.be/yFW3dLNGHVE",
               "home": {
                 "slug": "distritokdtantiguo",
                 "score": 96
@@ -312,49 +370,6 @@
               "away": {
                 "slug": "alcobendas",
                 "score": 101
-              },
-              "downloaded": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "playoffs",
-      "rounds": [
-        {
-          "id": "j01",
-          "games": [
-            {
-              "id": "54007A007800300057004E004F006B00530050005300420033006700790078006E00470068007500650041003D003D00",
-              "date": "2026-04-19T16:30:00Z",
-              "venue": "diaz-miguel",
-              "home": {
-                "slug": "zentro",
-                "score": 101
-              },
-              "away": {
-                "slug": "alcobendas",
-                "score": 46
-              },
-              "downloaded": true
-            }
-          ]
-        },
-        {
-          "id": "j02",
-          "games": [
-            {
-              "id": "340032006F005200640032004E00610054007A002F006B00670044002B00450063005A007A004800530051003D003D00",
-              "date": "2026-04-25T11:15:00Z",
-              "venue": "antela",
-              "home": {
-                "slug": "alcobendas",
-                "score": 68
-              },
-              "away": {
-                "slug": "zentro",
-                "score": 105
               },
               "downloaded": true
             }

@@ -1,0 +1,5932 @@
+{
+  "slug": "s67-kdt-oro-f1-g2-j09-laso-alcobendas",
+  "venue": "retamar",
+  "id": "4F005A00780056006D0051006100310072004500360056003900340035006B003400540044006E00740067003D003D00",
+  "date": "2026-11-29T09:00:00Z",
+  "category": "Cadete Masculino LIGA AHORRAMAS",
+  "home": {
+    "slug": "laso",
+    "score": 87,
+    "quarterScores": [
+      24,
+      18,
+      24,
+      21
+    ],
+    "players": [
+      {
+        "jersey": "1",
+        "msPlayed": 0,
+        "starter": false,
+        "freeThrows": {
+          "made": 0,
+          "attempted": 0
+        },
+        "twoPointers": {
+          "made": 0,
+          "attempted": 0
+        },
+        "threePointers": {
+          "made": 0,
+          "attempted": 0
+        },
+        "rebounds": {
+          "defensive": 0,
+          "offensive": 0
+        },
+        "assists": 0,
+        "turnovers": 0,
+        "steals": 0,
+        "blocks": {
+          "made": 0,
+          "received": 0
+        },
+        "fouls": {
+          "committed": 0,
+          "received": 0
+        },
+        "plusMinus": 0,
+        "efficiency": 0
+      },
+      {
+        "jersey": "30",
+        "msPlayed": 1373654,
+        "starter": true,
+        "freeThrows": {
+          "made": 0,
+          "attempted": 0
+        },
+        "twoPointers": {
+          "made": 1,
+          "attempted": 3
+        },
+        "threePointers": {
+          "made": 0,
+          "attempted": 1
+        },
+        "rebounds": {
+          "defensive": 1,
+          "offensive": 0
+        },
+        "assists": 7,
+        "turnovers": 1,
+        "steals": 6,
+        "blocks": {
+          "made": 0,
+          "received": 0
+        },
+        "fouls": {
+          "committed": 4,
+          "received": 0
+        },
+        "plusMinus": 12,
+        "efficiency": 8
+      },
+      {
+        "jersey": "50",
+        "msPlayed": 1356644,
+        "starter": false,
+        "freeThrows": {
+          "made": 3,
+          "attempted": 4
+        },
+        "twoPointers": {
+          "made": 4,
+          "attempted": 7
+        },
+        "threePointers": {
+          "made": 0,
+          "attempted": 3
+        },
+        "rebounds": {
+          "defensive": 2,
+          "offensive": 1
+        },
+        "assists": 3,
+        "turnovers": 4,
+        "steals": 7,
+        "blocks": {
+          "made": 0,
+          "received": 1
+        },
+        "fouls": {
+          "committed": 1,
+          "received": 2
+        },
+        "plusMinus": 8,
+        "efficiency": 13
+      },
+      {
+        "jersey": "54",
+        "msPlayed": 243141,
+        "starter": false,
+        "freeThrows": {
+          "made": 0,
+          "attempted": 0
+        },
+        "twoPointers": {
+          "made": 0,
+          "attempted": 0
+        },
+        "threePointers": {
+          "made": 0,
+          "attempted": 1
+        },
+        "rebounds": {
+          "defensive": 0,
+          "offensive": 0
+        },
+        "assists": 0,
+        "turnovers": 0,
+        "steals": 0,
+        "blocks": {
+          "made": 0,
+          "received": 0
+        },
+        "fouls": {
+          "committed": 0,
+          "received": 0
+        },
+        "plusMinus": -1,
+        "efficiency": -1
+      },
+      {
+        "jersey": "55",
+        "msPlayed": 709751,
+        "starter": false,
+        "freeThrows": {
+          "made": 0,
+          "attempted": 0
+        },
+        "twoPointers": {
+          "made": 0,
+          "attempted": 0
+        },
+        "threePointers": {
+          "made": 0,
+          "attempted": 1
+        },
+        "rebounds": {
+          "defensive": 0,
+          "offensive": 0
+        },
+        "assists": 0,
+        "turnovers": 4,
+        "steals": 0,
+        "blocks": {
+          "made": 0,
+          "received": 0
+        },
+        "fouls": {
+          "committed": 2,
+          "received": 0
+        },
+        "plusMinus": 4,
+        "efficiency": -7
+      },
+      {
+        "jersey": "57",
+        "msPlayed": 869918,
+        "starter": false,
+        "freeThrows": {
+          "made": 2,
+          "attempted": 2
+        },
+        "twoPointers": {
+          "made": 1,
+          "attempted": 2
+        },
+        "threePointers": {
+          "made": 3,
+          "attempted": 4
+        },
+        "rebounds": {
+          "defensive": 1,
+          "offensive": 2
+        },
+        "assists": 0,
+        "turnovers": 1,
+        "steals": 1,
+        "blocks": {
+          "made": 0,
+          "received": 1
+        },
+        "fouls": {
+          "committed": 0,
+          "received": 1
+        },
+        "plusMinus": 5,
+        "efficiency": 14
+      },
+      {
+        "jersey": "58",
+        "msPlayed": 1861717,
+        "starter": true,
+        "freeThrows": {
+          "made": 6,
+          "attempted": 8
+        },
+        "twoPointers": {
+          "made": 9,
+          "attempted": 12
+        },
+        "threePointers": {
+          "made": 0,
+          "attempted": 0
+        },
+        "rebounds": {
+          "defensive": 10,
+          "offensive": 1
+        },
+        "assists": 3,
+        "turnovers": 6,
+        "steals": 0,
+        "blocks": {
+          "made": 1,
+          "received": 0
+        },
+        "fouls": {
+          "committed": 2,
+          "received": 6
+        },
+        "plusMinus": 22,
+        "efficiency": 32
+      },
+      {
+        "jersey": "73",
+        "msPlayed": 1163704,
+        "starter": true,
+        "freeThrows": {
+          "made": 2,
+          "attempted": 2
+        },
+        "twoPointers": {
+          "made": 2,
+          "attempted": 3
+        },
+        "threePointers": {
+          "made": 1,
+          "attempted": 1
+        },
+        "rebounds": {
+          "defensive": 2,
+          "offensive": 1
+        },
+        "assists": 4,
+        "turnovers": 5,
+        "steals": 5,
+        "blocks": {
+          "made": 0,
+          "received": 0
+        },
+        "fouls": {
+          "committed": 1,
+          "received": 2
+        },
+        "plusMinus": 15,
+        "efficiency": 16
+      },
+      {
+        "jersey": "74",
+        "msPlayed": 1543221,
+        "starter": true,
+        "freeThrows": {
+          "made": 0,
+          "attempted": 2
+        },
+        "twoPointers": {
+          "made": 4,
+          "attempted": 4
+        },
+        "threePointers": {
+          "made": 1,
+          "attempted": 4
+        },
+        "rebounds": {
+          "defensive": 4,
+          "offensive": 0
+        },
+        "assists": 0,
+        "turnovers": 2,
+        "steals": 0,
+        "blocks": {
+          "made": 0,
+          "received": 0
+        },
+        "fouls": {
+          "committed": 1,
+          "received": 1
+        },
+        "plusMinus": 15,
+        "efficiency": 8
+      },
+      {
+        "jersey": "75",
+        "msPlayed": 1479846,
+        "starter": true,
+        "freeThrows": {
+          "made": 0,
+          "attempted": 0
+        },
+        "twoPointers": {
+          "made": 3,
+          "attempted": 6
+        },
+        "threePointers": {
+          "made": 2,
+          "attempted": 5
+        },
+        "rebounds": {
+          "defensive": 2,
+          "offensive": 1
+        },
+        "assists": 1,
+        "turnovers": 2,
+        "steals": 2,
+        "blocks": {
+          "made": 1,
+          "received": 0
+        },
+        "fouls": {
+          "committed": 1,
+          "received": 0
+        },
+        "plusMinus": 15,
+        "efficiency": 10
+      },
+      {
+        "jersey": "76",
+        "msPlayed": 682339,
+        "starter": false,
+        "freeThrows": {
+          "made": 0,
+          "attempted": 0
+        },
+        "twoPointers": {
+          "made": 1,
+          "attempted": 3
+        },
+        "threePointers": {
+          "made": 0,
+          "attempted": 0
+        },
+        "rebounds": {
+          "defensive": 1,
+          "offensive": 3
+        },
+        "assists": 0,
+        "turnovers": 1,
+        "steals": 0,
+        "blocks": {
+          "made": 1,
+          "received": 0
+        },
+        "fouls": {
+          "committed": 2,
+          "received": 0
+        },
+        "plusMinus": 2,
+        "efficiency": 2
+      },
+      {
+        "jersey": "77",
+        "msPlayed": 716065,
+        "starter": false,
+        "freeThrows": {
+          "made": 0,
+          "attempted": 0
+        },
+        "twoPointers": {
+          "made": 0,
+          "attempted": 0
+        },
+        "threePointers": {
+          "made": 1,
+          "attempted": 3
+        },
+        "rebounds": {
+          "defensive": 1,
+          "offensive": 0
+        },
+        "assists": 0,
+        "turnovers": 1,
+        "steals": 0,
+        "blocks": {
+          "made": 0,
+          "received": 0
+        },
+        "fouls": {
+          "committed": 1,
+          "received": 0
+        },
+        "plusMinus": 3,
+        "efficiency": 0
+      }
+    ],
+    "timelyScores": [
+      {
+        "time": 0,
+        "score": 0,
+        "jersey": null
+      },
+      {
+        "time": 32300,
+        "score": 3,
+        "jersey": "74"
+      },
+      {
+        "time": 102500,
+        "score": 5,
+        "jersey": "75"
+      },
+      {
+        "time": 121500,
+        "score": 7,
+        "jersey": "58"
+      },
+      {
+        "time": 172700,
+        "score": 8,
+        "jersey": "73"
+      },
+      {
+        "time": 172700,
+        "score": 9,
+        "jersey": "73"
+      },
+      {
+        "time": 211800,
+        "score": 11,
+        "jersey": "58"
+      },
+      {
+        "time": 308000,
+        "score": 13,
+        "jersey": "74"
+      },
+      {
+        "time": 400200,
+        "score": 14,
+        "jersey": "58"
+      },
+      {
+        "time": 400200,
+        "score": 15,
+        "jersey": "58"
+      },
+      {
+        "time": 446300,
+        "score": 17,
+        "jersey": "76"
+      },
+      {
+        "time": 465300,
+        "score": 18,
+        "jersey": "50"
+      },
+      {
+        "time": 510300,
+        "score": 19,
+        "jersey": "50"
+      },
+      {
+        "time": 510300,
+        "score": 20,
+        "jersey": "50"
+      },
+      {
+        "time": 547700,
+        "score": 22,
+        "jersey": "58"
+      },
+      {
+        "time": 568100,
+        "score": 24,
+        "jersey": "58"
+      },
+      {
+        "time": 727600,
+        "score": 26,
+        "jersey": "75"
+      },
+      {
+        "time": 762300,
+        "score": 29,
+        "jersey": "75"
+      },
+      {
+        "time": 815800,
+        "score": 30,
+        "jersey": "58"
+      },
+      {
+        "time": 815800,
+        "score": 31,
+        "jersey": "58"
+      },
+      {
+        "time": 842900,
+        "score": 33,
+        "jersey": "50"
+      },
+      {
+        "time": 926200,
+        "score": 35,
+        "jersey": "50"
+      },
+      {
+        "time": 955300,
+        "score": 37,
+        "jersey": "73"
+      },
+      {
+        "time": 1015500,
+        "score": 38,
+        "jersey": "57"
+      },
+      {
+        "time": 1015500,
+        "score": 39,
+        "jersey": "57"
+      },
+      {
+        "time": 1081700,
+        "score": 41,
+        "jersey": "58"
+      },
+      {
+        "time": 1113900,
+        "score": 42,
+        "jersey": "58"
+      },
+      {
+        "time": 1241400,
+        "score": 43,
+        "jersey": "58"
+      },
+      {
+        "time": 1268400,
+        "score": 45,
+        "jersey": "58"
+      },
+      {
+        "time": 1339000,
+        "score": 47,
+        "jersey": "74"
+      },
+      {
+        "time": 1410300,
+        "score": 49,
+        "jersey": "58"
+      },
+      {
+        "time": 1460500,
+        "score": 52,
+        "jersey": "73"
+      },
+      {
+        "time": 1484600,
+        "score": 54,
+        "jersey": "30"
+      },
+      {
+        "time": 1530900,
+        "score": 56,
+        "jersey": "58"
+      },
+      {
+        "time": 1562100,
+        "score": 59,
+        "jersey": "75"
+      },
+      {
+        "time": 1591100,
+        "score": 61,
+        "jersey": "74"
+      },
+      {
+        "time": 1606200,
+        "score": 63,
+        "jersey": "73"
+      },
+      {
+        "time": 1773000,
+        "score": 66,
+        "jersey": "57"
+      },
+      {
+        "time": 1809300,
+        "score": 69,
+        "jersey": "57"
+      },
+      {
+        "time": 1859500,
+        "score": 71,
+        "jersey": "57"
+      },
+      {
+        "time": 1945000,
+        "score": 74,
+        "jersey": "57"
+      },
+      {
+        "time": 1969100,
+        "score": 76,
+        "jersey": "74"
+      },
+      {
+        "time": 2105500,
+        "score": 78,
+        "jersey": "50"
+      },
+      {
+        "time": 2159800,
+        "score": 80,
+        "jersey": "58"
+      },
+      {
+        "time": 2185900,
+        "score": 82,
+        "jersey": "50"
+      },
+      {
+        "time": 2239100,
+        "score": 85,
+        "jersey": "77"
+      },
+      {
+        "time": 2374300,
+        "score": 87,
+        "jersey": "75"
+      }
+    ]
+  },
+  "away": {
+    "slug": "alcobendas",
+    "score": 67,
+    "quarterScores": [
+      16,
+      10,
+      19,
+      22
+    ],
+    "players": [
+      {
+        "jersey": "3",
+        "msPlayed": 887169,
+        "starter": false,
+        "freeThrows": {
+          "made": 0,
+          "attempted": 0
+        },
+        "twoPointers": {
+          "made": 0,
+          "attempted": 1
+        },
+        "threePointers": {
+          "made": 1,
+          "attempted": 3
+        },
+        "rebounds": {
+          "defensive": 2,
+          "offensive": 0
+        },
+        "assists": 1,
+        "turnovers": 3,
+        "steals": 1,
+        "blocks": {
+          "made": 0,
+          "received": 0
+        },
+        "fouls": {
+          "committed": 0,
+          "received": 1
+        },
+        "plusMinus": -5,
+        "efficiency": 2
+      },
+      {
+        "jersey": "4",
+        "msPlayed": 1237111,
+        "starter": true,
+        "freeThrows": {
+          "made": 0,
+          "attempted": 1
+        },
+        "twoPointers": {
+          "made": 5,
+          "attempted": 6
+        },
+        "threePointers": {
+          "made": 1,
+          "attempted": 3
+        },
+        "rebounds": {
+          "defensive": 2,
+          "offensive": 1
+        },
+        "assists": 0,
+        "turnovers": 1,
+        "steals": 1,
+        "blocks": {
+          "made": 0,
+          "received": 0
+        },
+        "fouls": {
+          "committed": 1,
+          "received": 1
+        },
+        "plusMinus": -8,
+        "efficiency": 12
+      },
+      {
+        "jersey": "9",
+        "msPlayed": 1223818,
+        "starter": true,
+        "freeThrows": {
+          "made": 1,
+          "attempted": 2
+        },
+        "twoPointers": {
+          "made": 0,
+          "attempted": 3
+        },
+        "threePointers": {
+          "made": 0,
+          "attempted": 2
+        },
+        "rebounds": {
+          "defensive": 2,
+          "offensive": 3
+        },
+        "assists": 1,
+        "turnovers": 6,
+        "steals": 1,
+        "blocks": {
+          "made": 0,
+          "received": 1
+        },
+        "fouls": {
+          "committed": 3,
+          "received": 2
+        },
+        "plusMinus": -5,
+        "efficiency": -6
+      },
+      {
+        "jersey": "14",
+        "msPlayed": 1248801,
+        "starter": false,
+        "freeThrows": {
+          "made": 1,
+          "attempted": 2
+        },
+        "twoPointers": {
+          "made": 3,
+          "attempted": 10
+        },
+        "threePointers": {
+          "made": 0,
+          "attempted": 0
+        },
+        "rebounds": {
+          "defensive": 4,
+          "offensive": 3
+        },
+        "assists": 1,
+        "turnovers": 1,
+        "steals": 0,
+        "blocks": {
+          "made": 2,
+          "received": 0
+        },
+        "fouls": {
+          "committed": 2,
+          "received": 2
+        },
+        "plusMinus": -7,
+        "efficiency": 8
+      },
+      {
+        "jersey": "15",
+        "msPlayed": 1259626,
+        "starter": false,
+        "freeThrows": {
+          "made": 0,
+          "attempted": 2
+        },
+        "twoPointers": {
+          "made": 2,
+          "attempted": 3
+        },
+        "threePointers": {
+          "made": 1,
+          "attempted": 2
+        },
+        "rebounds": {
+          "defensive": 1,
+          "offensive": 0
+        },
+        "assists": 0,
+        "turnovers": 5,
+        "steals": 3,
+        "blocks": {
+          "made": 0,
+          "received": 0
+        },
+        "fouls": {
+          "committed": 2,
+          "received": 3
+        },
+        "plusMinus": -15,
+        "efficiency": 3
+      },
+      {
+        "jersey": "20",
+        "msPlayed": 1083773,
+        "starter": false,
+        "freeThrows": {
+          "made": 0,
+          "attempted": 0
+        },
+        "twoPointers": {
+          "made": 0,
+          "attempted": 1
+        },
+        "threePointers": {
+          "made": 0,
+          "attempted": 0
+        },
+        "rebounds": {
+          "defensive": 3,
+          "offensive": 1
+        },
+        "assists": 2,
+        "turnovers": 2,
+        "steals": 0,
+        "blocks": {
+          "made": 0,
+          "received": 0
+        },
+        "fouls": {
+          "committed": 0,
+          "received": 0
+        },
+        "plusMinus": -14,
+        "efficiency": 3
+      },
+      {
+        "jersey": "27",
+        "msPlayed": 1108396,
+        "starter": false,
+        "freeThrows": {
+          "made": 0,
+          "attempted": 0
+        },
+        "twoPointers": {
+          "made": 1,
+          "attempted": 2
+        },
+        "threePointers": {
+          "made": 0,
+          "attempted": 3
+        },
+        "rebounds": {
+          "defensive": 1,
+          "offensive": 1
+        },
+        "assists": 1,
+        "turnovers": 4,
+        "steals": 1,
+        "blocks": {
+          "made": 0,
+          "received": 0
+        },
+        "fouls": {
+          "committed": 1,
+          "received": 0
+        },
+        "plusMinus": -9,
+        "efficiency": -3
+      },
+      {
+        "jersey": "34",
+        "msPlayed": 1397381,
+        "starter": true,
+        "freeThrows": {
+          "made": 0,
+          "attempted": 2
+        },
+        "twoPointers": {
+          "made": 2,
+          "attempted": 5
+        },
+        "threePointers": {
+          "made": 1,
+          "attempted": 4
+        },
+        "rebounds": {
+          "defensive": 2,
+          "offensive": 2
+        },
+        "assists": 2,
+        "turnovers": 4,
+        "steals": 0,
+        "blocks": {
+          "made": 0,
+          "received": 1
+        },
+        "fouls": {
+          "committed": 0,
+          "received": 2
+        },
+        "plusMinus": -11,
+        "efficiency": 2
+      },
+      {
+        "jersey": "47",
+        "msPlayed": 1402726,
+        "starter": true,
+        "freeThrows": {
+          "made": 2,
+          "attempted": 2
+        },
+        "twoPointers": {
+          "made": 9,
+          "attempted": 11
+        },
+        "threePointers": {
+          "made": 1,
+          "attempted": 4
+        },
+        "rebounds": {
+          "defensive": 2,
+          "offensive": 0
+        },
+        "assists": 4,
+        "turnovers": 3,
+        "steals": 7,
+        "blocks": {
+          "made": 0,
+          "received": 1
+        },
+        "fouls": {
+          "committed": 0,
+          "received": 4
+        },
+        "plusMinus": -13,
+        "efficiency": 31
+      },
+      {
+        "jersey": "73",
+        "msPlayed": 1151199,
+        "starter": true,
+        "freeThrows": {
+          "made": 0,
+          "attempted": 0
+        },
+        "twoPointers": {
+          "made": 2,
+          "attempted": 2
+        },
+        "threePointers": {
+          "made": 0,
+          "attempted": 0
+        },
+        "rebounds": {
+          "defensive": 0,
+          "offensive": 2
+        },
+        "assists": 0,
+        "turnovers": 0,
+        "steals": 0,
+        "blocks": {
+          "made": 0,
+          "received": 0
+        },
+        "fouls": {
+          "committed": 3,
+          "received": 0
+        },
+        "plusMinus": -13,
+        "efficiency": 3
+      }
+    ],
+    "timelyScores": [
+      {
+        "time": 0,
+        "score": 0,
+        "jersey": null
+      },
+      {
+        "time": 191700,
+        "score": 3,
+        "jersey": "34"
+      },
+      {
+        "time": 202800,
+        "score": 5,
+        "jersey": "47"
+      },
+      {
+        "time": 226800,
+        "score": 7,
+        "jersey": "73"
+      },
+      {
+        "time": 334100,
+        "score": 9,
+        "jersey": "73"
+      },
+      {
+        "time": 423200,
+        "score": 11,
+        "jersey": "47"
+      },
+      {
+        "time": 423200,
+        "score": 12,
+        "jersey": "47"
+      },
+      {
+        "time": 477300,
+        "score": 14,
+        "jersey": "47"
+      },
+      {
+        "time": 524400,
+        "score": 16,
+        "jersey": "14"
+      },
+      {
+        "time": 672500,
+        "score": 18,
+        "jersey": "14"
+      },
+      {
+        "time": 810800,
+        "score": 19,
+        "jersey": "14"
+      },
+      {
+        "time": 837800,
+        "score": 21,
+        "jersey": "47"
+      },
+      {
+        "time": 837800,
+        "score": 22,
+        "jersey": "47"
+      },
+      {
+        "time": 871000,
+        "score": 24,
+        "jersey": "47"
+      },
+      {
+        "time": 940200,
+        "score": 26,
+        "jersey": "47"
+      },
+      {
+        "time": 1236400,
+        "score": 29,
+        "jersey": "47"
+      },
+      {
+        "time": 1494700,
+        "score": 31,
+        "jersey": "47"
+      },
+      {
+        "time": 1515800,
+        "score": 33,
+        "jersey": "4"
+      },
+      {
+        "time": 1547900,
+        "score": 35,
+        "jersey": "4"
+      },
+      {
+        "time": 1623200,
+        "score": 37,
+        "jersey": "47"
+      },
+      {
+        "time": 1648400,
+        "score": 39,
+        "jersey": "14"
+      },
+      {
+        "time": 1668500,
+        "score": 41,
+        "jersey": "47"
+      },
+      {
+        "time": 1773000,
+        "score": 43,
+        "jersey": "34"
+      },
+      {
+        "time": 1797700,
+        "score": 45,
+        "jersey": "34"
+      },
+      {
+        "time": 1827400,
+        "score": 46,
+        "jersey": "9"
+      },
+      {
+        "time": 1855500,
+        "score": 48,
+        "jersey": "4"
+      },
+      {
+        "time": 1881600,
+        "score": 50,
+        "jersey": "27"
+      },
+      {
+        "time": 1911800,
+        "score": 52,
+        "jersey": "4"
+      },
+      {
+        "time": 1959100,
+        "score": 54,
+        "jersey": "4"
+      },
+      {
+        "time": 2112500,
+        "score": 56,
+        "jersey": "15"
+      },
+      {
+        "time": 2224000,
+        "score": 59,
+        "jersey": "4"
+      },
+      {
+        "time": 2275200,
+        "score": 61,
+        "jersey": "15"
+      },
+      {
+        "time": 2333700,
+        "score": 64,
+        "jersey": "3"
+      },
+      {
+        "time": 2354600,
+        "score": 67,
+        "jersey": "15"
+      }
+    ]
+  },
+  "playByPlay": [
+    {
+      "id": 632,
+      "quarter": 4,
+      "clock": "00:00:00.0",
+      "type": "game-end",
+      "team": null,
+      "jersey": "-1"
+    },
+    {
+      "id": 631,
+      "quarter": 4,
+      "clock": "00:00:00.0",
+      "type": "period-end",
+      "team": null,
+      "jersey": "-1"
+    },
+    {
+      "id": 620,
+      "quarter": 4,
+      "clock": "00:00:25.7",
+      "type": "assist",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 619,
+      "quarter": 4,
+      "clock": "00:00:25.7",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "75",
+      "homeScore": 87,
+      "awayScore": 67
+    },
+    {
+      "id": 618,
+      "quarter": 4,
+      "clock": "00:00:45.4",
+      "type": "assist",
+      "team": "away",
+      "jersey": "20"
+    },
+    {
+      "id": 617,
+      "quarter": 4,
+      "clock": "00:00:45.4",
+      "type": "three-point-made",
+      "team": "away",
+      "jersey": "15",
+      "homeScore": 85,
+      "awayScore": 67
+    },
+    {
+      "id": 616,
+      "quarter": 4,
+      "clock": "00:00:55.1",
+      "type": "defensive-rebound",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 615,
+      "quarter": 4,
+      "clock": "00:00:56.4",
+      "type": "two-point-missed",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 614,
+      "quarter": 4,
+      "clock": "00:01:06.3",
+      "type": "assist",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 613,
+      "quarter": 4,
+      "clock": "00:01:06.3",
+      "type": "three-point-made",
+      "team": "away",
+      "jersey": "3",
+      "homeScore": 85,
+      "awayScore": 64
+    },
+    {
+      "id": 612,
+      "quarter": 4,
+      "clock": "00:01:19.3",
+      "type": "defensive-rebound",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 611,
+      "quarter": 4,
+      "clock": "00:01:20.3",
+      "type": "two-point-missed",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 610,
+      "quarter": 4,
+      "clock": "00:01:35.3",
+      "type": "three-point-missed",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 609,
+      "quarter": 4,
+      "clock": "00:01:52.8",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "54"
+    },
+    {
+      "id": 608,
+      "quarter": 4,
+      "clock": "00:01:52.8",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 607,
+      "quarter": 4,
+      "clock": "00:01:53.8",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 606,
+      "quarter": 4,
+      "clock": "00:01:53.8",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "20"
+    },
+    {
+      "id": 605,
+      "quarter": 4,
+      "clock": "00:01:53.8",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 604,
+      "quarter": 4,
+      "clock": "00:01:53.8",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "3"
+    },
+    {
+      "id": 603,
+      "quarter": 4,
+      "clock": "00:01:53.8",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "4"
+    },
+    {
+      "id": 602,
+      "quarter": 4,
+      "clock": "00:01:53.8",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "27"
+    },
+    {
+      "id": 601,
+      "quarter": 4,
+      "clock": "00:01:53.8",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 600,
+      "quarter": 4,
+      "clock": "00:01:53.8",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "73"
+    },
+    {
+      "id": 599,
+      "quarter": 4,
+      "clock": "00:02:04.8",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "15",
+      "homeScore": 85,
+      "awayScore": 61
+    },
+    {
+      "id": 598,
+      "quarter": 4,
+      "clock": "00:02:09.8",
+      "type": "steal",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 597,
+      "quarter": 4,
+      "clock": "00:02:09.8",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "77"
+    },
+    {
+      "id": 596,
+      "quarter": 4,
+      "clock": "00:02:24.9",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 595,
+      "quarter": 4,
+      "clock": "00:02:26.9",
+      "type": "three-point-missed",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 594,
+      "quarter": 4,
+      "clock": "00:02:39.9",
+      "type": "assist",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 593,
+      "quarter": 4,
+      "clock": "00:02:40.9",
+      "type": "three-point-made",
+      "team": "home",
+      "jersey": "77",
+      "homeScore": 85,
+      "awayScore": 59
+    },
+    {
+      "id": 592,
+      "quarter": 4,
+      "clock": "00:02:54.0",
+      "type": "assist",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 591,
+      "quarter": 4,
+      "clock": "00:02:56.0",
+      "type": "three-point-made",
+      "team": "away",
+      "jersey": "4",
+      "homeScore": 82,
+      "awayScore": 59
+    },
+    {
+      "id": 590,
+      "quarter": 4,
+      "clock": "00:03:11.0",
+      "type": "defensive-rebound",
+      "team": "away",
+      "jersey": "4"
+    },
+    {
+      "id": 589,
+      "quarter": 4,
+      "clock": "00:03:12.0",
+      "type": "three-point-missed",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 588,
+      "quarter": 4,
+      "clock": "00:03:14.0",
+      "type": "offensive-rebound",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 587,
+      "quarter": 4,
+      "clock": "00:03:17.1",
+      "type": "two-point-missed",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 586,
+      "quarter": 4,
+      "clock": "00:03:25.1",
+      "type": "steal",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 585,
+      "quarter": 4,
+      "clock": "00:03:26.1",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 584,
+      "quarter": 4,
+      "clock": "00:03:34.1",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "50",
+      "homeScore": 82,
+      "awayScore": 56
+    },
+    {
+      "id": 583,
+      "quarter": 4,
+      "clock": "00:03:36.1",
+      "type": "steal",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 582,
+      "quarter": 4,
+      "clock": "00:03:38.1",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "27"
+    },
+    {
+      "id": 581,
+      "quarter": 4,
+      "clock": "00:03:59.2",
+      "type": "assist",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 580,
+      "quarter": 4,
+      "clock": "00:04:00.2",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "58",
+      "homeScore": 80,
+      "awayScore": 56
+    },
+    {
+      "id": 579,
+      "quarter": 4,
+      "clock": "00:04:02.2",
+      "type": "steal",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 578,
+      "quarter": 4,
+      "clock": "00:04:03.2",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 577,
+      "quarter": 4,
+      "clock": "00:04:16.3",
+      "type": "three-point-missed",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 576,
+      "quarter": 4,
+      "clock": "00:04:21.3",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 575,
+      "quarter": 4,
+      "clock": "00:04:23.3",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 574,
+      "quarter": 4,
+      "clock": "00:04:33.4",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 573,
+      "quarter": 4,
+      "clock": "00:04:33.4",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "76"
+    },
+    {
+      "id": 572,
+      "quarter": 4,
+      "clock": "00:04:33.4",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 571,
+      "quarter": 4,
+      "clock": "00:04:47.5",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "15",
+      "homeScore": 78,
+      "awayScore": 56
+    },
+    {
+      "id": 570,
+      "quarter": 4,
+      "clock": "00:04:47.5",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 569,
+      "quarter": 4,
+      "clock": "00:04:47.5",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 568,
+      "quarter": 4,
+      "clock": "00:04:47.5",
+      "type": "foul-received",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 567,
+      "quarter": 4,
+      "clock": "00:04:47.5",
+      "type": "foul-committed",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 566,
+      "quarter": 4,
+      "clock": "00:04:49.5",
+      "type": "assist",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 565,
+      "quarter": 4,
+      "clock": "00:04:54.5",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "50",
+      "homeScore": 78,
+      "awayScore": 54
+    },
+    {
+      "id": 564,
+      "quarter": 4,
+      "clock": "00:05:03.5",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 563,
+      "quarter": 4,
+      "clock": "00:05:25.6",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 562,
+      "quarter": 4,
+      "clock": "00:05:28.6",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 561,
+      "quarter": 4,
+      "clock": "00:05:29.6",
+      "type": "three-point-missed",
+      "team": "away",
+      "jersey": "27"
+    },
+    {
+      "id": 560,
+      "quarter": 4,
+      "clock": "00:05:46.7",
+      "type": "three-point-missed",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 559,
+      "quarter": 4,
+      "clock": "00:05:57.7",
+      "type": "defensive-rebound",
+      "team": "away",
+      "jersey": "4"
+    },
+    {
+      "id": 558,
+      "quarter": 4,
+      "clock": "00:05:58.7",
+      "type": "two-point-missed",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 557,
+      "quarter": 4,
+      "clock": "00:06:08.7",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 556,
+      "quarter": 4,
+      "clock": "00:06:08.7",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 555,
+      "quarter": 4,
+      "clock": "00:06:08.7",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "57"
+    },
+    {
+      "id": 554,
+      "quarter": 4,
+      "clock": "00:06:08.7",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 553,
+      "quarter": 4,
+      "clock": "00:06:08.7",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 552,
+      "quarter": 4,
+      "clock": "00:06:08.7",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 551,
+      "quarter": 4,
+      "clock": "00:06:20.7",
+      "type": "three-point-missed",
+      "team": "home",
+      "jersey": "57"
+    },
+    {
+      "id": 550,
+      "quarter": 4,
+      "clock": "00:06:31.8",
+      "type": "offensive-rebound",
+      "team": "home",
+      "jersey": "57"
+    },
+    {
+      "id": 549,
+      "quarter": 4,
+      "clock": "00:06:34.8",
+      "type": "three-point-missed",
+      "team": "home",
+      "jersey": "77"
+    },
+    {
+      "id": 548,
+      "quarter": 4,
+      "clock": "00:06:42.8",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "76"
+    },
+    {
+      "id": 547,
+      "quarter": 4,
+      "clock": "00:06:43.8",
+      "type": "three-point-missed",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 546,
+      "quarter": 4,
+      "clock": "00:07:10.9",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "74",
+      "homeScore": 76,
+      "awayScore": 54
+    },
+    {
+      "id": 545,
+      "quarter": 4,
+      "clock": "00:07:20.9",
+      "type": "offensive-rebound",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 542,
+      "quarter": 4,
+      "clock": "00:07:20.9",
+      "type": "free-throw-missed",
+      "team": "away",
+      "jersey": "4"
+    },
+    {
+      "id": 541,
+      "quarter": 4,
+      "clock": "00:07:20.9",
+      "type": "one-free-throw-awarded",
+      "team": "away",
+      "jersey": "4"
+    },
+    {
+      "id": 540,
+      "quarter": 4,
+      "clock": "00:07:20.9",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "73"
+    },
+    {
+      "id": 539,
+      "quarter": 4,
+      "clock": "00:07:20.9",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 538,
+      "quarter": 4,
+      "clock": "00:07:20.9",
+      "type": "foul-received",
+      "team": "away",
+      "jersey": "4"
+    },
+    {
+      "id": 537,
+      "quarter": 4,
+      "clock": "00:07:20.9",
+      "type": "foul-committed",
+      "team": "home",
+      "jersey": "76"
+    },
+    {
+      "id": 536,
+      "quarter": 4,
+      "clock": "00:07:20.9",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "4",
+      "homeScore": 74,
+      "awayScore": 54
+    },
+    {
+      "id": 535,
+      "quarter": 4,
+      "clock": "00:07:35.0",
+      "type": "three-point-made",
+      "team": "home",
+      "jersey": "57",
+      "homeScore": 74,
+      "awayScore": 52
+    },
+    {
+      "id": 534,
+      "quarter": 4,
+      "clock": "00:07:42.1",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "77"
+    },
+    {
+      "id": 533,
+      "quarter": 4,
+      "clock": "00:07:44.1",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 532,
+      "quarter": 4,
+      "clock": "00:07:58.2",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "77"
+    },
+    {
+      "id": 531,
+      "quarter": 4,
+      "clock": "00:07:58.2",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "55"
+    },
+    {
+      "id": 530,
+      "quarter": 4,
+      "clock": "00:07:58.2",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "55"
+    },
+    {
+      "id": 529,
+      "quarter": 4,
+      "clock": "00:08:08.2",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "4",
+      "homeScore": 71,
+      "awayScore": 52
+    },
+    {
+      "id": 528,
+      "quarter": 4,
+      "clock": "00:08:20.3",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "55"
+    },
+    {
+      "id": 527,
+      "quarter": 4,
+      "clock": "00:08:38.4",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "27",
+      "homeScore": 71,
+      "awayScore": 50
+    },
+    {
+      "id": 526,
+      "quarter": 4,
+      "clock": "00:08:41.5",
+      "type": "steal",
+      "team": "away",
+      "jersey": "27"
+    },
+    {
+      "id": 525,
+      "quarter": 4,
+      "clock": "00:08:42.5",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 524,
+      "quarter": 4,
+      "clock": "00:08:46.5",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "57"
+    },
+    {
+      "id": 523,
+      "quarter": 4,
+      "clock": "00:08:47.5",
+      "type": "block-received",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 522,
+      "quarter": 4,
+      "clock": "00:08:48.5",
+      "type": "block-made",
+      "team": "home",
+      "jersey": "76"
+    },
+    {
+      "id": 521,
+      "quarter": 4,
+      "clock": "00:09:00.5",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "57",
+      "homeScore": 71,
+      "awayScore": 48
+    },
+    {
+      "id": 520,
+      "quarter": 4,
+      "clock": "00:09:04.5",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "4",
+      "homeScore": 69,
+      "awayScore": 48
+    },
+    {
+      "id": 519,
+      "quarter": 4,
+      "clock": "00:09:05.5",
+      "type": "offensive-rebound",
+      "team": "away",
+      "jersey": "4"
+    },
+    {
+      "id": 518,
+      "quarter": 4,
+      "clock": "00:09:06.5",
+      "type": "three-point-missed",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 517,
+      "quarter": 4,
+      "clock": "00:09:13.5",
+      "type": "defensive-rebound",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 516,
+      "quarter": 4,
+      "clock": "00:09:14.5",
+      "type": "two-point-missed",
+      "team": "home",
+      "jersey": "76"
+    },
+    {
+      "id": 515,
+      "quarter": 4,
+      "clock": "00:09:15.5",
+      "type": "offensive-rebound",
+      "team": "home",
+      "jersey": "76"
+    },
+    {
+      "id": 514,
+      "quarter": 4,
+      "clock": "00:09:16.6",
+      "type": "two-point-missed",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 512,
+      "quarter": 4,
+      "clock": "00:09:32.6",
+      "type": "free-throw-made",
+      "team": "away",
+      "jersey": "9",
+      "homeScore": 69,
+      "awayScore": 46
+    },
+    {
+      "id": 511,
+      "quarter": 4,
+      "clock": "00:09:32.6",
+      "type": "free-throw-missed",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 510,
+      "quarter": 4,
+      "clock": "00:09:32.6",
+      "type": "two-free-throws-awarded",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 509,
+      "quarter": 4,
+      "clock": "00:09:32.6",
+      "type": "foul-received",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 508,
+      "quarter": 4,
+      "clock": "00:09:32.6",
+      "type": "foul-committed",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 507,
+      "quarter": 4,
+      "clock": "00:09:49.7",
+      "type": "assist",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 506,
+      "quarter": 4,
+      "clock": "00:09:50.7",
+      "type": "three-point-made",
+      "team": "home",
+      "jersey": "57",
+      "homeScore": 69,
+      "awayScore": 45
+    },
+    {
+      "id": 505,
+      "quarter": 4,
+      "clock": "00:09:59.7",
+      "type": "possession-arrow",
+      "team": "away",
+      "jersey": "-1"
+    },
+    {
+      "id": 504,
+      "quarter": 4,
+      "clock": "00:10:00.0",
+      "type": "period-start",
+      "team": null,
+      "jersey": "-1"
+    },
+    {
+      "id": 503,
+      "quarter": 4,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 502,
+      "quarter": 4,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "27"
+    },
+    {
+      "id": 501,
+      "quarter": 4,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 500,
+      "quarter": 4,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 499,
+      "quarter": 4,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "4"
+    },
+    {
+      "id": 498,
+      "quarter": 4,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "76"
+    },
+    {
+      "id": 497,
+      "quarter": 4,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 496,
+      "quarter": 4,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "57"
+    },
+    {
+      "id": 495,
+      "quarter": 4,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "55"
+    },
+    {
+      "id": 494,
+      "quarter": 4,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 493,
+      "quarter": 3,
+      "clock": "00:00:00.0",
+      "type": "period-end",
+      "team": null,
+      "jersey": "-1"
+    },
+    {
+      "id": 482,
+      "quarter": 3,
+      "clock": "00:00:02.3",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "34",
+      "homeScore": 66,
+      "awayScore": 45
+    },
+    {
+      "id": 481,
+      "quarter": 3,
+      "clock": "00:00:19.0",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 480,
+      "quarter": 3,
+      "clock": "00:00:20.7",
+      "type": "offensive-rebound",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 479,
+      "quarter": 3,
+      "clock": "00:00:21.9",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "27"
+    },
+    {
+      "id": 478,
+      "quarter": 3,
+      "clock": "00:00:27.0",
+      "type": "three-point-made",
+      "team": "home",
+      "jersey": "57",
+      "homeScore": 66,
+      "awayScore": 43
+    },
+    {
+      "id": 477,
+      "quarter": 3,
+      "clock": "00:00:27.0",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "34",
+      "homeScore": 63,
+      "awayScore": 43
+    },
+    {
+      "id": 476,
+      "quarter": 3,
+      "clock": "00:00:27.0",
+      "type": "offensive-rebound",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 475,
+      "quarter": 3,
+      "clock": "00:00:27.0",
+      "type": "three-point-missed",
+      "team": "away",
+      "jersey": "27"
+    },
+    {
+      "id": 474,
+      "quarter": 3,
+      "clock": "00:00:38.8",
+      "type": "offensive-rebound",
+      "team": "away",
+      "jersey": "27"
+    },
+    {
+      "id": 473,
+      "quarter": 3,
+      "clock": "00:00:44.1",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 472,
+      "quarter": 3,
+      "clock": "00:00:48.0",
+      "type": "offensive-rebound",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 471,
+      "quarter": 3,
+      "clock": "00:00:49.1",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 470,
+      "quarter": 3,
+      "clock": "00:00:52.3",
+      "type": "defensive-rebound",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 469,
+      "quarter": 3,
+      "clock": "00:00:54.3",
+      "type": "two-point-missed",
+      "team": "home",
+      "jersey": "76"
+    },
+    {
+      "id": 468,
+      "quarter": 3,
+      "clock": "00:01:02.2",
+      "type": "offensive-rebound",
+      "team": "home",
+      "jersey": "76"
+    },
+    {
+      "id": 467,
+      "quarter": 3,
+      "clock": "00:01:02.2",
+      "type": "block-received",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 466,
+      "quarter": 3,
+      "clock": "00:01:02.2",
+      "type": "block-made",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 465,
+      "quarter": 3,
+      "clock": "00:01:03.2",
+      "type": "block-received",
+      "team": "home",
+      "jersey": "57"
+    },
+    {
+      "id": 464,
+      "quarter": 3,
+      "clock": "00:01:04.2",
+      "type": "block-made",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 463,
+      "quarter": 3,
+      "clock": "00:01:21.3",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "27"
+    },
+    {
+      "id": 462,
+      "quarter": 3,
+      "clock": "00:01:32.4",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "55"
+    },
+    {
+      "id": 461,
+      "quarter": 3,
+      "clock": "00:02:01.5",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 460,
+      "quarter": 3,
+      "clock": "00:02:01.5",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "27"
+    },
+    {
+      "id": 459,
+      "quarter": 3,
+      "clock": "00:02:01.5",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "3"
+    },
+    {
+      "id": 458,
+      "quarter": 3,
+      "clock": "00:02:01.5",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 457,
+      "quarter": 3,
+      "clock": "00:02:01.5",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "76"
+    },
+    {
+      "id": 456,
+      "quarter": 3,
+      "clock": "00:02:01.5",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "55"
+    },
+    {
+      "id": 455,
+      "quarter": 3,
+      "clock": "00:02:01.5",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 454,
+      "quarter": 3,
+      "clock": "00:02:01.5",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 453,
+      "quarter": 3,
+      "clock": "00:02:01.5",
+      "type": "timeout",
+      "team": "home",
+      "jersey": "ENTRENADOR/A"
+    },
+    {
+      "id": 452,
+      "quarter": 3,
+      "clock": "00:02:11.5",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "47",
+      "homeScore": 63,
+      "awayScore": 41
+    },
+    {
+      "id": 451,
+      "quarter": 3,
+      "clock": "00:02:15.5",
+      "type": "steal",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 450,
+      "quarter": 3,
+      "clock": "00:02:16.6",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 449,
+      "quarter": 3,
+      "clock": "00:02:31.6",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "14",
+      "homeScore": 63,
+      "awayScore": 39
+    },
+    {
+      "id": 448,
+      "quarter": 3,
+      "clock": "00:02:43.6",
+      "type": "defensive-rebound",
+      "team": "away",
+      "jersey": "3"
+    },
+    {
+      "id": 447,
+      "quarter": 3,
+      "clock": "00:02:44.6",
+      "type": "three-point-missed",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 446,
+      "quarter": 3,
+      "clock": "00:02:56.8",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "47",
+      "homeScore": 63,
+      "awayScore": 37
+    },
+    {
+      "id": 445,
+      "quarter": 3,
+      "clock": "00:03:11.8",
+      "type": "assist",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 444,
+      "quarter": 3,
+      "clock": "00:03:13.8",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "73",
+      "homeScore": 63,
+      "awayScore": 35
+    },
+    {
+      "id": 443,
+      "quarter": 3,
+      "clock": "00:03:14.8",
+      "type": "steal",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 442,
+      "quarter": 3,
+      "clock": "00:03:16.8",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 441,
+      "quarter": 3,
+      "clock": "00:03:26.9",
+      "type": "assist",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 440,
+      "quarter": 3,
+      "clock": "00:03:28.9",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "74",
+      "homeScore": 61,
+      "awayScore": 35
+    },
+    {
+      "id": 439,
+      "quarter": 3,
+      "clock": "00:03:33.9",
+      "type": "steal",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 438,
+      "quarter": 3,
+      "clock": "00:03:34.9",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 437,
+      "quarter": 3,
+      "clock": "00:03:42.9",
+      "type": "steal",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 436,
+      "quarter": 3,
+      "clock": "00:03:43.9",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 434,
+      "quarter": 3,
+      "clock": "00:03:49.9",
+      "type": "free-throw-missed",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 433,
+      "quarter": 3,
+      "clock": "00:03:49.9",
+      "type": "free-throw-missed",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 432,
+      "quarter": 3,
+      "clock": "00:03:49.9",
+      "type": "two-free-throws-awarded",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 431,
+      "quarter": 3,
+      "clock": "00:03:49.9",
+      "type": "foul-received",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 430,
+      "quarter": 3,
+      "clock": "00:03:49.9",
+      "type": "foul-committed",
+      "team": "away",
+      "jersey": "4"
+    },
+    {
+      "id": 429,
+      "quarter": 3,
+      "clock": "00:03:52.9",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "57"
+    },
+    {
+      "id": 428,
+      "quarter": 3,
+      "clock": "00:03:52.9",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 427,
+      "quarter": 3,
+      "clock": "00:03:52.9",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 426,
+      "quarter": 3,
+      "clock": "00:03:52.9",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 425,
+      "quarter": 3,
+      "clock": "00:03:52.9",
+      "type": "foul-received",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 424,
+      "quarter": 3,
+      "clock": "00:03:52.9",
+      "type": "foul-committed",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 423,
+      "quarter": 3,
+      "clock": "00:03:53.9",
+      "type": "assist",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 422,
+      "quarter": 3,
+      "clock": "00:03:57.9",
+      "type": "three-point-made",
+      "team": "home",
+      "jersey": "75",
+      "homeScore": 59,
+      "awayScore": 35
+    },
+    {
+      "id": 421,
+      "quarter": 3,
+      "clock": "00:04:11.1",
+      "type": "assist",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 420,
+      "quarter": 3,
+      "clock": "00:04:12.1",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "4",
+      "homeScore": 56,
+      "awayScore": 35
+    },
+    {
+      "id": 419,
+      "quarter": 3,
+      "clock": "00:04:29.1",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "58",
+      "homeScore": 56,
+      "awayScore": 33
+    },
+    {
+      "id": 418,
+      "quarter": 3,
+      "clock": "00:04:37.2",
+      "type": "assist",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 417,
+      "quarter": 3,
+      "clock": "00:04:44.2",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "4",
+      "homeScore": 54,
+      "awayScore": 33
+    },
+    {
+      "id": 416,
+      "quarter": 3,
+      "clock": "00:04:53.2",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 415,
+      "quarter": 3,
+      "clock": "00:04:53.2",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 414,
+      "quarter": 3,
+      "clock": "00:04:53.2",
+      "type": "foul-received",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 413,
+      "quarter": 3,
+      "clock": "00:04:53.2",
+      "type": "foul-committed",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 412,
+      "quarter": 3,
+      "clock": "00:05:05.3",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "47",
+      "homeScore": 54,
+      "awayScore": 31
+    },
+    {
+      "id": 411,
+      "quarter": 3,
+      "clock": "00:05:13.4",
+      "type": "assist",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 410,
+      "quarter": 3,
+      "clock": "00:05:15.4",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "30",
+      "homeScore": 54,
+      "awayScore": 29
+    },
+    {
+      "id": 409,
+      "quarter": 3,
+      "clock": "00:05:19.4",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 408,
+      "quarter": 3,
+      "clock": "00:05:22.4",
+      "type": "block-received",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 407,
+      "quarter": 3,
+      "clock": "00:05:23.4",
+      "type": "block-made",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 406,
+      "quarter": 3,
+      "clock": "00:05:29.5",
+      "type": "foul-received",
+      "team": "away",
+      "jersey": "3"
+    },
+    {
+      "id": 405,
+      "quarter": 3,
+      "clock": "00:05:29.5",
+      "type": "foul-committed",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 404,
+      "quarter": 3,
+      "clock": "00:05:37.5",
+      "type": "assist",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 403,
+      "quarter": 3,
+      "clock": "00:05:39.5",
+      "type": "three-point-made",
+      "team": "home",
+      "jersey": "73",
+      "homeScore": 52,
+      "awayScore": 29
+    },
+    {
+      "id": 402,
+      "quarter": 3,
+      "clock": "00:05:59.7",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 401,
+      "quarter": 3,
+      "clock": "00:05:59.7",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "4"
+    },
+    {
+      "id": 400,
+      "quarter": 3,
+      "clock": "00:05:59.7",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "20"
+    },
+    {
+      "id": 399,
+      "quarter": 3,
+      "clock": "00:05:59.7",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "73"
+    },
+    {
+      "id": 398,
+      "quarter": 3,
+      "clock": "00:06:06.7",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "3"
+    },
+    {
+      "id": 397,
+      "quarter": 3,
+      "clock": "00:06:29.7",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "58",
+      "homeScore": 49,
+      "awayScore": 29
+    },
+    {
+      "id": 396,
+      "quarter": 3,
+      "clock": "00:06:31.7",
+      "type": "offensive-rebound",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 395,
+      "quarter": 3,
+      "clock": "00:06:32.7",
+      "type": "two-point-missed",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 394,
+      "quarter": 3,
+      "clock": "00:06:33.8",
+      "type": "offensive-rebound",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 393,
+      "quarter": 3,
+      "clock": "00:06:34.8",
+      "type": "two-point-missed",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 392,
+      "quarter": 3,
+      "clock": "00:06:55.8",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 391,
+      "quarter": 3,
+      "clock": "00:06:56.8",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "20"
+    },
+    {
+      "id": 390,
+      "quarter": 3,
+      "clock": "00:07:01.9",
+      "type": "steal",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 389,
+      "quarter": 3,
+      "clock": "00:07:02.9",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 388,
+      "quarter": 3,
+      "clock": "00:07:16.9",
+      "type": "steal",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 387,
+      "quarter": 3,
+      "clock": "00:07:17.9",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "3"
+    },
+    {
+      "id": 386,
+      "quarter": 3,
+      "clock": "00:07:36.0",
+      "type": "timeout",
+      "team": "away",
+      "jersey": "ENTRENADOR/A"
+    },
+    {
+      "id": 385,
+      "quarter": 3,
+      "clock": "00:07:41.0",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "74",
+      "homeScore": 47,
+      "awayScore": 29
+    },
+    {
+      "id": 384,
+      "quarter": 3,
+      "clock": "00:07:44.1",
+      "type": "steal",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 383,
+      "quarter": 3,
+      "clock": "00:07:46.1",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "20"
+    },
+    {
+      "id": 382,
+      "quarter": 3,
+      "clock": "00:08:00.2",
+      "type": "three-point-missed",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 381,
+      "quarter": 3,
+      "clock": "00:08:14.4",
+      "type": "steal",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 380,
+      "quarter": 3,
+      "clock": "00:08:14.4",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "3"
+    },
+    {
+      "id": 379,
+      "quarter": 3,
+      "clock": "00:08:18.4",
+      "type": "defensive-rebound",
+      "team": "away",
+      "jersey": "3"
+    },
+    {
+      "id": 378,
+      "quarter": 3,
+      "clock": "00:08:20.5",
+      "type": "three-point-missed",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 377,
+      "quarter": 3,
+      "clock": "00:08:27.5",
+      "type": "possession-arrow",
+      "team": "home",
+      "jersey": "-1"
+    },
+    {
+      "id": 376,
+      "quarter": 3,
+      "clock": "00:08:27.5",
+      "type": "steal",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 375,
+      "quarter": 3,
+      "clock": "00:08:28.5",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 374,
+      "quarter": 3,
+      "clock": "00:08:31.5",
+      "type": "possession-arrow",
+      "team": "away",
+      "jersey": "-1"
+    },
+    {
+      "id": 373,
+      "quarter": 3,
+      "clock": "00:08:36.5",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "3"
+    },
+    {
+      "id": 372,
+      "quarter": 3,
+      "clock": "00:08:36.5",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 371,
+      "quarter": 3,
+      "clock": "00:08:36.5",
+      "type": "foul-received",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 370,
+      "quarter": 3,
+      "clock": "00:08:36.5",
+      "type": "foul-committed",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 369,
+      "quarter": 3,
+      "clock": "00:08:50.6",
+      "type": "assist",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 368,
+      "quarter": 3,
+      "clock": "00:08:51.6",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "58",
+      "homeScore": 45,
+      "awayScore": 29
+    },
+    {
+      "id": 367,
+      "quarter": 3,
+      "clock": "00:08:53.6",
+      "type": "steal",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 366,
+      "quarter": 3,
+      "clock": "00:08:54.6",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 365,
+      "quarter": 3,
+      "clock": "00:08:56.6",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 364,
+      "quarter": 3,
+      "clock": "00:08:58.6",
+      "type": "steal",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 363,
+      "quarter": 3,
+      "clock": "00:08:59.6",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 361,
+      "quarter": 3,
+      "clock": "00:09:18.6",
+      "type": "free-throw-made",
+      "team": "home",
+      "jersey": "58",
+      "homeScore": 43,
+      "awayScore": 29
+    },
+    {
+      "id": 360,
+      "quarter": 3,
+      "clock": "00:09:18.6",
+      "type": "free-throw-missed",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 359,
+      "quarter": 3,
+      "clock": "00:09:18.6",
+      "type": "two-free-throws-awarded",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 358,
+      "quarter": 3,
+      "clock": "00:09:18.6",
+      "type": "foul-received",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 357,
+      "quarter": 3,
+      "clock": "00:09:18.6",
+      "type": "foul-committed",
+      "team": "away",
+      "jersey": "73"
+    },
+    {
+      "id": 356,
+      "quarter": 3,
+      "clock": "00:09:23.6",
+      "type": "three-point-made",
+      "team": "away",
+      "jersey": "47",
+      "homeScore": 42,
+      "awayScore": 29
+    },
+    {
+      "id": 355,
+      "quarter": 3,
+      "clock": "00:09:47.7",
+      "type": "defensive-rebound",
+      "team": "away",
+      "jersey": "20"
+    },
+    {
+      "id": 354,
+      "quarter": 3,
+      "clock": "00:09:49.7",
+      "type": "three-point-missed",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 353,
+      "quarter": 3,
+      "clock": "00:10:00.0",
+      "type": "period-start",
+      "team": null,
+      "jersey": "-1"
+    },
+    {
+      "id": 352,
+      "quarter": 3,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "73"
+    },
+    {
+      "id": 351,
+      "quarter": 3,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 350,
+      "quarter": 3,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "20"
+    },
+    {
+      "id": 349,
+      "quarter": 3,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 348,
+      "quarter": 3,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 347,
+      "quarter": 3,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 346,
+      "quarter": 3,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 345,
+      "quarter": 3,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 344,
+      "quarter": 3,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 343,
+      "quarter": 3,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 342,
+      "quarter": 2,
+      "clock": "00:00:00.0",
+      "type": "period-end",
+      "team": null,
+      "jersey": "-1"
+    },
+    {
+      "id": 331,
+      "quarter": 2,
+      "clock": "00:00:08.1",
+      "type": "three-point-missed",
+      "team": "home",
+      "jersey": "55"
+    },
+    {
+      "id": 330,
+      "quarter": 2,
+      "clock": "00:00:23.4",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 328,
+      "quarter": 2,
+      "clock": "00:00:23.4",
+      "type": "free-throw-missed",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 327,
+      "quarter": 2,
+      "clock": "00:00:23.4",
+      "type": "free-throw-missed",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 326,
+      "quarter": 2,
+      "clock": "00:00:23.4",
+      "type": "two-free-throws-awarded",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 325,
+      "quarter": 2,
+      "clock": "00:00:23.4",
+      "type": "timeout",
+      "team": "home",
+      "jersey": "ENTRENADOR/A"
+    },
+    {
+      "id": 324,
+      "quarter": 2,
+      "clock": "00:00:23.4",
+      "type": "foul-received",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 323,
+      "quarter": 2,
+      "clock": "00:00:23.4",
+      "type": "foul-committed",
+      "team": "home",
+      "jersey": "55"
+    },
+    {
+      "id": 322,
+      "quarter": 2,
+      "clock": "00:00:39.9",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 321,
+      "quarter": 2,
+      "clock": "00:00:41.0",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 320,
+      "quarter": 2,
+      "clock": "00:00:49.8",
+      "type": "defensive-rebound",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 319,
+      "quarter": 2,
+      "clock": "00:00:51.2",
+      "type": "three-point-missed",
+      "team": "home",
+      "jersey": "54"
+    },
+    {
+      "id": 318,
+      "quarter": 2,
+      "clock": "00:01:01.9",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 317,
+      "quarter": 2,
+      "clock": "00:01:03.0",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 316,
+      "quarter": 2,
+      "clock": "00:01:04.0",
+      "type": "offensive-rebound",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 315,
+      "quarter": 2,
+      "clock": "00:01:07.0",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 314,
+      "quarter": 2,
+      "clock": "00:01:09.0",
+      "type": "defensive-rebound",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 312,
+      "quarter": 2,
+      "clock": "00:01:26.1",
+      "type": "free-throw-missed",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 311,
+      "quarter": 2,
+      "clock": "00:01:26.1",
+      "type": "free-throw-made",
+      "team": "home",
+      "jersey": "58",
+      "homeScore": 42,
+      "awayScore": 26
+    },
+    {
+      "id": 310,
+      "quarter": 2,
+      "clock": "00:01:26.1",
+      "type": "two-free-throws-awarded",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 309,
+      "quarter": 2,
+      "clock": "00:01:26.1",
+      "type": "foul-received",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 308,
+      "quarter": 2,
+      "clock": "00:01:26.1",
+      "type": "foul-committed",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 307,
+      "quarter": 2,
+      "clock": "00:01:39.2",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "27"
+    },
+    {
+      "id": 306,
+      "quarter": 2,
+      "clock": "00:01:58.3",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "58",
+      "homeScore": 41,
+      "awayScore": 26
+    },
+    {
+      "id": 305,
+      "quarter": 2,
+      "clock": "00:02:10.3",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 303,
+      "quarter": 2,
+      "clock": "00:02:10.3",
+      "type": "free-throw-missed",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 302,
+      "quarter": 2,
+      "clock": "00:02:10.3",
+      "type": "free-throw-missed",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 301,
+      "quarter": 2,
+      "clock": "00:02:10.3",
+      "type": "two-free-throws-awarded",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 300,
+      "quarter": 2,
+      "clock": "00:02:10.3",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "54"
+    },
+    {
+      "id": 299,
+      "quarter": 2,
+      "clock": "00:02:10.3",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 298,
+      "quarter": 2,
+      "clock": "00:02:10.3",
+      "type": "foul-received",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 297,
+      "quarter": 2,
+      "clock": "00:02:10.3",
+      "type": "foul-committed",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 296,
+      "quarter": 2,
+      "clock": "00:02:11.3",
+      "type": "steal",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 295,
+      "quarter": 2,
+      "clock": "00:02:12.3",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 294,
+      "quarter": 2,
+      "clock": "00:02:17.3",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "27"
+    },
+    {
+      "id": 293,
+      "quarter": 2,
+      "clock": "00:02:36.4",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "55"
+    },
+    {
+      "id": 292,
+      "quarter": 2,
+      "clock": "00:02:36.4",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "57"
+    },
+    {
+      "id": 291,
+      "quarter": 2,
+      "clock": "00:02:38.4",
+      "type": "defensive-rebound",
+      "team": "away",
+      "jersey": "20"
+    },
+    {
+      "id": 290,
+      "quarter": 2,
+      "clock": "00:02:39.4",
+      "type": "two-point-missed",
+      "team": "home",
+      "jersey": "57"
+    },
+    {
+      "id": 289,
+      "quarter": 2,
+      "clock": "00:02:41.4",
+      "type": "offensive-rebound",
+      "team": "home",
+      "jersey": "57"
+    },
+    {
+      "id": 288,
+      "quarter": 2,
+      "clock": "00:02:44.4",
+      "type": "three-point-missed",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 287,
+      "quarter": 2,
+      "clock": "00:02:55.5",
+      "type": "steal",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 286,
+      "quarter": 2,
+      "clock": "00:02:56.5",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 284,
+      "quarter": 2,
+      "clock": "00:03:04.5",
+      "type": "free-throw-made",
+      "team": "home",
+      "jersey": "57",
+      "homeScore": 39,
+      "awayScore": 26
+    },
+    {
+      "id": 283,
+      "quarter": 2,
+      "clock": "00:03:04.5",
+      "type": "free-throw-made",
+      "team": "home",
+      "jersey": "57",
+      "homeScore": 38,
+      "awayScore": 26
+    },
+    {
+      "id": 282,
+      "quarter": 2,
+      "clock": "00:03:04.5",
+      "type": "two-free-throws-awarded",
+      "team": "home",
+      "jersey": "57"
+    },
+    {
+      "id": 281,
+      "quarter": 2,
+      "clock": "00:03:04.5",
+      "type": "foul-received",
+      "team": "home",
+      "jersey": "57"
+    },
+    {
+      "id": 280,
+      "quarter": 2,
+      "clock": "00:03:04.5",
+      "type": "foul-committed",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 279,
+      "quarter": 2,
+      "clock": "00:03:08.6",
+      "type": "steal",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 278,
+      "quarter": 2,
+      "clock": "00:03:09.6",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 277,
+      "quarter": 2,
+      "clock": "00:03:18.6",
+      "type": "defensive-rebound",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 276,
+      "quarter": 2,
+      "clock": "00:03:19.6",
+      "type": "two-point-missed",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 275,
+      "quarter": 2,
+      "clock": "00:03:25.6",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 274,
+      "quarter": 2,
+      "clock": "00:03:25.6",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "73"
+    },
+    {
+      "id": 273,
+      "quarter": 2,
+      "clock": "00:03:25.6",
+      "type": "foul-received",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 272,
+      "quarter": 2,
+      "clock": "00:03:25.6",
+      "type": "foul-committed",
+      "team": "away",
+      "jersey": "73"
+    },
+    {
+      "id": 271,
+      "quarter": 2,
+      "clock": "00:03:29.6",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 270,
+      "quarter": 2,
+      "clock": "00:03:41.6",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 269,
+      "quarter": 2,
+      "clock": "00:03:41.6",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 268,
+      "quarter": 2,
+      "clock": "00:03:41.6",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 267,
+      "quarter": 2,
+      "clock": "00:03:41.6",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "27"
+    },
+    {
+      "id": 266,
+      "quarter": 2,
+      "clock": "00:03:41.6",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "3"
+    },
+    {
+      "id": 265,
+      "quarter": 2,
+      "clock": "00:03:41.6",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 264,
+      "quarter": 2,
+      "clock": "00:03:41.6",
+      "type": "foul-received",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 263,
+      "quarter": 2,
+      "clock": "00:03:41.6",
+      "type": "foul-committed",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 262,
+      "quarter": 2,
+      "clock": "00:03:44.7",
+      "type": "steal",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 261,
+      "quarter": 2,
+      "clock": "00:03:45.7",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 260,
+      "quarter": 2,
+      "clock": "00:03:48.7",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 259,
+      "quarter": 2,
+      "clock": "00:03:48.7",
+      "type": "three-point-missed",
+      "team": "away",
+      "jersey": "3"
+    },
+    {
+      "id": 258,
+      "quarter": 2,
+      "clock": "00:04:04.7",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "73",
+      "homeScore": 37,
+      "awayScore": 26
+    },
+    {
+      "id": 257,
+      "quarter": 2,
+      "clock": "00:04:19.8",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "47",
+      "homeScore": 35,
+      "awayScore": 26
+    },
+    {
+      "id": 256,
+      "quarter": 2,
+      "clock": "00:04:32.8",
+      "type": "assist",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 255,
+      "quarter": 2,
+      "clock": "00:04:33.8",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "50",
+      "homeScore": 35,
+      "awayScore": 24
+    },
+    {
+      "id": 254,
+      "quarter": 2,
+      "clock": "00:04:39.8",
+      "type": "steal",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 253,
+      "quarter": 2,
+      "clock": "00:04:40.8",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "20"
+    },
+    {
+      "id": 252,
+      "quarter": 2,
+      "clock": "00:05:02.9",
+      "type": "defensive-rebound",
+      "team": "away",
+      "jersey": "20"
+    },
+    {
+      "id": 251,
+      "quarter": 2,
+      "clock": "00:05:03.9",
+      "type": "three-point-missed",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 250,
+      "quarter": 2,
+      "clock": "00:05:10.9",
+      "type": "offensive-rebound",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 249,
+      "quarter": 2,
+      "clock": "00:05:11.9",
+      "type": "two-point-missed",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 248,
+      "quarter": 2,
+      "clock": "00:05:29.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "20"
+    },
+    {
+      "id": 247,
+      "quarter": 2,
+      "clock": "00:05:29.0",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "4"
+    },
+    {
+      "id": 246,
+      "quarter": 2,
+      "clock": "00:05:29.0",
+      "type": "timeout",
+      "team": "home",
+      "jersey": "ENTRENADOR/A"
+    },
+    {
+      "id": 245,
+      "quarter": 2,
+      "clock": "00:05:29.0",
+      "type": "assist",
+      "team": "away",
+      "jersey": "3"
+    },
+    {
+      "id": 244,
+      "quarter": 2,
+      "clock": "00:05:29.0",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "47",
+      "homeScore": 33,
+      "awayScore": 24
+    },
+    {
+      "id": 243,
+      "quarter": 2,
+      "clock": "00:05:30.0",
+      "type": "steal",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 242,
+      "quarter": 2,
+      "clock": "00:05:32.0",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 241,
+      "quarter": 2,
+      "clock": "00:05:48.1",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 240,
+      "quarter": 2,
+      "clock": "00:05:49.1",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "3"
+    },
+    {
+      "id": 239,
+      "quarter": 2,
+      "clock": "00:05:57.1",
+      "type": "assist",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 238,
+      "quarter": 2,
+      "clock": "00:05:57.1",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "50",
+      "homeScore": 33,
+      "awayScore": 22
+    },
+    {
+      "id": 237,
+      "quarter": 2,
+      "clock": "00:05:59.1",
+      "type": "steal",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 236,
+      "quarter": 2,
+      "clock": "00:05:59.1",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 235,
+      "quarter": 2,
+      "clock": "00:06:01.2",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 232,
+      "quarter": 2,
+      "clock": "00:06:02.2",
+      "type": "free-throw-made",
+      "team": "away",
+      "jersey": "47",
+      "homeScore": 31,
+      "awayScore": 22
+    },
+    {
+      "id": 231,
+      "quarter": 2,
+      "clock": "00:06:02.2",
+      "type": "one-free-throw-awarded",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 230,
+      "quarter": 2,
+      "clock": "00:06:02.2",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "57"
+    },
+    {
+      "id": 229,
+      "quarter": 2,
+      "clock": "00:06:02.2",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 228,
+      "quarter": 2,
+      "clock": "00:06:02.2",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 227,
+      "quarter": 2,
+      "clock": "00:06:02.2",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "77"
+    },
+    {
+      "id": 226,
+      "quarter": 2,
+      "clock": "00:06:02.2",
+      "type": "foul-received",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 225,
+      "quarter": 2,
+      "clock": "00:06:02.2",
+      "type": "foul-committed",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 224,
+      "quarter": 2,
+      "clock": "00:06:02.2",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "47",
+      "homeScore": 31,
+      "awayScore": 21
+    },
+    {
+      "id": 223,
+      "quarter": 2,
+      "clock": "00:06:12.2",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 222,
+      "quarter": 2,
+      "clock": "00:06:12.2",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 221,
+      "quarter": 2,
+      "clock": "00:06:21.2",
+      "type": "steal",
+      "team": "away",
+      "jersey": "3"
+    },
+    {
+      "id": 220,
+      "quarter": 2,
+      "clock": "00:06:21.2",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 219,
+      "quarter": 2,
+      "clock": "00:06:22.2",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 218,
+      "quarter": 2,
+      "clock": "00:06:22.2",
+      "type": "three-point-missed",
+      "team": "away",
+      "jersey": "4"
+    },
+    {
+      "id": 216,
+      "quarter": 2,
+      "clock": "00:06:24.2",
+      "type": "free-throw-made",
+      "team": "home",
+      "jersey": "58",
+      "homeScore": 31,
+      "awayScore": 19
+    },
+    {
+      "id": 215,
+      "quarter": 2,
+      "clock": "00:06:24.2",
+      "type": "free-throw-made",
+      "team": "home",
+      "jersey": "58",
+      "homeScore": 30,
+      "awayScore": 19
+    },
+    {
+      "id": 214,
+      "quarter": 2,
+      "clock": "00:06:24.2",
+      "type": "two-free-throws-awarded",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 213,
+      "quarter": 2,
+      "clock": "00:06:24.2",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 212,
+      "quarter": 2,
+      "clock": "00:06:24.2",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 211,
+      "quarter": 2,
+      "clock": "00:06:24.2",
+      "type": "foul-received",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 210,
+      "quarter": 2,
+      "clock": "00:06:24.2",
+      "type": "foul-committed",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 209,
+      "quarter": 2,
+      "clock": "00:06:29.2",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "73"
+    },
+    {
+      "id": 208,
+      "quarter": 2,
+      "clock": "00:06:29.2",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 207,
+      "quarter": 2,
+      "clock": "00:06:29.2",
+      "type": "foul-received",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 206,
+      "quarter": 2,
+      "clock": "00:06:29.2",
+      "type": "foul-committed",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 204,
+      "quarter": 2,
+      "clock": "00:06:29.2",
+      "type": "free-throw-missed",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 203,
+      "quarter": 2,
+      "clock": "00:06:29.2",
+      "type": "free-throw-made",
+      "team": "away",
+      "jersey": "14",
+      "homeScore": 29,
+      "awayScore": 19
+    },
+    {
+      "id": 202,
+      "quarter": 2,
+      "clock": "00:06:29.2",
+      "type": "two-free-throws-awarded",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 201,
+      "quarter": 2,
+      "clock": "00:06:35.3",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 200,
+      "quarter": 2,
+      "clock": "00:06:35.3",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 199,
+      "quarter": 2,
+      "clock": "00:06:39.3",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "4"
+    },
+    {
+      "id": 198,
+      "quarter": 2,
+      "clock": "00:06:39.3",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "20"
+    },
+    {
+      "id": 197,
+      "quarter": 2,
+      "clock": "00:06:52.3",
+      "type": "foul-received",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 196,
+      "quarter": 2,
+      "clock": "00:06:52.3",
+      "type": "foul-committed",
+      "team": "home",
+      "jersey": "77"
+    },
+    {
+      "id": 195,
+      "quarter": 2,
+      "clock": "00:07:13.3",
+      "type": "assist",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 194,
+      "quarter": 2,
+      "clock": "00:07:17.7",
+      "type": "three-point-made",
+      "team": "home",
+      "jersey": "75",
+      "homeScore": 29,
+      "awayScore": 18
+    },
+    {
+      "id": 193,
+      "quarter": 2,
+      "clock": "00:07:29.4",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 192,
+      "quarter": 2,
+      "clock": "00:07:31.4",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 191,
+      "quarter": 2,
+      "clock": "00:07:50.4",
+      "type": "assist",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 190,
+      "quarter": 2,
+      "clock": "00:07:52.4",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "75",
+      "homeScore": 26,
+      "awayScore": 18
+    },
+    {
+      "id": 189,
+      "quarter": 2,
+      "clock": "00:07:57.4",
+      "type": "steal",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 188,
+      "quarter": 2,
+      "clock": "00:07:58.4",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 187,
+      "quarter": 2,
+      "clock": "00:08:10.5",
+      "type": "defensive-rebound",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 186,
+      "quarter": 2,
+      "clock": "00:08:12.5",
+      "type": "three-point-missed",
+      "team": "home",
+      "jersey": "77"
+    },
+    {
+      "id": 185,
+      "quarter": 2,
+      "clock": "00:08:20.5",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 184,
+      "quarter": 2,
+      "clock": "00:08:21.5",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 183,
+      "quarter": 2,
+      "clock": "00:08:25.5",
+      "type": "offensive-rebound",
+      "team": "away",
+      "jersey": "20"
+    },
+    {
+      "id": 182,
+      "quarter": 2,
+      "clock": "00:08:27.5",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 181,
+      "quarter": 2,
+      "clock": "00:08:32.5",
+      "type": "defensive-rebound",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 180,
+      "quarter": 2,
+      "clock": "00:08:34.5",
+      "type": "three-point-missed",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 179,
+      "quarter": 2,
+      "clock": "00:08:46.5",
+      "type": "assist",
+      "team": "away",
+      "jersey": "20"
+    },
+    {
+      "id": 178,
+      "quarter": 2,
+      "clock": "00:08:47.5",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "14",
+      "homeScore": 24,
+      "awayScore": 18
+    },
+    {
+      "id": 177,
+      "quarter": 2,
+      "clock": "00:08:59.6",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 176,
+      "quarter": 2,
+      "clock": "00:09:05.6",
+      "type": "steal",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 175,
+      "quarter": 2,
+      "clock": "00:09:06.6",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 174,
+      "quarter": 2,
+      "clock": "00:09:25.6",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 173,
+      "quarter": 2,
+      "clock": "00:09:25.6",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "76"
+    },
+    {
+      "id": 172,
+      "quarter": 2,
+      "clock": "00:09:25.6",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "76"
+    },
+    {
+      "id": 171,
+      "quarter": 2,
+      "clock": "00:09:26.6",
+      "type": "offensive-rebound",
+      "team": "home",
+      "jersey": "76"
+    },
+    {
+      "id": 170,
+      "quarter": 2,
+      "clock": "00:09:27.6",
+      "type": "three-point-missed",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 169,
+      "quarter": 2,
+      "clock": "00:09:44.6",
+      "type": "three-point-missed",
+      "team": "away",
+      "jersey": "3"
+    },
+    {
+      "id": 168,
+      "quarter": 2,
+      "clock": "00:09:47.7",
+      "type": "foul-received",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 167,
+      "quarter": 2,
+      "clock": "00:09:47.7",
+      "type": "foul-committed",
+      "team": "home",
+      "jersey": "76"
+    },
+    {
+      "id": 166,
+      "quarter": 2,
+      "clock": "00:10:00.0",
+      "type": "period-start",
+      "team": null,
+      "jersey": "-1"
+    },
+    {
+      "id": 165,
+      "quarter": 2,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 164,
+      "quarter": 2,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "20"
+    },
+    {
+      "id": 163,
+      "quarter": 2,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 162,
+      "quarter": 2,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 161,
+      "quarter": 2,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "3"
+    },
+    {
+      "id": 160,
+      "quarter": 2,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "77"
+    },
+    {
+      "id": 159,
+      "quarter": 2,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "76"
+    },
+    {
+      "id": 158,
+      "quarter": 2,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 157,
+      "quarter": 2,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 156,
+      "quarter": 2,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 155,
+      "quarter": 1,
+      "clock": "00:00:00.0",
+      "type": "period-end",
+      "team": null,
+      "jersey": "-1"
+    },
+    {
+      "id": 144,
+      "quarter": 1,
+      "clock": "00:00:15.2",
+      "type": "defensive-rebound",
+      "team": "away",
+      "jersey": "27"
+    },
+    {
+      "id": 143,
+      "quarter": 1,
+      "clock": "00:00:17.0",
+      "type": "two-point-missed",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 142,
+      "quarter": 1,
+      "clock": "00:00:27.7",
+      "type": "steal",
+      "team": "home",
+      "jersey": "57"
+    },
+    {
+      "id": 141,
+      "quarter": 1,
+      "clock": "00:00:28.4",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 140,
+      "quarter": 1,
+      "clock": "00:00:31.9",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "58",
+      "homeScore": 24,
+      "awayScore": 16
+    },
+    {
+      "id": 138,
+      "quarter": 1,
+      "clock": "00:00:52.3",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "58",
+      "homeScore": 22,
+      "awayScore": 16
+    },
+    {
+      "id": 137,
+      "quarter": 1,
+      "clock": "00:01:13.6",
+      "type": "assist",
+      "team": "away",
+      "jersey": "27"
+    },
+    {
+      "id": 136,
+      "quarter": 1,
+      "clock": "00:01:15.6",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "14",
+      "homeScore": 20,
+      "awayScore": 16
+    },
+    {
+      "id": 134,
+      "quarter": 1,
+      "clock": "00:01:29.7",
+      "type": "free-throw-made",
+      "team": "home",
+      "jersey": "50",
+      "homeScore": 20,
+      "awayScore": 14
+    },
+    {
+      "id": 133,
+      "quarter": 1,
+      "clock": "00:01:29.7",
+      "type": "free-throw-made",
+      "team": "home",
+      "jersey": "50",
+      "homeScore": 19,
+      "awayScore": 14
+    },
+    {
+      "id": 132,
+      "quarter": 1,
+      "clock": "00:01:29.7",
+      "type": "two-free-throws-awarded",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 131,
+      "quarter": 1,
+      "clock": "00:01:29.7",
+      "type": "foul-received",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 130,
+      "quarter": 1,
+      "clock": "00:01:29.7",
+      "type": "foul-committed",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 129,
+      "quarter": 1,
+      "clock": "00:01:30.7",
+      "type": "steal",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 128,
+      "quarter": 1,
+      "clock": "00:01:31.7",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 127,
+      "quarter": 1,
+      "clock": "00:01:37.7",
+      "type": "foul-received",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 126,
+      "quarter": 1,
+      "clock": "00:01:37.7",
+      "type": "foul-committed",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 125,
+      "quarter": 1,
+      "clock": "00:01:49.7",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 124,
+      "quarter": 1,
+      "clock": "00:01:49.7",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 123,
+      "quarter": 1,
+      "clock": "00:01:49.7",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 122,
+      "quarter": 1,
+      "clock": "00:02:02.7",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "47",
+      "homeScore": 18,
+      "awayScore": 14
+    },
+    {
+      "id": 120,
+      "quarter": 1,
+      "clock": "00:02:14.7",
+      "type": "free-throw-made",
+      "team": "home",
+      "jersey": "50",
+      "homeScore": 18,
+      "awayScore": 12
+    },
+    {
+      "id": 119,
+      "quarter": 1,
+      "clock": "00:02:14.7",
+      "type": "free-throw-missed",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 118,
+      "quarter": 1,
+      "clock": "00:02:14.7",
+      "type": "two-free-throws-awarded",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 117,
+      "quarter": 1,
+      "clock": "00:02:14.7",
+      "type": "foul-received",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 116,
+      "quarter": 1,
+      "clock": "00:02:14.7",
+      "type": "foul-committed",
+      "team": "away",
+      "jersey": "27"
+    },
+    {
+      "id": 115,
+      "quarter": 1,
+      "clock": "00:02:21.7",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 114,
+      "quarter": 1,
+      "clock": "00:02:22.7",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 113,
+      "quarter": 1,
+      "clock": "00:02:31.7",
+      "type": "assist",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 112,
+      "quarter": 1,
+      "clock": "00:02:33.7",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "76",
+      "homeScore": 17,
+      "awayScore": 12
+    },
+    {
+      "id": 109,
+      "quarter": 1,
+      "clock": "00:02:56.8",
+      "type": "free-throw-made",
+      "team": "away",
+      "jersey": "47",
+      "homeScore": 15,
+      "awayScore": 12
+    },
+    {
+      "id": 108,
+      "quarter": 1,
+      "clock": "00:02:56.8",
+      "type": "one-free-throw-awarded",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 107,
+      "quarter": 1,
+      "clock": "00:02:56.8",
+      "type": "foul-received",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 106,
+      "quarter": 1,
+      "clock": "00:02:56.8",
+      "type": "foul-committed",
+      "team": "home",
+      "jersey": "55"
+    },
+    {
+      "id": 105,
+      "quarter": 1,
+      "clock": "00:02:56.8",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "47",
+      "homeScore": 15,
+      "awayScore": 11
+    },
+    {
+      "id": 104,
+      "quarter": 1,
+      "clock": "00:02:58.8",
+      "type": "steal",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 103,
+      "quarter": 1,
+      "clock": "00:03:00.8",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "57"
+    },
+    {
+      "id": 102,
+      "quarter": 1,
+      "clock": "00:03:01.8",
+      "type": "steal",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 101,
+      "quarter": 1,
+      "clock": "00:03:01.8",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 100,
+      "quarter": 1,
+      "clock": "00:03:19.8",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "76"
+    },
+    {
+      "id": 99,
+      "quarter": 1,
+      "clock": "00:03:19.8",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "50"
+    },
+    {
+      "id": 98,
+      "quarter": 1,
+      "clock": "00:03:19.8",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 97,
+      "quarter": 1,
+      "clock": "00:03:19.8",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 95,
+      "quarter": 1,
+      "clock": "00:03:19.8",
+      "type": "free-throw-made",
+      "team": "home",
+      "jersey": "58",
+      "homeScore": 15,
+      "awayScore": 9
+    },
+    {
+      "id": 94,
+      "quarter": 1,
+      "clock": "00:03:19.8",
+      "type": "free-throw-made",
+      "team": "home",
+      "jersey": "58",
+      "homeScore": 14,
+      "awayScore": 9
+    },
+    {
+      "id": 93,
+      "quarter": 1,
+      "clock": "00:03:19.8",
+      "type": "two-free-throws-awarded",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 92,
+      "quarter": 1,
+      "clock": "00:03:19.8",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "57"
+    },
+    {
+      "id": 91,
+      "quarter": 1,
+      "clock": "00:03:19.8",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 90,
+      "quarter": 1,
+      "clock": "00:03:19.8",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "20"
+    },
+    {
+      "id": 89,
+      "quarter": 1,
+      "clock": "00:03:19.8",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "15"
+    },
+    {
+      "id": 88,
+      "quarter": 1,
+      "clock": "00:03:19.8",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "14"
+    },
+    {
+      "id": 87,
+      "quarter": 1,
+      "clock": "00:03:19.8",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 86,
+      "quarter": 1,
+      "clock": "00:03:19.8",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 85,
+      "quarter": 1,
+      "clock": "00:03:19.8",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "73"
+    },
+    {
+      "id": 84,
+      "quarter": 1,
+      "clock": "00:03:19.8",
+      "type": "foul-received",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 83,
+      "quarter": 1,
+      "clock": "00:03:19.8",
+      "type": "foul-committed",
+      "team": "away",
+      "jersey": "73"
+    },
+    {
+      "id": 82,
+      "quarter": 1,
+      "clock": "00:03:20.8",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 81,
+      "quarter": 1,
+      "clock": "00:03:25.8",
+      "type": "three-point-missed",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 80,
+      "quarter": 1,
+      "clock": "00:03:33.9",
+      "type": "offensive-rebound",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 79,
+      "quarter": 1,
+      "clock": "00:03:34.9",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 78,
+      "quarter": 1,
+      "clock": "00:03:41.9",
+      "type": "defensive-rebound",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 77,
+      "quarter": 1,
+      "clock": "00:03:42.9",
+      "type": "two-point-missed",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 76,
+      "quarter": 1,
+      "clock": "00:03:56.9",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 75,
+      "quarter": 1,
+      "clock": "00:03:56.9",
+      "type": "three-point-missed",
+      "team": "away",
+      "jersey": "27"
+    },
+    {
+      "id": 74,
+      "quarter": 1,
+      "clock": "00:04:14.9",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "55"
+    },
+    {
+      "id": 73,
+      "quarter": 1,
+      "clock": "00:04:24.9",
+      "type": "assist",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 72,
+      "quarter": 1,
+      "clock": "00:04:25.9",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "73",
+      "homeScore": 13,
+      "awayScore": 9
+    },
+    {
+      "id": 71,
+      "quarter": 1,
+      "clock": "00:04:33.0",
+      "type": "offensive-rebound",
+      "team": "away",
+      "jersey": "73"
+    },
+    {
+      "id": 70,
+      "quarter": 1,
+      "clock": "00:04:34.0",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 69,
+      "quarter": 1,
+      "clock": "00:04:39.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "27"
+    },
+    {
+      "id": 68,
+      "quarter": 1,
+      "clock": "00:04:39.0",
+      "type": "substitution-out",
+      "team": "away",
+      "jersey": "4"
+    },
+    {
+      "id": 67,
+      "quarter": 1,
+      "clock": "00:04:39.0",
+      "type": "foul-received",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 66,
+      "quarter": 1,
+      "clock": "00:04:39.0",
+      "type": "foul-committed",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 65,
+      "quarter": 1,
+      "clock": "00:04:52.0",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "74",
+      "homeScore": 13,
+      "awayScore": 7
+    },
+    {
+      "id": 64,
+      "quarter": 1,
+      "clock": "00:05:10.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "55"
+    },
+    {
+      "id": 63,
+      "quarter": 1,
+      "clock": "00:05:10.0",
+      "type": "substitution-out",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 62,
+      "quarter": 1,
+      "clock": "00:05:12.0",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 61,
+      "quarter": 1,
+      "clock": "00:05:17.0",
+      "type": "offensive-rebound",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 60,
+      "quarter": 1,
+      "clock": "00:05:17.0",
+      "type": "three-point-missed",
+      "team": "away",
+      "jersey": "4"
+    },
+    {
+      "id": 59,
+      "quarter": 1,
+      "clock": "00:05:26.0",
+      "type": "steal",
+      "team": "away",
+      "jersey": "4"
+    },
+    {
+      "id": 58,
+      "quarter": 1,
+      "clock": "00:05:30.0",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 57,
+      "quarter": 1,
+      "clock": "00:05:39.1",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 56,
+      "quarter": 1,
+      "clock": "00:05:39.1",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 55,
+      "quarter": 1,
+      "clock": "00:05:57.1",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 54,
+      "quarter": 1,
+      "clock": "00:06:11.2",
+      "type": "assist",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 53,
+      "quarter": 1,
+      "clock": "00:06:13.2",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "73",
+      "homeScore": 11,
+      "awayScore": 7
+    },
+    {
+      "id": 52,
+      "quarter": 1,
+      "clock": "00:06:28.2",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "58",
+      "homeScore": 11,
+      "awayScore": 5
+    },
+    {
+      "id": 51,
+      "quarter": 1,
+      "clock": "00:06:36.2",
+      "type": "assist",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 50,
+      "quarter": 1,
+      "clock": "00:06:37.2",
+      "type": "two-point-made",
+      "team": "away",
+      "jersey": "47",
+      "homeScore": 9,
+      "awayScore": 5
+    },
+    {
+      "id": 49,
+      "quarter": 1,
+      "clock": "00:06:40.2",
+      "type": "steal",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 48,
+      "quarter": 1,
+      "clock": "00:06:41.2",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 47,
+      "quarter": 1,
+      "clock": "00:06:47.3",
+      "type": "assist",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 46,
+      "quarter": 1,
+      "clock": "00:06:48.3",
+      "type": "three-point-made",
+      "team": "away",
+      "jersey": "34",
+      "homeScore": 9,
+      "awayScore": 3
+    },
+    {
+      "id": 44,
+      "quarter": 1,
+      "clock": "00:07:07.3",
+      "type": "free-throw-made",
+      "team": "home",
+      "jersey": "73",
+      "homeScore": 9,
+      "awayScore": 0
+    },
+    {
+      "id": 43,
+      "quarter": 1,
+      "clock": "00:07:07.3",
+      "type": "free-throw-made",
+      "team": "home",
+      "jersey": "73",
+      "homeScore": 8,
+      "awayScore": 0
+    },
+    {
+      "id": 42,
+      "quarter": 1,
+      "clock": "00:07:07.3",
+      "type": "two-free-throws-awarded",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 40,
+      "quarter": 1,
+      "clock": "00:07:07.3",
+      "type": "foul-committed",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 41,
+      "quarter": 1,
+      "clock": "00:07:07.7",
+      "type": "foul-received",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 39,
+      "quarter": 1,
+      "clock": "00:07:09.3",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 38,
+      "quarter": 1,
+      "clock": "00:07:10.3",
+      "type": "three-point-missed",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 37,
+      "quarter": 1,
+      "clock": "00:07:22.3",
+      "type": "defensive-rebound",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 36,
+      "quarter": 1,
+      "clock": "00:07:25.3",
+      "type": "two-point-missed",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 35,
+      "quarter": 1,
+      "clock": "00:07:29.3",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 34,
+      "quarter": 1,
+      "clock": "00:07:33.3",
+      "type": "offensive-rebound",
+      "team": "away",
+      "jersey": "73"
+    },
+    {
+      "id": 33,
+      "quarter": 1,
+      "clock": "00:07:34.3",
+      "type": "block-received",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 32,
+      "quarter": 1,
+      "clock": "00:07:34.3",
+      "type": "block-made",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 31,
+      "quarter": 1,
+      "clock": "00:07:41.4",
+      "type": "offensive-rebound",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 30,
+      "quarter": 1,
+      "clock": "00:07:41.4",
+      "type": "three-point-missed",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 29,
+      "quarter": 1,
+      "clock": "00:07:56.4",
+      "type": "assist",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 28,
+      "quarter": 1,
+      "clock": "00:07:58.5",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "58",
+      "homeScore": 7,
+      "awayScore": 0
+    },
+    {
+      "id": 27,
+      "quarter": 1,
+      "clock": "00:08:02.5",
+      "type": "three-point-missed",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 26,
+      "quarter": 1,
+      "clock": "00:08:16.5",
+      "type": "assist",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 25,
+      "quarter": 1,
+      "clock": "00:08:17.5",
+      "type": "two-point-made",
+      "team": "home",
+      "jersey": "75",
+      "homeScore": 5,
+      "awayScore": 0
+    },
+    {
+      "id": 24,
+      "quarter": 1,
+      "clock": "00:08:21.5",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 23,
+      "quarter": 1,
+      "clock": "00:08:22.5",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "4"
+    },
+    {
+      "id": 22,
+      "quarter": 1,
+      "clock": "00:08:26.5",
+      "type": "steal",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 21,
+      "quarter": 1,
+      "clock": "00:08:28.5",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 20,
+      "quarter": 1,
+      "clock": "00:08:43.6",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "4"
+    },
+    {
+      "id": 19,
+      "quarter": 1,
+      "clock": "00:08:50.6",
+      "type": "steal",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 18,
+      "quarter": 1,
+      "clock": "00:08:51.6",
+      "type": "turnover",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 17,
+      "quarter": 1,
+      "clock": "00:08:59.6",
+      "type": "defensive-rebound",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 16,
+      "quarter": 1,
+      "clock": "00:08:59.6",
+      "type": "two-point-missed",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 15,
+      "quarter": 1,
+      "clock": "00:09:27.7",
+      "type": "three-point-made",
+      "team": "home",
+      "jersey": "74",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "id": 14,
+      "quarter": 1,
+      "clock": "00:09:31.7",
+      "type": "steal",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 13,
+      "quarter": 1,
+      "clock": "00:09:31.7",
+      "type": "turnover",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 12,
+      "quarter": 1,
+      "clock": "00:09:50.7",
+      "type": "possession-arrow",
+      "team": "home",
+      "jersey": "-1"
+    },
+    {
+      "id": 11,
+      "quarter": 1,
+      "clock": "00:10:00.0",
+      "type": "period-start",
+      "team": null,
+      "jersey": "-1"
+    },
+    {
+      "id": 10,
+      "quarter": 1,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "73"
+    },
+    {
+      "id": 9,
+      "quarter": 1,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "47"
+    },
+    {
+      "id": 8,
+      "quarter": 1,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "34"
+    },
+    {
+      "id": 7,
+      "quarter": 1,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "9"
+    },
+    {
+      "id": 6,
+      "quarter": 1,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "away",
+      "jersey": "4"
+    },
+    {
+      "id": 5,
+      "quarter": 1,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "75"
+    },
+    {
+      "id": 4,
+      "quarter": 1,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "74"
+    },
+    {
+      "id": 3,
+      "quarter": 1,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "73"
+    },
+    {
+      "id": 2,
+      "quarter": 1,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "58"
+    },
+    {
+      "id": 1,
+      "quarter": 1,
+      "clock": "00:10:00.0",
+      "type": "substitution-in",
+      "team": "home",
+      "jersey": "30"
+    },
+    {
+      "id": 0,
+      "quarter": 1,
+      "clock": "00:10:00.0",
+      "type": "game-start",
+      "team": null,
+      "jersey": "-1"
+    }
+  ]
+}

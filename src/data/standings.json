@@ -37,13 +37,22 @@
                   "points": 12
                 },
                 {
-                  "team": "canoe",
+                  "team": "fuenlabrada",
                   "gamesPlayed": 8,
+                  "wins": 3,
+                  "losses": 5,
+                  "pointsFor": 671,
+                  "pointsAgainst": 704,
+                  "points": 11
+                },
+                {
+                  "team": "canoe",
+                  "gamesPlayed": 9,
                   "wins": 2,
-                  "losses": 6,
-                  "pointsFor": 499,
-                  "pointsAgainst": 639,
-                  "points": 10
+                  "losses": 7,
+                  "pointsFor": 554,
+                  "pointsAgainst": 715,
+                  "points": 11
                 },
                 {
                   "team": "sanjorge",
@@ -53,21 +62,30 @@
                   "pointsFor": 602,
                   "pointsAgainst": 840,
                   "points": 10
-                },
-                {
-                  "team": "fuenlabrada",
-                  "gamesPlayed": 7,
-                  "wins": 2,
-                  "losses": 5,
-                  "pointsFor": 595,
-                  "pointsAgainst": 649,
-                  "points": 9
                 }
               ]
             },
             {
               "id": "g2",
               "standings": [
+                {
+                  "team": "laso",
+                  "gamesPlayed": 8,
+                  "wins": 8,
+                  "losses": 0,
+                  "pointsFor": 756,
+                  "pointsAgainst": 594,
+                  "points": 16
+                },
+                {
+                  "team": "zentro",
+                  "gamesPlayed": 9,
+                  "wins": 7,
+                  "losses": 2,
+                  "pointsFor": 803,
+                  "pointsAgainst": 563,
+                  "points": 16
+                },
                 {
                   "team": "estudiantes",
                   "gamesPlayed": 9,
@@ -78,31 +96,13 @@
                   "points": 15
                 },
                 {
-                  "team": "laso",
-                  "gamesPlayed": 7,
-                  "wins": 7,
-                  "losses": 0,
-                  "pointsFor": 669,
-                  "pointsAgainst": 527,
-                  "points": 14
-                },
-                {
-                  "team": "zentro",
-                  "gamesPlayed": 8,
-                  "wins": 6,
-                  "losses": 2,
-                  "pointsFor": 700,
-                  "pointsAgainst": 517,
-                  "points": 14
-                },
-                {
                   "team": "alcobendas",
-                  "gamesPlayed": 8,
+                  "gamesPlayed": 9,
                   "wins": 2,
-                  "losses": 6,
-                  "pointsFor": 549,
-                  "pointsAgainst": 620,
-                  "points": 10
+                  "losses": 7,
+                  "pointsFor": 616,
+                  "pointsAgainst": 707,
+                  "points": 11
                 },
                 {
                   "team": "torrelodones",
@@ -115,12 +115,12 @@
                 },
                 {
                   "team": "alcorcon",
-                  "gamesPlayed": 8,
+                  "gamesPlayed": 9,
                   "wins": 1,
-                  "losses": 7,
-                  "pointsFor": 540,
-                  "pointsAgainst": 719,
-                  "points": 9
+                  "losses": 8,
+                  "pointsFor": 586,
+                  "pointsAgainst": 822,
+                  "points": 10
                 }
               ]
             },

@@ -419,13 +419,13 @@
                   "venue": "fernando-martin",
                   "home": {
                     "slug": "fuenlabrada",
-                    "score": null
+                    "score": 76
                   },
                   "away": {
                     "slug": "canoe",
-                    "score": null
+                    "score": 55
                   },
-                  "downloaded": false
+                  "downloaded": true
                 }
               ]
             },
@@ -888,13 +888,13 @@
                   "venue": "diaz-miguel",
                   "home": {
                     "slug": "zentro",
-                    "score": null
+                    "score": 103
                   },
                   "away": {
                     "slug": "alcorcon",
-                    "score": null
+                    "score": 46
                   },
-                  "downloaded": false
+                  "downloaded": true
                 },
                 {
                   "id": "4F005A00780056006D0051006100310072004500360056003900340035006B003400540044006E00740067003D003D00",
@@ -902,13 +902,13 @@
                   "venue": "retamar",
                   "home": {
                     "slug": "laso",
-                    "score": null
+                    "score": 87
                   },
                   "away": {
                     "slug": "alcobendas",
-                    "score": null
+                    "score": 67
                   },
-                  "downloaded": false
+                  "downloaded": true
                 }
               ]
             },
@@ -1125,13 +1125,13 @@
                   "venue": "canaleja",
                   "home": {
                     "slug": "alcobendas-b",
-                    "score": null
+                    "score": 85
                   },
                   "away": {
                     "slug": "alcorcon-b",
-                    "score": null
+                    "score": 60
                   },
-                  "downloaded": false
+                  "downloaded": true
                 }
               ]
             },

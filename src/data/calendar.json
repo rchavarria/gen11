@@ -1264,14 +1264,14 @@
     "date": "2026-11-28T16:30:00Z",
     "venue": "fernando-martin",
     "category": "Cadete Masculino LIGA AHORRAMAS",
-    "played": false,
+    "played": true,
     "home": {
       "club": "fuenlabrada",
-      "score": null
+      "score": 76
     },
     "away": {
       "club": "canoe",
-      "score": null
+      "score": 55
     }
   },
   {
@@ -1279,14 +1279,14 @@
     "date": "2026-11-28T19:15:00Z",
     "venue": "diaz-miguel",
     "category": "Cadete Masculino LIGA AHORRAMAS",
-    "played": false,
+    "played": true,
     "home": {
       "club": "zentro",
-      "score": null
+      "score": 103
     },
     "away": {
       "club": "alcorcon",
-      "score": null
+      "score": 46
     }
   },
   {
@@ -1294,14 +1294,14 @@
     "date": "2026-11-29T09:00:00Z",
     "venue": "retamar",
     "category": "Cadete Masculino LIGA AHORRAMAS",
-    "played": false,
+    "played": true,
     "home": {
       "club": "laso",
-      "score": null
+      "score": 87
     },
     "away": {
       "club": "alcobendas",
-      "score": null
+      "score": 67
     }
   },
   {
@@ -1309,14 +1309,14 @@
     "date": "2026-11-29T12:15:00Z",
     "venue": "canaleja",
     "category": "Cadete Masculino LIGA AHORRAMAS",
-    "played": false,
+    "played": true,
     "home": {
       "club": "alcobendas-b",
-      "score": null
+      "score": 85
     },
     "away": {
       "club": "alcorcon-b",
-      "score": null
+      "score": 60
     }
   },
   {
@@ -1456,7 +1456,7 @@
   },
   {
     "slug": "s67-jnr-oro-f1-g1-j10-realmadridjnr-alcobendas",
-    "date": "2026-12-13T00:00:00Z",
+    "date": "2026-12-13T19:00:00Z",
     "venue": "valdebebas",
     "category": "Junior Masculino LIGA AHORRAMAS",
     "played": false,

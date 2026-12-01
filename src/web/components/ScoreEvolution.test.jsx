@@ -23,15 +23,18 @@ vi.mock('chart.js', () => ({
   Tooltip: {},
 }));
 
-const home = {
-  quarterScores: [10, 10, 10, 10],
-  timelyScores: [
-    { time: 0, score: 0, jersey: null },
-    { time: 60000, score: 2, jersey: '5' },
-  ],
-};
-const away = { timelyScores: [] };
-const props = { home, away, homeName: 'Local', awayName: 'Visitante' };
+const basket = (clock, homeScore, jersey) => ({
+  id: homeScore,
+  quarter: 1,
+  clock,
+  type: 'two-point-made',
+  team: 'home',
+  jersey,
+  homeScore,
+  awayScore: 0,
+});
+const playByPlay = [basket('00:09:00.0', 2, '5')];
+const props = { playByPlay, periodCount: 4, homeName: 'Local', awayName: 'Visitante' };
 
 beforeEach(() => {
   Chart.mockClear();
@@ -53,7 +56,7 @@ test('creates a chart with the real config and an accessible canvas, then destro
 });
 
 test('displays the unavailable message without creating a canvas or chart', () => {
-  render(<ScoreEvolution {...props} home={{ timelyScores: [{ time: 0, score: 0, jersey: null }] }} />);
+  render(<ScoreEvolution {...props} playByPlay={[]} />);
   expect(screen.getByText('Evolución del marcador no disponible.')).toBeInTheDocument();
   expect(screen.queryByRole('img')).not.toBeInTheDocument();
   expect(Chart).not.toHaveBeenCalled();
@@ -62,13 +65,13 @@ test('displays the unavailable message without creating a canvas or chart', () =
 test('destroys and recreates the chart when data changes and cleans up when data becomes unavailable', () => {
   const { rerender } = render(<ScoreEvolution {...props} />);
   const first = Chart.mock.instances[0];
-  const updatedHome = { ...home, timelyScores: [...home.timelyScores, { time: 90000, score: 4, jersey: '8' }] };
-  rerender(<ScoreEvolution {...props} home={updatedHome} />);
+  const updated = [basket('00:08:30.0', 4, '8'), ...playByPlay];
+  rerender(<ScoreEvolution {...props} playByPlay={updated} />);
   expect(first.destroy).toHaveBeenCalledTimes(1);
   expect(Chart).toHaveBeenCalledTimes(2);
   expect(Chart.mock.calls[1][1].data.datasets[0].data.at(-1)).toEqual({ x: 90000, y: 4, jersey: '8' });
   const second = Chart.mock.instances[1];
-  rerender(<ScoreEvolution {...props} home={{}} />);
+  rerender(<ScoreEvolution {...props} playByPlay={undefined} />);
   expect(second.destroy).toHaveBeenCalledTimes(1);
   expect(screen.queryByRole('img')).not.toBeInTheDocument();
   expect(Chart).toHaveBeenCalledTimes(2);

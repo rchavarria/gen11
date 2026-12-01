@@ -4,9 +4,12 @@ import { buildScoreEvolution } from '../lib/score-evolution.js';
 
 Chart.register(LineController, LineElement, PointElement, LinearScale, Legend, Tooltip);
 
-export default function ScoreEvolution({ home, away, homeName, awayName }) {
+export default function ScoreEvolution({ playByPlay, periodCount, homeName, awayName }) {
   const canvasRef = useRef(null);
-  const config = useMemo(() => buildScoreEvolution(home, away, homeName, awayName), [home, away, homeName, awayName]);
+  const config = useMemo(
+    () => buildScoreEvolution(playByPlay, periodCount, homeName, awayName),
+    [playByPlay, periodCount, homeName, awayName],
+  );
 
   useEffect(() => {
     if (!config) return;

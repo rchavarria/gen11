@@ -47,7 +47,14 @@ function GameDetail({ game }) {
     {
       id: 'evolution',
       label: 'Evolución del marcador',
-      content: <ScoreEvolution home={game.home} away={game.away} homeName={homeClub.name} awayName={awayClub.name} />,
+      content: (
+        <ScoreEvolution
+          playByPlay={game.playByPlay}
+          periodCount={periods.length}
+          homeName={homeClub.name}
+          awayName={awayClub.name}
+        />
+      ),
     },
     {
       id: 'play-by-play',

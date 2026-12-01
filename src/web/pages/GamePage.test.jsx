@@ -16,8 +16,8 @@ const game = vi.hoisted(() => ({
   date: '2026-10-31T23:30:00Z',
   category: 'Prueba',
   venue: '',
-  home: { slug: 'madrid', score: 10, quarterScores: [], timelyScores: [] },
-  away: { slug: 'canoe', score: 9, quarterScores: [], timelyScores: [] },
+  home: { slug: 'madrid', score: 10, quarterScores: [] },
+  away: { slug: 'canoe', score: 9, quarterScores: [] },
 }));
 vi.mock('../../data/venues.json', () => ({
   default: [

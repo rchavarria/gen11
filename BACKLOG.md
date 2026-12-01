@@ -3,7 +3,6 @@
 ## To Do list
 
 - web: play-by-play: mostrar el número de faltas cometidas que lleva cada jugador
-- sync: una vez se genere el play-by-play, refactorizar timelyScores para extraerlos del play-by-play en la web, al vuelo
 - sync: generar ficheros sobre jugadores, con estadísticas de cada jugador en cada partido (puntos, rebotes, asistencias, valoración…)
 - web: ampliar el boxscore con más columnas (tiros, rebotes, asistencias…)
 - web: inspirarse en la [federación Catalana](https://www.basquetcatala.cat/competicions/resultats/23288/11) para diseñar la página de detalle de jugador
@@ -11,6 +10,7 @@
 
 ## Done list
 
+- 2026-11-30: sync y web: `timelyScores` ya no se genera; la web calcula la evolución del marcador al vuelo desde el play-by-play
 - 2026-11-28: web: videos de los partidos de la temporada 2025-26
 - 2026-11-27: web: play-by-play: faltas recibidas
 - 2026-11-27: web: play-by-play: tiros fallados

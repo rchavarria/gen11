@@ -17,8 +17,8 @@
  *
  * The calendar only includes whitelisted fields (no ids). Per-game files keep
  * game fields, including ids but excluding source team names and internal
- * download flags, and add scores, period scores, score evolution and the
- * play-by-play (see docs/play-by-play.md).
+ * download flags, and add scores, period scores and the play-by-play
+ * (see docs/play-by-play.md). The web derives the score evolution from it.
  *
  * Usage: node src/build-data.js
  */
@@ -30,7 +30,6 @@ const { writeJson } = require('./core/files');
 const { isValidGame } = require('./core/games');
 const { calculateStandings } = require('./core/standings');
 const { getPlayByPlay } = require('./core/play-by-play');
-const { getTimelyScores } = require('./core/timely-scores');
 const {
   DATA_DIR,
   computeSlug,
@@ -164,13 +163,6 @@ function buildGameDetail(game, teams, scoreData, statsData) {
   const periods = [...(match.periodos || [])].sort((a, b) => a.periodo - b.periodo);
 
   const stats = statsData?.estadisticas;
-  let timelyScores;
-  try {
-    timelyScores = getTimelyScores(scoreData);
-  } catch (err) {
-    timelyScores = { home: [], away: [] };
-    console.warn(`Cannot build timely scores for ${game.slug}: ${err.message}`);
-  }
   let playByPlay;
   try {
     playByPlay = getPlayByPlay(scoreData);
@@ -185,14 +177,12 @@ function buildGameDetail(game, teams, scoreData, statsData) {
       score: home.score,
       quarterScores: periods.map((period) => toScore(period.tanteo_periodo_local)),
       ...(stats && { players: toPlayers(stats.estadisticasequipolocal) }),
-      timelyScores: timelyScores.home,
     },
     away: {
       slug: away.club,
       score: away.score,
       quarterScores: periods.map((period) => toScore(period.tanteo_periodo_visitante)),
       ...(stats && { players: toPlayers(stats.estadisticasequipovisitante) }),
-      timelyScores: timelyScores.away,
     },
     playByPlay,
   };

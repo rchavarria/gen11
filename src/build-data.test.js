@@ -121,8 +121,8 @@ test('game details omit source names and internal flags and sort numeric period 
   assert.deepEqual(buildGameDetail(game, clubs, scoreData), {
     ...detailMetadata,
     extra: 'preserved',
-    home: { slug: 'home', score: 85, quarterScores: [10, 20, 20, 30, 5], timelyScores: [] },
-    away: { slug: 'away', score: 80, quarterScores: [20, 15, 25, 20, 0], timelyScores: [] },
+    home: { slug: 'home', score: 85, quarterScores: [10, 20, 20, 30, 5] },
+    away: { slug: 'away', score: 80, quarterScores: [20, 15, 25, 20, 0] },
     playByPlay: [],
   });
   assert.equal(JSON.stringify(scoreData), original);
@@ -146,8 +146,8 @@ test('game details require both scores, accept zero and handle missing periods',
     }),
     {
       ...detailMetadata,
-      home: { slug: 'home', score: 0, quarterScores: [], timelyScores: [] },
-      away: { slug: 'away', score: 20, quarterScores: [], timelyScores: [] },
+      home: { slug: 'home', score: 0, quarterScores: [] },
+      away: { slug: 'away', score: 20, quarterScores: [] },
       playByPlay: [],
     },
   );
@@ -314,16 +314,11 @@ test('calendar builds from competition trees, sorting, computing slugs and skipp
       slug: 'home',
       score: 80,
       quarterScores: [],
-      timelyScores: [
-        { time: 0, score: 0, jersey: null },
-        { time: 60000, score: 2, jersey: '5' },
-      ],
     },
     away: {
       slug: 'away',
       score: 70,
       quarterScores: [],
-      timelyScores: [{ time: 0, score: 0, jersey: null }],
     },
   });
   fs.writeFileSync(
@@ -335,8 +330,7 @@ test('calendar builds from competition trees, sorting, computing slugs and skipp
   assert.deepEqual(await buildGameFiles(config, options), { count: 1, slugs: [gameSlug] });
   const rewritten = fs.readFileSync(gameFile, 'utf8');
   assert.equal(JSON.parse(rewritten).home.score, 81);
-  assert.deepEqual(JSON.parse(rewritten).home.timelyScores, []);
-  assert.deepEqual(JSON.parse(rewritten).away.timelyScores, []);
+  assert.deepEqual(JSON.parse(rewritten).playByPlay, []);
   await buildGameFiles(config, options);
   assert.equal(fs.readFileSync(gameFile, 'utf8'), rewritten);
 });

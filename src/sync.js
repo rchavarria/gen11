@@ -22,7 +22,7 @@
  *      downloaded yet (same rules as download-games.js).
  *   4. Rebuilds the calendar, game details and computed standings (build-data.js).
  *   5. Rebuilds src/data/games/<slug>.json for games with scores, including
- *      each team's timelyScores (score evolution from the raw actions).
+ *      the play-by-play (score evolution is computed by the web from it).
  *   6. Writes the report to <outputDir>/sync-reports/<YYYY-MM-DD>.md (an
  *      existing report of the same day is overwritten) and prints it.
  *

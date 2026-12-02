@@ -1324,14 +1324,14 @@
     "date": "2026-12-01T18:45:00Z",
     "venue": "retamar",
     "category": "Cadete Masculino LIGA AHORRAMAS",
-    "played": false,
+    "played": true,
     "home": {
       "club": "laso",
-      "score": null
+      "score": 95
     },
     "away": {
       "club": "torrelodones",
-      "score": null
+      "score": 88
     }
   },
   {
@@ -1381,7 +1381,7 @@
   },
   {
     "slug": "s67-kdt-oro-f1-g1-j10-distrito-sba",
-    "date": "2026-12-12T00:00:00Z",
+    "date": "2026-12-12T19:30:00Z",
     "venue": "circular",
     "category": "Cadete Masculino LIGA AHORRAMAS",
     "played": false,
@@ -1410,23 +1410,8 @@
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g1-j10-canoe-realmadrid",
-    "date": "2026-12-13T00:00:00Z",
-    "venue": "canoe",
-    "category": "Cadete Masculino LIGA AHORRAMAS",
-    "played": false,
-    "home": {
-      "club": "canoe",
-      "score": null
-    },
-    "away": {
-      "club": "realmadrid",
-      "score": null
-    }
-  },
-  {
     "slug": "s67-kdt-oro-f1-g2-j10-alcorcon-torrelodones",
-    "date": "2026-12-13T00:00:00Z",
+    "date": "2026-12-13T12:30:00Z",
     "venue": "canaleja",
     "category": "Cadete Masculino LIGA AHORRAMAS",
     "played": false,
@@ -1440,17 +1425,17 @@
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g3-j10-zentro-b-alcobendas-b",
-    "date": "2026-12-13T00:00:00Z",
-    "venue": "diaz-miguel",
+    "slug": "s67-kdt-oro-f1-g1-j10-canoe-realmadrid",
+    "date": "2026-12-13T14:00:00Z",
+    "venue": "canoe",
     "category": "Cadete Masculino LIGA AHORRAMAS",
     "played": false,
     "home": {
-      "club": "zentro-b",
+      "club": "canoe",
       "score": null
     },
     "away": {
-      "club": "alcobendas-b",
+      "club": "realmadrid",
       "score": null
     }
   },
@@ -1466,6 +1451,21 @@
     },
     "away": {
       "club": "alcobendas",
+      "score": null
+    }
+  },
+  {
+    "slug": "s67-kdt-oro-f1-g3-j10-zentro-b-alcobendas-b",
+    "date": "2026-12-13T19:15:00Z",
+    "venue": "diaz-miguel",
+    "category": "Cadete Masculino LIGA AHORRAMAS",
+    "played": false,
+    "home": {
+      "club": "zentro-b",
+      "score": null
+    },
+    "away": {
+      "club": "alcobendas-b",
       "score": null
     }
   }

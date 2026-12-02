@@ -70,12 +70,12 @@
               "standings": [
                 {
                   "team": "laso",
-                  "gamesPlayed": 8,
-                  "wins": 8,
+                  "gamesPlayed": 9,
+                  "wins": 9,
                   "losses": 0,
-                  "pointsFor": 756,
-                  "pointsAgainst": 594,
-                  "points": 16
+                  "pointsFor": 851,
+                  "pointsAgainst": 682,
+                  "points": 18
                 },
                 {
                   "team": "zentro",
@@ -106,12 +106,12 @@
                 },
                 {
                   "team": "torrelodones",
-                  "gamesPlayed": 8,
+                  "gamesPlayed": 9,
                   "wins": 2,
-                  "losses": 6,
-                  "pointsFor": 565,
-                  "pointsAgainst": 647,
-                  "points": 10
+                  "losses": 7,
+                  "pointsFor": 653,
+                  "pointsAgainst": 742,
+                  "points": 11
                 },
                 {
                   "team": "alcorcon",

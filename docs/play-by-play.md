@@ -39,44 +39,45 @@ El orden es el de la fuente, es decir, el más reciente primero.
 
 | Fuente (`accion_tipo`)         | `type`                      | Significado                           |    Nº | Equipo | Info                                            |
 | ------------------------------ | --------------------------- | ------------------------------------- | ----: | ------ | ----------------------------------------------- |
-| `CANASTA-1P`                   | `free-throw-made`           | Tiro libre anotado                    | 1.890 | sí     | tanteo                                          |
-| `CANASTA-2P`                   | `two-point-made`            | Canasta de 2 anotada                  | 3.228 | sí     | tanteo                                          |
-| `CANASTA-3P`                   | `three-point-made`          | Triple anotado                        |   891 | sí     | tanteo                                          |
-| `TIRO1-FALLADO`                | `free-throw-missed`         | Tiro libre fallado                    | 1.343 | sí     | vacía                                           |
-| `TIRO2-FALLADO`                | `two-point-missed`          | Tiro de 2 fallado                     | 2.987 | sí     | vacía                                           |
-| `TIRO3-FALLADO`                | `three-point-missed`        | Triple fallado                        | 2.380 | sí     | vacía                                           |
-| `1-TIRO-LIBRE`                 | `one-free-throw-awarded`    | Se concede 1 tiro libre               |   372 | sí     | vacía                                           |
-| `2-TIROS-LIBRES`               | `two-free-throws-awarded`   | Se conceden 2 tiros libres            | 1.381 | sí     | vacía                                           |
-| `3-TIROS-LIBRES`               | `three-free-throws-awarded` | Se conceden 3 tiros libres            |    33 | sí     | vacía                                           |
-| `REBOTE-DEFENSIVO`             | `defensive-rebound`         | Rebote defensivo                      | 3.620 | sí     | vacía                                           |
-| `REBOTE-OFENSIVO`              | `offensive-rebound`         | Rebote ofensivo                       | 1.898 | sí     | vacía                                           |
-| `ASISTENCIA`                   | `assist`                    | Asistencia                            | 1.616 | sí     | vacía                                           |
-| `PERDIDA`                      | `turnover`                  | Pérdida de balón                      | 2.823 | sí     | vacía                                           |
-| `RECUPERACION`                 | `steal`                     | Robo de balón                         | 1.724 | sí     | vacía                                           |
-| `TAPON-COMETIDO`               | `block-made`                | Tapón realizado                       |   372 | sí     | vacía                                           |
-| `TAPON-RECIBIDO`               | `block-received`            | Tapón recibido                        |   369 | sí     | vacía                                           |
-| `FALTA-COMETIDA`               | `foul-committed`            | Falta cometida                        | 2.767 | sí     | `JugadorEnPista`, `TLAsociados` (a veces vacía) |
-| `FALTA-RECIBIDA`               | `foul-received`             | Falta recibida                        | 2.738 | sí     | `JugadorEnPista`, `TLAsociados` (a veces vacía) |
+| `CANASTA-1P`                   | `free-throw-made`           | Tiro libre anotado                    | 2.499 | sí     | tanteo                                          |
+| `CANASTA-2P`                   | `two-point-made`            | Canasta de 2 anotada                  | 4.234 | sí     | tanteo                                          |
+| `CANASTA-3P`                   | `three-point-made`          | Triple anotado                        | 1.152 | sí     | tanteo                                          |
+| `TIRO1-FALLADO`                | `free-throw-missed`         | Tiro libre fallado                    | 1.768 | sí     | vacía                                           |
+| `TIRO2-FALLADO`                | `two-point-missed`          | Tiro de 2 fallado                     | 3.575 | sí     | vacía                                           |
+| `TIRO3-FALLADO`                | `three-point-missed`        | Triple fallado                        | 2.892 | sí     | vacía                                           |
+| `1-TIRO-LIBRE`                 | `one-free-throw-awarded`    | Se concede 1 tiro libre               |   461 | sí     | vacía                                           |
+| `2-TIROS-LIBRES`               | `two-free-throws-awarded`   | Se conceden 2 tiros libres            | 1.843 | sí     | vacía                                           |
+| `3-TIROS-LIBRES`               | `three-free-throws-awarded` | Se conceden 3 tiros libres            |    40 | sí     | vacía                                           |
+| `REBOTE-DEFENSIVO`             | `defensive-rebound`         | Rebote defensivo                      | 4.377 | sí     | vacía                                           |
+| `REBOTE-OFENSIVO`              | `offensive-rebound`         | Rebote ofensivo                       | 2.239 | sí     | vacía                                           |
+| `ASISTENCIA`                   | `assist`                    | Asistencia                            | 1.981 | sí     | vacía                                           |
+| `PERDIDA`                      | `turnover`                  | Pérdida de balón                      | 3.402 | sí     | vacía                                           |
+| `RECUPERACION`                 | `steal`                     | Robo de balón                         | 2.052 | sí     | vacía                                           |
+| `TAPON-COMETIDO`               | `block-made`                | Tapón realizado                       |   431 | sí     | vacía                                           |
+| `TAPON-RECIBIDO`               | `block-received`            | Tapón recibido                        |   428 | sí     | vacía                                           |
+| `FALTA-COMETIDA`               | `foul-committed`            | Falta cometida                        | 3.700 | sí     | `JugadorEnPista`, `TLAsociados` (a veces vacía) |
+| `FALTA-RECIBIDA`               | `foul-received`             | Falta recibida                        | 3.300 | sí     | `JugadorEnPista`, `TLAsociados` (a veces vacía) |
 | `TECNICA`                      | `technical-foul`            | Técnica a un jugador                  |    10 | sí     | `JugadorEnPista`, `TLAsociados`                 |
-| `TECNICA-C1`                   | `technical-foul`            | Técnica a un jugador (variante C1)    |     2 | sí     | `JugadorEnPista`, `TLAsociados`                 |
-| `DISRUPTIVA`                   | `disruptive-foul`           | Falta disruptiva                      |     3 | sí     | `JugadorEnPista`, `TLAsociados`                 |
-| `FLAGRANTE`                    | `flagrant-foul`             | Falta flagrante                       |     1 | sí     | `JugadorEnPista`, `TLAsociados`                 |
+| `TECNICA-C1`                   | `technical-foul`            | Técnica a un jugador (variante C1)    |     8 | sí     | `JugadorEnPista`, `TLAsociados`                 |
+| `TECNICA-C2`                   | `technical-foul`            | Técnica a un jugador (variante C2)    |     1 | sí     | `JugadorEnPista`, `TLAsociados`                 |
+| `DISRUPTIVA`                   | `disruptive-foul`           | Falta disruptiva                      |    12 | sí     | `JugadorEnPista`, `TLAsociados`                 |
+| `FLAGRANTE`                    | `flagrant-foul`             | Falta flagrante                       |     7 | sí     | `JugadorEnPista`, `TLAsociados`                 |
 | `TANTIDEPORTIVA`               | `unsportsmanlike-foul`      | Antideportiva                         |     9 | sí     | `JugadorEnPista`, `TLAsociados`                 |
 | `TDESCALIFICANTE`              | `disqualifying-foul`        | Descalificante                        |     1 | sí     | `JugadorEnPista`, `TLAsociados`                 |
-| `TBANQUILLO-B`                 | `bench-technical-foul`      | Técnica al banquillo                  |     6 | sí     | `JugadorEnPista`, `TLAsociados`                 |
-| `TBANQUILLO-C`                 | `coach-technical-foul`      | Técnica al entrenador                 |    17 | sí     | `JugadorEnPista`, `TLAsociados`                 |
-| `CAMBIO-JUGADOR-ENTRA`         | `substitution-in`           | Un jugador entra                      | 6.373 | sí     | vacía                                           |
-| `CAMBIO-JUGADOR-SALE`          | `substitution-out`          | Un jugador sale                       | 3.643 | sí     | vacía                                           |
-| `TIEMPO-MUERTO-SOLICITADO`     | `timeout`                   | Tiempo muerto                         |   344 | sí     | vacía                                           |
-| `FLECHA-ALTERNANCIA-LOCAL`     | `possession-arrow`          | Flecha de posesión alterna: local     |    22 | sí     | vacía                                           |
-| `FLECHA-ALTERNANCIA-VISITANTE` | `possession-arrow`          | Flecha de posesión alterna: visitante |    22 | sí     | vacía                                           |
-| `INICIO-PARTIDO`               | `game-start`                | Inicio del partido                    |    67 | no     | vacía                                           |
-| `FINAL-PARTIDO`                | `game-end`                  | Final del partido                     |    69 | no     | vacía                                           |
-| `INICIO-PERIODO`               | `period-start`              | Inicio de un periodo                  |   273 | no     | vacía                                           |
-| `FINAL-PERIODO`                | `period-end`                | Final de un periodo                   |   275 | no     | vacía                                           |
+| `TBANQUILLO-B`                 | `bench-technical-foul`      | Técnica al banquillo                  |     8 | sí     | `JugadorEnPista`, `TLAsociados`                 |
+| `TBANQUILLO-C`                 | `coach-technical-foul`      | Técnica al entrenador                 |    20 | sí     | `JugadorEnPista`, `TLAsociados`                 |
+| `CAMBIO-JUGADOR-ENTRA`         | `substitution-in`           | Un jugador entra                      | 8.461 | sí     | vacía                                           |
+| `CAMBIO-JUGADOR-SALE`          | `substitution-out`          | Un jugador sale                       | 4.811 | sí     | vacía                                           |
+| `TIEMPO-MUERTO-SOLICITADO`     | `timeout`                   | Tiempo muerto                         |   471 | sí     | vacía                                           |
+| `FLECHA-ALTERNANCIA-LOCAL`     | `possession-arrow`          | Flecha de posesión alterna: local     |    35 | sí     | vacía                                           |
+| `FLECHA-ALTERNANCIA-VISITANTE` | `possession-arrow`          | Flecha de posesión alterna: visitante |    35 | sí     | vacía                                           |
+| `INICIO-PARTIDO`               | `game-start`                | Inicio del partido                    |    90 | no     | vacía                                           |
+| `FINAL-PARTIDO`                | `game-end`                  | Final del partido                     |    92 | no     | vacía                                           |
+| `INICIO-PERIODO`               | `period-start`              | Inicio de un periodo                  |   365 | no     | vacía                                           |
+| `FINAL-PERIODO`                | `period-end`                | Final de un periodo                   |   367 | no     | vacía                                           |
 
 Las dos flechas comparten `type`; el lado lo indica `team`.
-`TECNICA` y `TECNICA-C1` también comparten `type`.
+`TECNICA`, `TECNICA-C1` y `TECNICA-C2` también comparten `type`.
 `JugadorEnPista` y `TLAsociados` no se guardan.
 
 ## Peculiaridades de los datos

@@ -2,102 +2,88 @@
   "id": "619393",
   "games": [
     {
-      "id": "2B0066007A0045006A005A0050006B006100790032006400390038006B0049007200560053004D00750051003D003D00",
-      "name": "sbajnr-alcobendas",
+      "slug": "s67-jnr-oro-f1-g1-j01-sbajnr-alcobendas",
       "jersey": "47",
       "minutes": "20:15",
       "points": 13
     },
     {
-      "id": "2B00740030006A00360054005A0053004300750038004D0050006A0066003900320079002B003000740051003D003D00",
-      "name": "alcobendas-canoe",
-      "jersey": "47",
-      "minutes": "22:22",
-      "points": 7
-    },
-    {
-      "id": "2F0046007A006B006A00510035006B0035006900370033005A0070006F0065006F004F00530042004C0041003D003D00",
-      "name": "alcobendas-realmadridjnr",
+      "slug": "s67-jnr-oro-f1-g1-j05-alcobendas-realmadridjnr",
       "jersey": "47",
       "minutes": "16:52",
       "points": 4
     },
     {
-      "id": "440054005100580064004F0076007700330043007700420041006A006600620072007500590069004F0051003D003D00",
-      "name": "alcorcon-alcobendas",
-      "jersey": "47",
-      "minutes": "33:52",
-      "points": 25
-    },
-    {
-      "id": "48006900570049006D006C0039004300770073006F00710049005A00730062003000410048006D00410051003D003D00",
-      "name": "alcobendas-laso",
-      "jersey": "47",
-      "minutes": "33:06",
-      "points": 25
-    },
-    {
-      "id": "4E007500560054004E005600560074004C00770044006A0071007800590032007A00470065005100320051003D003D00",
-      "name": "alcobendas-torrelodones",
-      "jersey": "47",
-      "minutes": "26:00",
-      "points": 15
-    },
-    {
-      "id": "4F005A00780056006D0051006100310072004500360056003900340035006B003400540044006E00740067003D003D00",
-      "name": "laso-alcobendas",
-      "jersey": "47",
-      "minutes": "23:22",
-      "points": 23
-    },
-    {
-      "id": "61006D0070007A00410049004600540073006F006A006C004C004500640065006B00730069007800530051003D003D00",
-      "name": "torrejon-alcobendas",
-      "jersey": "47",
-      "minutes": "14:21",
-      "points": 6
-    },
-    {
-      "id": "6200450062007A004A00670078007700630074007A007900470049006100330050005A0056005A00740077003D003D00",
-      "name": "torrelodones-alcobendas",
-      "jersey": "47",
-      "minutes": "34:51",
-      "points": 17
-    },
-    {
-      "id": "65004C004B006300640073004500570039006F0043004800390065004F0071005000710031004900630051003D003D00",
-      "name": "alcobendas-sbajnr",
+      "slug": "s67-jnr-oro-f1-g1-j06-alcobendas-sbajnr",
       "jersey": "47",
       "minutes": "16:08",
       "points": 6
     },
     {
-      "id": "6C0055006300460049006B004D006E0049006C0070006400770066007A004B003700770072005000300077003D003D00",
-      "name": "alcobendas-alcorcon",
+      "slug": "s67-jnr-oro-f1-g1-j07-torrejon-alcobendas",
       "jersey": "47",
-      "minutes": "25:42",
-      "points": 15
+      "minutes": "14:21",
+      "points": 6
     },
     {
-      "id": "6D006B0075002B0034006400580065006F004500650070004C0050006600690052002F0036004B00460051003D003D00",
-      "name": "alcobendas-estudiantes",
+      "slug": "s67-jnr-oro-f1-g1-j08-alcobendas-sanjorge",
+      "jersey": "47",
+      "minutes": "19:42",
+      "points": 6
+    },
+    {
+      "slug": "s67-jnr-oro-f1-g1-j09-alcobendas-canoe",
+      "jersey": "47",
+      "minutes": "22:22",
+      "points": 7
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j01-alcobendas-estudiantes",
       "jersey": "47",
       "minutes": "36:24",
       "points": 20
     },
     {
-      "id": "710059003300380057006C00730054006600380062004800350063004D006C004A00320063005100590041003D003D00",
-      "name": "zentro-alcobendas",
+      "slug": "s67-kdt-oro-f1-g2-j02-torrelodones-alcobendas",
+      "jersey": "47",
+      "minutes": "34:51",
+      "points": 17
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j03-alcobendas-alcorcon",
+      "jersey": "47",
+      "minutes": "25:42",
+      "points": 15
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j04-alcobendas-laso",
+      "jersey": "47",
+      "minutes": "33:06",
+      "points": 25
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j05-zentro-alcobendas",
       "jersey": "47",
       "minutes": "27:02",
       "points": 17
     },
     {
-      "id": "7A0063006B003900500056006C0047006B0075006400570035003100630070003800450044004100460041003D003D00",
-      "name": "alcobendas-sanjorge",
+      "slug": "s67-kdt-oro-f1-g2-j07-alcobendas-torrelodones",
       "jersey": "47",
-      "minutes": "19:42",
-      "points": 6
+      "minutes": "26:00",
+      "points": 15
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j08-alcorcon-alcobendas",
+      "jersey": "47",
+      "minutes": "33:52",
+      "points": 25
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j09-laso-alcobendas",
+      "jersey": "47",
+      "minutes": "23:22",
+      "points": 23
     }
   ]
 }

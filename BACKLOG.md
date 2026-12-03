@@ -3,7 +3,6 @@
 ## To Do list
 
 - encima de la tabla de clasificación, poner un enlace al FMB calendario, jornadas y clasificación???
-- standings: actualizar manualmente las clasificaciones para cadete plata y junior
 - web: play-by-play: mostrar el número de faltas cometidas que lleva cada jugador
 - sync: generar ficheros sobre jugadores, con estadísticas de cada jugador en cada partido (puntos, rebotes, asistencias, valoración…)
 - web: ampliar el boxscore con más columnas (tiros, rebotes, asistencias…)
@@ -12,6 +11,7 @@
 
 ## Done list
 
+- 2026-12-03: standings: actualizar manualmente las clasificaciones para cadete plata y junior
 - 2026-11-30: sync y web: `timelyScores` ya no se genera; la web calcula la evolución del marcador al vuelo desde el play-by-play
 - 2026-11-28: web: videos de los partidos de la temporada 2025-26
 - 2026-11-27: web: play-by-play: faltas recibidas

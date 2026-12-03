@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { test } from 'vitest';
-import { buildPlayers } from './build-players.js';
+import { buildPlayers, compareGames } from './build-players.js';
 
 function fixture(t) {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'gen11-players-'));
@@ -17,6 +17,29 @@ function fixture(t) {
     { name: 'FUNDAL ALCOBENDAS "A"', slug: 'alcobendas' },
     { name: 'OPONENTE', slug: 'oponente' },
   ]);
+  write(path.join(dataDir, 'competitions.json'), {
+    competitions: [
+      { id: 'c1', phases: [{ id: 'f1', groups: [{ id: 'g1' }, { id: 'g2' }] }, { id: 'f2' }] },
+      { id: 'c2', phases: [{ id: 'f1', groups: [{ id: 'g1' }] }] },
+    ],
+  });
+  write(path.join(dataDir, 'c1.json'), {
+    phases: [
+      {
+        id: 'f1',
+        groups: [
+          { id: 'g1', rounds: [] },
+          { id: 'g2', rounds: [] },
+        ],
+      },
+      { id: 'f2', rounds: [] },
+    ],
+    'pending-games': [],
+  });
+  write(path.join(dataDir, 'c2.json'), {
+    phases: [{ id: 'f1', groups: [{ id: 'g1', rounds: [] }] }],
+    'pending-games': [],
+  });
   return { dataDir, scores, stats, config: { paths: { gamesScores: scores, gamesStats: stats } } };
 }
 
@@ -24,7 +47,29 @@ function write(file, value) {
   fs.writeFileSync(file, JSON.stringify(value));
 }
 
-function game(f, id, { side = 'local', playerId = 619393, photo = 'foto', points = 25 } = {}) {
+function place(f, id, { competition = 'c1', phase = 'f1', group = 'g1', round = 'j01' } = {}, side = 'local') {
+  const file = path.join(f.dataDir, `${competition}.json`);
+  const tree = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const phaseData = tree.phases.find((item) => item.id === phase);
+  const parent = group === null ? phaseData : phaseData.groups.find((item) => item.id === group);
+  let roundData = parent.rounds.find((item) => item.id === round);
+  if (!roundData) {
+    roundData = { id: round, games: [] };
+    parent.rounds.push(roundData);
+  }
+  if (!roundData.games.some((item) => item.id === id)) {
+    roundData.games.push({
+      id,
+      date: '2026-01-01T00:00:00Z',
+      home: { slug: side === 'local' ? 'alcobendas' : 'oponente' },
+      away: { slug: side === 'local' ? 'oponente' : 'alcobendas' },
+    });
+  }
+  write(file, tree);
+}
+
+function game(f, id, { side = 'local', playerId = 619393, photo = 'foto', points = 25, position } = {}) {
+  place(f, id, position, side);
   const otherSide = side === 'local' ? 'visitante' : 'local';
   const score = {
     resultado: 'correcto',
@@ -67,11 +112,21 @@ test('builds player histories from both sides, including changed matching IDs an
   assert.deepEqual(result(f, '619393'), {
     id: '619393',
     games: [
-      { id: 'AAA', name: 'alcobendas-oponente', jersey: '47', minutes: '33:52', points: 25 },
-      { id: 'BBB', name: 'oponente-alcobendas', jersey: '47', minutes: '33:52', points: 6 },
+      {
+        slug: 'c1-f1-g1-j01-alcobendas-oponente',
+        jersey: '47',
+        minutes: '33:52',
+        points: 25,
+      },
+      {
+        slug: 'c1-f1-g1-j01-oponente-alcobendas',
+        jersey: '47',
+        minutes: '33:52',
+        points: 6,
+      },
     ],
   });
-  assert.equal(result(f, '501546').games[0].id, 'CCC');
+  assert.equal(result(f, '501546').games[0].slug, 'c1-f1-g1-j01-alcobendas-oponente');
   assert.deepEqual(result(f, '999'), { id: '999', games: [] });
 });
 
@@ -80,23 +135,36 @@ test('rebuilds histories instead of appending or retaining removed games', async
   game(f, 'AAA');
   game(f, 'BBB');
   await buildPlayers(f.config, { dataDir: f.dataDir });
+  const unrelated = path.join(f.dataDir, 'players', '123.json');
+  write(unrelated, { id: '123', games: [{ id: 'preserved' }] });
   fs.unlinkSync(path.join(f.scores, 'BBB.json'));
   fs.unlinkSync(path.join(f.stats, 'BBB.json'));
   game(f, 'AAA', { points: 10 });
   await buildPlayers(f.config, { dataDir: f.dataDir });
   assert.deepEqual(result(f, '619393').games, [
-    { id: 'AAA', name: 'alcobendas-oponente', jersey: '47', minutes: '33:52', points: 10 },
+    {
+      slug: 'c1-f1-g1-j01-alcobendas-oponente',
+      jersey: '47',
+      minutes: '33:52',
+      points: 10,
+    },
   ]);
+  assert.deepEqual(JSON.parse(fs.readFileSync(unrelated, 'utf8')), { id: '123', games: [{ id: 'preserved' }] });
 });
 
 test('rejects missing or ambiguous matches without replacing existing player files', async (t) => {
   const f = fixture(t);
-  const { stats } = game(f, 'AAA');
+  const { score, stats } = game(f, 'AAA');
   await buildPlayers(f.config, { dataDir: f.dataDir });
   const previous = result(f, '619393');
   fs.unlinkSync(path.join(f.stats, 'AAA.json'));
   await assert.rejects(buildPlayers(f.config, { dataDir: f.dataDir }), /Missing score or stats/);
   assert.deepEqual(result(f, '619393'), previous);
+  write(path.join(f.stats, 'AAA.json'), stats);
+  fs.unlinkSync(path.join(f.scores, 'AAA.json'));
+  await assert.rejects(buildPlayers(f.config, { dataDir: f.dataDir }), /Missing score or stats/);
+  assert.deepEqual(result(f, '619393'), previous);
+  write(path.join(f.scores, 'AAA.json'), score);
   stats.estadisticas.estadisticasequipolocal.push(stats.estadisticas.estadisticasequipolocal[0]);
   write(path.join(f.stats, 'AAA.json'), stats);
   await assert.rejects(buildPlayers(f.config, { dataDir: f.dataDir }), /Cannot uniquely match/);
@@ -108,13 +176,76 @@ test('rejects invalid player IDs, unknown teams and invalid statistics', async (
   write(path.join(f.dataDir, 'players.json'), { players: ['619393', '619393'] });
   await assert.rejects(buildPlayers(f.config, { dataDir: f.dataDir }), /Invalid player IDs/);
   write(path.join(f.dataDir, 'players.json'), { players: ['619393'] });
-  const { score, stats } = game(f, 'AAA');
-  score.partido.visitante = 'UNKNOWN';
-  write(path.join(f.scores, 'AAA.json'), score);
-  await assert.rejects(buildPlayers(f.config, { dataDir: f.dataDir }), /Cannot uniquely resolve visitante team/);
-  score.partido.visitante = 'OPONENTE';
-  write(path.join(f.scores, 'AAA.json'), score);
+  const { stats } = game(f, 'AAA');
+  const treeFile = path.join(f.dataDir, 'c1.json');
+  const tree = JSON.parse(fs.readFileSync(treeFile, 'utf8'));
+  const away = tree.phases[0].groups[0].rounds[0].games[0].away;
+  away.slug = 'unknown';
+  write(treeFile, tree);
+  await assert.rejects(buildPlayers(f.config, { dataDir: f.dataDir }), /Team not found/);
+  away.slug = 'oponente';
+  write(treeFile, tree);
   stats.estadisticas.estadisticasequipolocal[0].tiempo_jugado = 'invalid';
   write(path.join(f.stats, 'AAA.json'), stats);
   await assert.rejects(buildPlayers(f.config, { dataDir: f.dataDir }), /Invalid player statistics/);
+});
+
+test('orders games by competition, phase, group and round with game ID as tie-breaker', async (t) => {
+  const f = fixture(t);
+  game(f, 'AAA', { position: { competition: 'c2', phase: 'f1', group: 'g1', round: 'j01' } });
+  game(f, 'BBB', { position: { competition: 'c1', phase: 'f2', group: null, round: 'j01' } });
+  game(f, 'CCC', { position: { competition: 'c1', phase: 'f1', group: 'g2', round: 'j01' } });
+  game(f, 'DDD', { position: { competition: 'c1', phase: 'f1', group: 'g1', round: 'j02' } });
+  game(f, 'FFF', { side: 'visitante' });
+  game(f, 'EEE');
+  await buildPlayers(f.config, { dataDir: f.dataDir });
+  const games = result(f, '619393').games;
+  assert.deepEqual(
+    games.map((item) => item.slug),
+    [
+      'c1-f1-g1-j01-alcobendas-oponente',
+      'c1-f1-g1-j01-oponente-alcobendas',
+      'c1-f1-g1-j02-alcobendas-oponente',
+      'c1-f1-g2-j01-alcobendas-oponente',
+      'c1-f2-j01-alcobendas-oponente',
+      'c2-f1-g1-j01-alcobendas-oponente',
+    ],
+  );
+});
+
+test('orders an absent group before a group ID', () => {
+  const grouped = { id: 'AAA', competition: 'c1', phase: 'f1', group: 'g1', round: 'j01' };
+  const ungrouped = { ...grouped, group: null };
+  assert.deepEqual([grouped, ungrouped].sort(compareGames), [ungrouped, grouped]);
+});
+
+test('ignores pending games and unrelated downloads and skips games without downloads', async (t) => {
+  const f = fixture(t);
+  game(f, 'AAA');
+  place(f, 'BBB');
+  place(f, 'not-a-hex-id');
+  const treeFile = path.join(f.dataDir, 'c1.json');
+  const tree = JSON.parse(fs.readFileSync(treeFile, 'utf8'));
+  tree['pending-games'].push({ id: 'CCC', date: '2026-01-01T00:00:00Z' });
+  write(treeFile, tree);
+  write(path.join(f.scores, 'CCC.json'), { unrelated: true });
+  write(path.join(f.stats, 'DDD.json'), { unrelated: true });
+  await buildPlayers(f.config, { dataDir: f.dataDir });
+  assert.deepEqual(
+    result(f, '619393').games.map((item) => item.slug),
+    ['c1-f1-g1-j01-alcobendas-oponente'],
+  );
+});
+
+test('rejects duplicate game positions and missing trees without replacing histories', async (t) => {
+  const f = fixture(t);
+  game(f, 'AAA');
+  await buildPlayers(f.config, { dataDir: f.dataDir });
+  const previous = result(f, '619393');
+  place(f, 'AAA', { competition: 'c2', phase: 'f1', group: 'g1', round: 'j01' });
+  await assert.rejects(buildPlayers(f.config, { dataDir: f.dataDir }), /Duplicate game ID/);
+  assert.deepEqual(result(f, '619393'), previous);
+  fs.unlinkSync(path.join(f.dataDir, 'c2.json'));
+  await assert.rejects(buildPlayers(f.config, { dataDir: f.dataDir }), /Missing competition tree/);
+  assert.deepEqual(result(f, '619393'), previous);
 });

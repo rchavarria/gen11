@@ -7,8 +7,9 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
-const { DATA_DIR, loadTeams, normalizeName } = require('./core/competitions');
+const { DATA_DIR, computeSlug, loadTeams, placedGames, readCompetitionTrees } = require('./core/competitions');
 const { loadConfig } = require('./core/config');
+const { isValidGame } = require('./core/games');
 
 function readJson(file) {
   try {
@@ -30,7 +31,7 @@ function readPlayerIds(file) {
   return players;
 }
 
-function indexDownloads(dir) {
+function indexDownloads(dir, gameIds) {
   const files = new Map();
   function visit(directory) {
     for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
@@ -39,7 +40,8 @@ function indexDownloads(dir) {
         visit(file);
       } else if (entry.isFile() && entry.name.endsWith('.json')) {
         const id = path.basename(entry.name, '.json');
-        if (!id || files.has(id)) throw new Error(`Duplicate or empty game ID in ${directory}: ${id}`);
+        if (!gameIds.has(id)) continue;
+        if (files.has(id)) throw new Error(`Duplicate game ID in ${directory}: ${id}`);
         files.set(id, file);
       }
     }
@@ -48,31 +50,7 @@ function indexDownloads(dir) {
   return files;
 }
 
-function normalizeTeamName(name) {
-  return normalizeName(name).replace(/['‘’]/g, '"');
-}
-
-function teamIndex(teams) {
-  const index = new Map();
-  for (const team of new Set(teams.values())) {
-    const name = normalizeTeamName(team.name);
-    const matches = index.get(name) || [];
-    matches.push(team.slug);
-    index.set(name, matches);
-  }
-  return index;
-}
-
-function gameName(match, teams, gameId) {
-  const slugs = ['local', 'visitante'].map((side) => {
-    const matches = teams.get(normalizeTeamName(match?.[side])) || [];
-    if (matches.length !== 1) throw new Error(`Cannot uniquely resolve ${side} team in game ${gameId}.`);
-    return matches[0];
-  });
-  return slugs.join('-');
-}
-
-function playerGame(gameId, name, player, rows) {
+function playerGame(gameId, slug, player, rows) {
   if (typeof player.IdJugadorFoto !== 'string' || !player.IdJugadorFoto) {
     throw new Error(`Missing player matching ID in game ${gameId}.`);
   }
@@ -88,18 +66,52 @@ function playerGame(gameId, name, player, rows) {
   ) {
     throw new Error(`Invalid player statistics for ${player.IdJugador} in game ${gameId}.`);
   }
-  return { id: gameId, name, jersey: stats.dorsal, minutes: stats.tiempo_jugado, points: stats.puntos };
+  return {
+    slug,
+    jersey: stats.dorsal,
+    minutes: stats.tiempo_jugado,
+    points: stats.puntos,
+  };
+}
+
+function compareGames(a, b) {
+  for (const field of ['competition', 'phase', 'group', 'round', 'id']) {
+    const left = a[field];
+    const right = b[field];
+    if (left === right) continue;
+    if (left === null) return -1;
+    if (right === null) return 1;
+    return left < right ? -1 : 1;
+  }
+  return 0;
 }
 
 async function buildPlayers(config, { dataDir = DATA_DIR } = {}) {
   const ids = readPlayerIds(path.join(dataDir, 'players.json'));
   const histories = new Map(ids.map((id) => [id, []]));
-  const teams = teamIndex(await loadTeams(dataDir));
-  const scores = indexDownloads(config.paths.gamesScores);
-  const stats = indexDownloads(config.paths.gamesStats);
-  const gameIds = [...new Set([...scores.keys(), ...stats.keys()])].sort();
+  const trees = await readCompetitionTrees(dataDir);
+  const games = [];
+  const gameIds = new Set();
+  for (const { competition, tree } of trees) {
+    const file = path.join(dataDir, `${competition.id}.json`);
+    if (!fs.existsSync(file)) throw new Error(`Missing competition tree: ${file}`);
+    for (const { game, position } of placedGames(tree)) {
+      if (!isValidGame(game)) {
+        console.warn(`Skipping game with invalid ID in ${competition.id} ${position.phase} ${position.round}.`);
+        continue;
+      }
+      if (gameIds.has(game.id)) throw new Error(`Duplicate game ID in competition trees: ${game.id}`);
+      gameIds.add(game.id);
+      games.push({ game, competition: competition.id, position });
+    }
+  }
+  const teams = await loadTeams(dataDir);
+  const scores = indexDownloads(config.paths.gamesScores, gameIds);
+  const stats = indexDownloads(config.paths.gamesStats, gameIds);
 
-  for (const gameId of gameIds) {
+  for (const { game, competition, position } of games) {
+    const gameId = game.id;
+    if (!scores.has(gameId) && !stats.has(gameId)) continue;
     if (!scores.has(gameId) || !stats.has(gameId)) {
       throw new Error(`Missing score or stats download for game ${gameId}.`);
     }
@@ -121,15 +133,24 @@ async function buildPlayers(config, { dataDir = DATA_DIR } = {}) {
         if (!histories.has(id)) continue;
         if (found.has(id)) throw new Error(`Duplicate player ${id} in game ${gameId}.`);
         found.add(id);
-        const name = gameName(score.partido, teams, gameId);
-        histories.get(id).push(playerGame(gameId, name, player, rows));
+        const slug = computeSlug(competition, position, game, teams);
+        histories.get(id).push({
+          id: gameId,
+          competition,
+          phase: position.phase,
+          group: position.group ?? null,
+          round: position.round,
+          data: playerGame(gameId, slug, player, rows),
+        });
       }
     }
   }
 
   const output = path.join(dataDir, 'players');
   fs.mkdirSync(output, { recursive: true });
-  for (const [id, games] of histories) {
+  for (const [id, entries] of histories) {
+    const games = entries.sort(compareGames).map((entry) => entry.data);
+    histories.set(id, games);
     fs.writeFileSync(path.join(output, `${id}.json`), `${JSON.stringify({ id, games }, null, 2)}\n`, 'utf8');
   }
   console.log(`${histories.size} player files written to ${output}`);
@@ -147,4 +168,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { buildPlayers };
+module.exports = { buildPlayers, compareGames };

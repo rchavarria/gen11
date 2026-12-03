@@ -372,13 +372,13 @@
                   "venue": "arroyo",
                   "home": {
                     "slug": "fuenlabrada",
-                    "score": null
+                    "score": 103
                   },
                   "away": {
                     "slug": "sba",
-                    "score": null
+                    "score": 105
                   },
-                  "downloaded": false
+                  "downloaded": true
                 }
               ]
             },

@@ -1339,14 +1339,14 @@
     "date": "2026-12-02T19:30:00Z",
     "venue": "arroyo",
     "category": "Cadete Masculino LIGA AHORRAMAS",
-    "played": false,
+    "played": true,
     "home": {
       "club": "fuenlabrada",
-      "score": null
+      "score": 103
     },
     "away": {
       "club": "sba",
-      "score": null
+      "score": 105
     }
   },
   {

@@ -12,7 +12,7 @@ function fixture(t) {
   const scores = path.join(root, 'scores');
   const stats = path.join(root, 'stats');
   for (const dir of [dataDir, scores, stats]) fs.mkdirSync(dir);
-  write(path.join(dataDir, 'players.json'), { players: ['619393', '501546', '999'] });
+  write(path.join(dataDir, 'players.json'), { players: ['619393'] });
   write(path.join(dataDir, 'teams.json'), [
     { name: 'FUNDAL ALCOBENDAS "A"', slug: 'alcobendas' },
     { name: 'OPONENTE', slug: 'oponente' },
@@ -47,7 +47,12 @@ function write(file, value) {
   fs.writeFileSync(file, JSON.stringify(value));
 }
 
-function place(f, id, { competition = 'c1', phase = 'f1', group = 'g1', round = 'j01' } = {}, side = 'local') {
+function place(
+  f,
+  id,
+  { competition = 'c1', phase = 'f1', group = 'g1', round = 'j01', date = '2026-01-01T00:00:00Z' } = {},
+  side = 'local',
+) {
   const file = path.join(f.dataDir, `${competition}.json`);
   const tree = JSON.parse(fs.readFileSync(file, 'utf8'));
   const phaseData = tree.phases.find((item) => item.id === phase);
@@ -60,7 +65,7 @@ function place(f, id, { competition = 'c1', phase = 'f1', group = 'g1', round = 
   if (!roundData.games.some((item) => item.id === id)) {
     roundData.games.push({
       id,
-      date: '2026-01-01T00:00:00Z',
+      date,
       home: { slug: side === 'local' ? 'alcobendas' : 'oponente' },
       away: { slug: side === 'local' ? 'oponente' : 'alcobendas' },
     });
@@ -68,7 +73,11 @@ function place(f, id, { competition = 'c1', phase = 'f1', group = 'g1', round = 
   write(file, tree);
 }
 
-function game(f, id, { side = 'local', playerId = 619393, photo = 'foto', points = 25, position } = {}) {
+function game(
+  f,
+  id,
+  { side = 'local', playerId = 619393, photo = 'foto', points = 25, position, name = 'NOMBRE' } = {},
+) {
   place(f, id, position, side);
   const otherSide = side === 'local' ? 'visitante' : 'local';
   const score = {
@@ -86,7 +95,7 @@ function game(f, id, { side = 'local', playerId = 619393, photo = 'foto', points
   score.EnVivoJugadoresOTT[side === 'local' ? 'JugadoresEnVivoLocal' : 'JugadoresEnVivoVisitante'].push({
     IdJugador: playerId,
     IdJugadorFoto: photo,
-    Nombre: 'NOMBRE',
+    Nombre: name,
   });
   stats.estadisticas[`estadisticasequipo${side}`].push({
     componente_id: photo,
@@ -103,14 +112,16 @@ function result(f, id) {
   return JSON.parse(fs.readFileSync(path.join(f.dataDir, 'players', `${id}.json`), 'utf8'));
 }
 
-test('builds player histories from both sides, including changed matching IDs and empty histories', async (t) => {
+test('builds player histories from both sides, including changed matching IDs', async (t) => {
   const f = fixture(t);
+  write(path.join(f.dataDir, 'players.json'), { players: ['619393', '501546'] });
   game(f, 'BBB', { side: 'visitante', photo: 'other-photo', points: 6 });
   game(f, 'AAA', { photo: 'photo', points: 25 });
   game(f, 'CCC', { playerId: 501546 });
   await buildPlayers(f.config, { dataDir: f.dataDir });
   assert.deepEqual(result(f, '619393'), {
     id: '619393',
+    name: 'No',
     games: [
       {
         slug: 'c1-f1-g1-j01-alcobendas-oponente',
@@ -127,7 +138,6 @@ test('builds player histories from both sides, including changed matching IDs an
     ],
   });
   assert.equal(result(f, '501546').games[0].slug, 'c1-f1-g1-j01-alcobendas-oponente');
-  assert.deepEqual(result(f, '999'), { id: '999', games: [] });
 });
 
 test('rebuilds histories instead of appending or retaining removed games', async (t) => {
@@ -242,4 +252,49 @@ test('rejects duplicate game positions and missing trees without replacing histo
   fs.unlinkSync(path.join(f.dataDir, 'c2.json'));
   await assert.rejects(buildPlayers(f.config, { dataDir: f.dataDir }), /Missing competition tree/);
   assert.deepEqual(result(f, '619393'), previous);
+});
+
+test('simplifies the most recent name and retains the first on a date tie', async (t) => {
+  const f = fixture(t);
+  game(f, 'AAA', {
+    name: 'Otro Apellido, Primer Nombre',
+    position: { date: '2026-01-01T10:00:00Z' },
+  });
+  game(f, 'BBB', {
+    name: '  ÑATO   ÁLVAREZ, íÑIGO  JOSÉ ',
+    position: { date: '2026-01-02T10:00:00Z' },
+  });
+  game(f, 'CCC', {
+    name: 'DISTINTO, EMPATE',
+    position: { date: '2026-01-02T10:00:00Z' },
+  });
+  await buildPlayers(f.config, { dataDir: f.dataDir });
+  assert.equal(result(f, '619393').name, 'Na Al, In Jo');
+  game(f, 'DDD', {
+    name: 'NOMBRE',
+    position: { date: '2026-01-03T10:00:00Z' },
+  });
+  await buildPlayers(f.config, { dataDir: f.dataDir });
+  assert.equal(result(f, '619393').name, 'No');
+});
+
+test('simplifies name words and handles missing names as NOMBRE', async (t) => {
+  const f = fixture(t);
+  game(f, 'AAA', { name: 'Valderrama Pérez, Juanito' });
+  await buildPlayers(f.config, { dataDir: f.dataDir });
+  assert.equal(result(f, '619393').name, 'Va Pe, Ju');
+  game(f, 'AAA', { name: null });
+  await buildPlayers(f.config, { dataDir: f.dataDir });
+  assert.equal(result(f, '619393').name, 'No');
+});
+
+test('fails before overwriting histories when any selected player has no games', async (t) => {
+  const f = fixture(t);
+  game(f, 'AAA');
+  await buildPlayers(f.config, { dataDir: f.dataDir });
+  const previous = result(f, '619393');
+  write(path.join(f.dataDir, 'players.json'), { players: ['619393', '999'] });
+  await assert.rejects(buildPlayers(f.config, { dataDir: f.dataDir }), /No games found for player 999/);
+  assert.deepEqual(result(f, '619393'), previous);
+  assert.equal(fs.existsSync(path.join(f.dataDir, 'players', '999.json')), false);
 });

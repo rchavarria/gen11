@@ -50,6 +50,24 @@ function indexDownloads(dir, gameIds) {
   return files;
 }
 
+function simplifyName(name) {
+  return name
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .split(',')
+    .map((part) =>
+      part
+        .trim()
+        .split(/\s+/)
+        .map((word) => {
+          const letters = Array.from(word.toLowerCase()).slice(0, 2);
+          return letters.length ? letters[0].toUpperCase() + letters.slice(1).join('') : '';
+        })
+        .join(' '),
+    )
+    .join(', ');
+}
+
 function playerGame(gameId, slug, player, rows) {
   if (typeof player.IdJugadorFoto !== 'string' || !player.IdJugadorFoto) {
     throw new Error(`Missing player matching ID in game ${gameId}.`);
@@ -77,6 +95,7 @@ function playerGame(gameId, slug, player, rows) {
 async function buildPlayers(config, { dataDir = DATA_DIR } = {}) {
   const ids = readPlayerIds(path.join(dataDir, 'players.json'));
   const histories = new Map(ids.map((id) => [id, []]));
+  const names = new Map();
   const trees = await readCompetitionTrees(dataDir);
   const games = [];
   const gameIds = new Set();
@@ -123,15 +142,30 @@ async function buildPlayers(config, { dataDir = DATA_DIR } = {}) {
         found.add(id);
         const slug = computeSlug(competition, position, game, teams);
         histories.get(id).push(playerGame(gameId, slug, player, rows));
+        if (!names.has(id) || game.date > names.get(id).date) {
+          let name = player.Nombre;
+          if (typeof name !== 'string' || !name.trim()) {
+            console.warn(`Missing player name for ${id} in game ${gameId}; using NOMBRE.`);
+            name = 'NOMBRE';
+          }
+          names.set(id, { date: game.date, name: simplifyName(name) });
+        }
       }
     }
   }
 
+  for (const id of ids) {
+    if (!names.has(id)) throw new Error(`No games found for player ${id}.`);
+  }
   const output = path.join(dataDir, 'players');
   fs.mkdirSync(output, { recursive: true });
   for (const [id, games] of histories) {
     games.sort((a, b) => (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0));
-    fs.writeFileSync(path.join(output, `${id}.json`), `${JSON.stringify({ id, games }, null, 2)}\n`, 'utf8');
+    fs.writeFileSync(
+      path.join(output, `${id}.json`),
+      `${JSON.stringify({ id, name: names.get(id).name, games }, null, 2)}\n`,
+      'utf8',
+    );
   }
   console.log(`${histories.size} player files written to ${output}`);
   return histories;

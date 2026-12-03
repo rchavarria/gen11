@@ -2,6 +2,7 @@
 
 ## To Do list
 
+- encima de la tabla de clasificación, poner un enlace al FMB calendario, jornadas y clasificación???
 - standings: actualizar manualmente las clasificaciones para cadete plata y junior
 - web: play-by-play: mostrar el número de faltas cometidas que lleva cada jugador
 - sync: generar ficheros sobre jugadores, con estadísticas de cada jugador en cada partido (puntos, rebotes, asistencias, valoración…)

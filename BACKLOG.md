@@ -11,6 +11,7 @@
 
 ## Done list
 
+- 2026-12-03: sync: generar ficheros sobre jugadores, con estadísticas de cada jugador en cada partido. he comenzado con poquitos datos y poquitos jugadores
 - 2026-12-03: standings: actualizar manualmente las clasificaciones para cadete plata y junior
 - 2026-11-30: sync y web: `timelyScores` ya no se genera; la web calcula la evolución del marcador al vuelo desde el play-by-play
 - 2026-11-28: web: videos de los partidos de la temporada 2025-26

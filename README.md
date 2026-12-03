@@ -44,6 +44,24 @@ node src/download-games.js
 node src/renew-key.js
 ```
 
+## Build player histories
+
+Run `npm run build-players` independently of sync and build-data. It reads
+`src/data/players.json` (a `players` array of positive player ID strings),
+the local score and stats downloads configured in `config.json`, and
+`src/data/teams.json`. It traverses games placed in rounds in the competition
+trees from `src/data/competitions.json`, and rebuilds `src/data/players/<id>.json`
+for each selected player without making API requests. Pending games and
+downloads not referenced by a round are ignored.
+
+Each file contains the player `id`, a shortened `name` from their latest game,
+and `games`, whose entries contain the game `slug`, `jersey`, `minutes` as
+`MM:SS`, and `points`. Each word in the name is reduced to two unaccented
+letters; this does not guarantee anonymity. Games are sorted by slug.
+Games with neither download are skipped; an unpaired download,
+unresolved team, ambiguous player match or selected player without games stops
+the build rather than producing incomplete data.
+
 ## Data sources and outputs
 
 | Under `src/data/`    | Purpose                                                                                                                                                                                                                                                               |

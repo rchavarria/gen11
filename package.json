@@ -6,6 +6,7 @@
   "license": "MIT",
   "scripts": {
     "build-data": "node src/build-data.js",
+    "build-players": "node src/build-players.js",
     "sync": "node src/sync.js",
     "dev": "vite",
     "build": "vite build",

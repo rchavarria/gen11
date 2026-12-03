@@ -433,6 +433,20 @@
               "id": "j10",
               "games": [
                 {
+                  "id": "7700740053006200520066007100330063007000480045006E0039002B0034007500370037005500590041003D003D00",
+                  "date": "2026-12-09T17:45:00Z",
+                  "venue": "diaz-miguel",
+                  "home": {
+                    "slug": "sanjorge",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "fuenlabrada",
+                    "score": null
+                  },
+                  "downloaded": false
+                },
+                {
                   "id": "590030007A004A004D0079006D00690036004B004D004300740069004100790044002F0067003600490051003D003D00",
                   "date": "2026-12-12T19:30:00Z",
                   "venue": "circular",
@@ -442,20 +456,6 @@
                   },
                   "away": {
                     "slug": "sba",
-                    "score": null
-                  },
-                  "downloaded": false
-                },
-                {
-                  "id": "7700740053006200520066007100330063007000480045006E0039002B0034007500370037005500590041003D003D00",
-                  "date": "2026-12-13T00:00:00Z",
-                  "venue": "diaz-miguel",
-                  "home": {
-                    "slug": "sanjorge",
-                    "score": null
-                  },
-                  "away": {
-                    "slug": "fuenlabrada",
                     "score": null
                   },
                   "downloaded": false

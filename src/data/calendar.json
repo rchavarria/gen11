@@ -1380,6 +1380,21 @@
     }
   },
   {
+    "slug": "s67-kdt-oro-f1-g1-j10-sanjorge-fuenlabrada",
+    "date": "2026-12-09T17:45:00Z",
+    "venue": "diaz-miguel",
+    "category": "Cadete Masculino LIGA AHORRAMAS",
+    "played": false,
+    "home": {
+      "club": "sanjorge",
+      "score": null
+    },
+    "away": {
+      "club": "fuenlabrada",
+      "score": null
+    }
+  },
+  {
     "slug": "s67-kdt-oro-f1-g1-j10-distrito-sba",
     "date": "2026-12-12T19:30:00Z",
     "venue": "circular",
@@ -1391,21 +1406,6 @@
     },
     "away": {
       "club": "sba",
-      "score": null
-    }
-  },
-  {
-    "slug": "s67-kdt-oro-f1-g1-j10-sanjorge-fuenlabrada",
-    "date": "2026-12-13T00:00:00Z",
-    "venue": "diaz-miguel",
-    "category": "Cadete Masculino LIGA AHORRAMAS",
-    "played": false,
-    "home": {
-      "club": "sanjorge",
-      "score": null
-    },
-    "away": {
-      "club": "fuenlabrada",
       "score": null
     }
   },

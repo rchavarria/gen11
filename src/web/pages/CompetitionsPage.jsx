@@ -127,6 +127,13 @@ export default function CompetitionsPage() {
     if (selectedRound?.id === round.id) scrollToRound(round.id);
   }
 
+  function navigateToStandings() {
+    const nextParams = new URLSearchParams(params);
+    nextParams.delete('r');
+    setParams(nextParams);
+    gamesRef.current?.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
   const phaseGroupId = phaseOption?.id ?? null;
 
   return (
@@ -180,11 +187,7 @@ export default function CompetitionsPage() {
                 >
                   <span aria-hidden="true">◀️</span>
                 </button>
-                <button
-                  type="button"
-                  className="competitions__chip"
-                  onClick={() => gamesRef.current?.scrollTo({ top: 0, behavior: 'smooth' })}
-                >
+                <button type="button" className="competitions__chip" onClick={navigateToStandings}>
                   Clasificación
                 </button>
                 <button
@@ -220,8 +223,7 @@ export default function CompetitionsPage() {
             {standings?.length ? (
               // biome-ignore lint/a11y/noNoninteractiveTabindex: Keyboard users need to scroll the table horizontally.
               <section className="game-detail__table-scroll" aria-label="Tabla de clasificación" tabIndex={0}>
-                <table className="quarter-scores competitions__standings">
-                  <caption>{phaseOption.label}</caption>
+                <table className="quarter-scores competitions__standings" aria-label={phaseOption.label}>
                   <thead>
                     <tr>
                       <th scope="col">Equipo</th>

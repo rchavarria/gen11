@@ -123,12 +123,13 @@ test('ignores a phase/group selection that is invalid for the selected competiti
 });
 
 test('shows group standings before the rounds and scrolls to them using the middle chip', async () => {
-  renderPage('/?c=s67-kdt-oro&ph=f1&g=g1&r=j01');
+  renderPage('/?c=s67-kdt-oro&ph=f1&g=g1&r=j07');
 
   const firstRound = await screen.findByRole('region', { name: 'Jornada 1', exact: true });
   const standingsSection = screen.getByRole('region', { name: 'Clasificación', exact: true });
   expect(firstRound.previousElementSibling).toBe(standingsSection);
   const table = within(standingsSection).getByRole('table', { name: 'Primera fase · Grupo 1' });
+  expect(table.querySelector('caption')).toBeNull();
   const rows = within(table).getAllByRole('row');
   expect(rows).toHaveLength(7);
   expect(within(rows[1]).getByRole('rowheader')).toHaveTextContent('REAL MADRID');
@@ -148,10 +149,12 @@ test('shows group standings before the rounds and scrolls to them using the midd
   fireEvent.click(screen.getByRole('button', { name: 'Clasificación', exact: true }));
   expect(Element.prototype.scrollTo).toHaveBeenLastCalledWith({ top: 0, behavior: 'smooth' });
   expect(Element.prototype.scrollTo.mock.instances.at(-1)).toBe(firstRound.parentElement);
-  expect(screen.getByTestId('location')).toHaveTextContent('&r=j01');
+  expect(screen.getByTestId('location').textContent).toBe('?c=s67-kdt-oro&ph=f1&g=g1');
+  expect(screen.getByRole('button', { name: 'Atrás 1' })).toBeDisabled();
 
-  fireEvent.click(screen.getByRole('button', { name: 'Inicio' }));
-  expect(Element.prototype.scrollTo).toHaveBeenCalledTimes(2);
+  fireEvent.click(screen.getByRole('button', { name: 'Adelante 1' }));
+  expect(screen.getByTestId('location')).toHaveTextContent('&r=j02');
+  await waitFor(() => expect(Element.prototype.scrollTo).toHaveBeenCalledTimes(2));
 
   fireEvent.click(screen.getByRole('button', { name: 'Primera fase · Grupo 2' }));
   const groupTable = await screen.findByRole('table', { name: 'Primera fase · Grupo 2' });

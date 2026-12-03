@@ -129,57 +129,57 @@
               "standings": [
                 {
                   "team": "zentro-b",
-                  "gamesPlayed": 8,
-                  "wins": 7,
+                  "gamesPlayed": 9,
+                  "wins": 8,
                   "losses": 1,
-                  "pointsFor": 741,
-                  "pointsAgainst": 568,
+                  "pointsFor": 834,
+                  "pointsAgainst": 640,
+                  "points": 17
+                },
+                {
+                  "team": "alcobendas-b",
+                  "gamesPlayed": 9,
+                  "wins": 6,
+                  "losses": 3,
+                  "pointsFor": 679,
+                  "pointsAgainst": 578,
                   "points": 15
                 },
                 {
                   "team": "estudiantes-b",
-                  "gamesPlayed": 8,
+                  "gamesPlayed": 9,
                   "wins": 6,
-                  "losses": 2,
-                  "pointsFor": 645,
-                  "pointsAgainst": 554,
-                  "points": 14
-                },
-                {
-                  "team": "alcobendas-b",
-                  "gamesPlayed": 8,
-                  "wins": 5,
                   "losses": 3,
-                  "pointsFor": 594,
-                  "pointsAgainst": 518,
-                  "points": 13
+                  "pointsFor": 717,
+                  "pointsAgainst": 647,
+                  "points": 15
                 },
                 {
                   "team": "distrito-b",
-                  "gamesPlayed": 8,
-                  "wins": 3,
+                  "gamesPlayed": 9,
+                  "wins": 4,
                   "losses": 5,
-                  "pointsFor": 557,
-                  "pointsAgainst": 567,
-                  "points": 11
+                  "pointsFor": 646,
+                  "pointsAgainst": 614,
+                  "points": 13
                 },
                 {
                   "team": "atocha",
-                  "gamesPlayed": 8,
+                  "gamesPlayed": 9,
                   "wins": 2,
-                  "losses": 6,
-                  "pointsFor": 473,
-                  "pointsAgainst": 664,
-                  "points": 10
+                  "losses": 7,
+                  "pointsFor": 520,
+                  "pointsAgainst": 753,
+                  "points": 11
                 },
                 {
                   "team": "alcorcon-b",
-                  "gamesPlayed": 8,
+                  "gamesPlayed": 9,
                   "wins": 1,
-                  "losses": 7,
-                  "pointsFor": 533,
-                  "pointsAgainst": 672,
-                  "points": 9
+                  "losses": 8,
+                  "pointsFor": 593,
+                  "pointsAgainst": 757,
+                  "points": 10
                 }
               ]
             }

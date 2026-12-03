@@ -74,18 +74,6 @@ function playerGame(gameId, slug, player, rows) {
   };
 }
 
-function compareGames(a, b) {
-  for (const field of ['competition', 'phase', 'group', 'round', 'id']) {
-    const left = a[field];
-    const right = b[field];
-    if (left === right) continue;
-    if (left === null) return -1;
-    if (right === null) return 1;
-    return left < right ? -1 : 1;
-  }
-  return 0;
-}
-
 async function buildPlayers(config, { dataDir = DATA_DIR } = {}) {
   const ids = readPlayerIds(path.join(dataDir, 'players.json'));
   const histories = new Map(ids.map((id) => [id, []]));
@@ -134,23 +122,15 @@ async function buildPlayers(config, { dataDir = DATA_DIR } = {}) {
         if (found.has(id)) throw new Error(`Duplicate player ${id} in game ${gameId}.`);
         found.add(id);
         const slug = computeSlug(competition, position, game, teams);
-        histories.get(id).push({
-          id: gameId,
-          competition,
-          phase: position.phase,
-          group: position.group ?? null,
-          round: position.round,
-          data: playerGame(gameId, slug, player, rows),
-        });
+        histories.get(id).push(playerGame(gameId, slug, player, rows));
       }
     }
   }
 
   const output = path.join(dataDir, 'players');
   fs.mkdirSync(output, { recursive: true });
-  for (const [id, entries] of histories) {
-    const games = entries.sort(compareGames).map((entry) => entry.data);
-    histories.set(id, games);
+  for (const [id, games] of histories) {
+    games.sort((a, b) => (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0));
     fs.writeFileSync(path.join(output, `${id}.json`), `${JSON.stringify({ id, games }, null, 2)}\n`, 'utf8');
   }
   console.log(`${histories.size} player files written to ${output}`);
@@ -168,4 +148,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { buildPlayers, compareGames };
+module.exports = { buildPlayers };

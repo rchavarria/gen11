@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { test } from 'vitest';
-import { buildPlayers, compareGames } from './build-players.js';
+import { buildPlayers } from './build-players.js';
 
 function fixture(t) {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'gen11-players-'));
@@ -190,14 +190,14 @@ test('rejects invalid player IDs, unknown teams and invalid statistics', async (
   await assert.rejects(buildPlayers(f.config, { dataDir: f.dataDir }), /Invalid player statistics/);
 });
 
-test('orders games by competition, phase, group and round with game ID as tie-breaker', async (t) => {
+test('orders games by slug even when game IDs have a different order', async (t) => {
   const f = fixture(t);
   game(f, 'AAA', { position: { competition: 'c2', phase: 'f1', group: 'g1', round: 'j01' } });
   game(f, 'BBB', { position: { competition: 'c1', phase: 'f2', group: null, round: 'j01' } });
   game(f, 'CCC', { position: { competition: 'c1', phase: 'f1', group: 'g2', round: 'j01' } });
   game(f, 'DDD', { position: { competition: 'c1', phase: 'f1', group: 'g1', round: 'j02' } });
-  game(f, 'FFF', { side: 'visitante' });
-  game(f, 'EEE');
+  game(f, 'FFF');
+  game(f, 'EEE', { side: 'visitante' });
   await buildPlayers(f.config, { dataDir: f.dataDir });
   const games = result(f, '619393').games;
   assert.deepEqual(
@@ -211,12 +211,6 @@ test('orders games by competition, phase, group and round with game ID as tie-br
       'c2-f1-g1-j01-alcobendas-oponente',
     ],
   );
-});
-
-test('orders an absent group before a group ID', () => {
-  const grouped = { id: 'AAA', competition: 'c1', phase: 'f1', group: 'g1', round: 'j01' };
-  const ungrouped = { ...grouped, group: null };
-  assert.deepEqual([grouped, ungrouped].sort(compareGames), [ungrouped, grouped]);
 });
 
 test('ignores pending games and unrelated downloads and skips games without downloads', async (t) => {

@@ -28,6 +28,7 @@ const ACTION_TYPES = new Map([
   ['FALTA-RECIBIDA', 'foul-received'],
   ['TECNICA', 'technical-foul'],
   ['TECNICA-C1', 'technical-foul'],
+  ['TECNICA-C2', 'technical-foul'],
   ['DISRUPTIVA', 'disruptive-foul'],
   ['FLAGRANTE', 'flagrant-foul'],
   ['TANTIDEPORTIVA', 'unsportsmanlike-foul'],

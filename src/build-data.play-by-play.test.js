@@ -91,6 +91,18 @@ test('game details include playByPlay', () => {
   assert.equal(detail.playByPlay[0].type, 'assist');
 });
 
+test('game details preserve the timeline when a TECNICA-C2 action is present', () => {
+  const detail = buildGameDetail(
+    game,
+    clubs,
+    withActions(action, { ...action, autoincremental_id: '9', accion_tipo: 'TECNICA-C2', equipo_id: '2' }),
+  );
+  assert.deepEqual(detail.playByPlay, [
+    { id: 10, quarter: 2, clock: '00:05:30.5', type: 'assist', team: 'home', jersey: '05' },
+    { id: 9, quarter: 2, clock: '00:05:30.5', type: 'technical-foul', team: 'away', jersey: '05' },
+  ]);
+});
+
 test('invalid actions leave playByPlay empty and warn with the slug', (t) => {
   const warn = vi.spyOn(console, 'warn').mockImplementation(() => {});
   t.onTestFinished(() => warn.mockRestore());

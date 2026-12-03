@@ -1,0 +1,95 @@
+{
+  "id": "590953",
+  "games": [
+    {
+      "slug": "s56-kdt-oro-f1-g1-j01-realmadrid-alcobendas",
+      "jersey": "1",
+      "minutes": "16:56",
+      "points": 1
+    },
+    {
+      "slug": "s56-kdt-oro-f1-g1-j02-alcobendas-rozas",
+      "jersey": "1",
+      "minutes": "22:38",
+      "points": 3
+    },
+    {
+      "slug": "s56-kdt-oro-f1-g1-j06-alcobendas-realmadrid",
+      "jersey": "9",
+      "minutes": "10:47",
+      "points": 2
+    },
+    {
+      "slug": "s56-kdt-oro-f1-g1-j07-rozas-alcobendas",
+      "jersey": "9",
+      "minutes": "12:21",
+      "points": 2
+    },
+    {
+      "slug": "s56-kdt-oro-f1-g1-j10-alcobendas-fuenlabrada",
+      "jersey": "9",
+      "minutes": "00:00",
+      "points": 0
+    },
+    {
+      "slug": "s56-kdt-oro-f3-j01-torrelodones-alcobendas",
+      "jersey": "9",
+      "minutes": "16:33",
+      "points": 2
+    },
+    {
+      "slug": "s56-kdt-oro-playoffs-j01-zentro-alcobendas",
+      "jersey": "9",
+      "minutes": "18:46",
+      "points": 5
+    },
+    {
+      "slug": "s56-kdt-oro-playoffs-j02-alcobendas-zentro",
+      "jersey": "9",
+      "minutes": "23:40",
+      "points": 8
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j01-alcobendas-estudiantes",
+      "jersey": "9",
+      "minutes": "22:02",
+      "points": 7
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j02-torrelodones-alcobendas",
+      "jersey": "9",
+      "minutes": "29:15",
+      "points": 11
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j03-alcobendas-alcorcon",
+      "jersey": "9",
+      "minutes": "10:45",
+      "points": 5
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j06-estudiantes-alcobendas",
+      "jersey": "9",
+      "minutes": "20:43",
+      "points": 1
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j07-alcobendas-torrelodones",
+      "jersey": "9",
+      "minutes": "20:21",
+      "points": 16
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j08-alcorcon-alcobendas",
+      "jersey": "9",
+      "minutes": "19:52",
+      "points": 3
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j09-laso-alcobendas",
+      "jersey": "9",
+      "minutes": "20:23",
+      "points": 1
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "588085",
+  "games": [
+    {
+      "slug": "s56-kdt-oro-f1-g1-j08-estudiantes-alcobendas",
+      "jersey": "34",
+      "minutes": "11:43",
+      "points": 0
+    },
+    {
+      "slug": "s56-kdt-oro-f1-g1-j09-alcobendas-patrocinio",
+      "jersey": "34",
+      "minutes": "13:04",
+      "points": 2
+    },
+    {
+      "slug": "s56-kdt-oro-f3-j02-fuenlabrada-alcobendas",
+      "jersey": "34",
+      "minutes": "13:40",
+      "points": 0
+    },
+    {
+      "slug": "s56-kdt-oro-f3-j03-alcobendas-distritokdtantiguo",
+      "jersey": "34",
+      "minutes": "07:04",
+      "points": 0
+    },
+    {
+      "slug": "s56-kdt-oro-f3-j06-distritokdtantiguo-alcobendas",
+      "jersey": "34",
+      "minutes": "08:23",
+      "points": 3
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j01-alcobendas-estudiantes",
+      "jersey": "34",
+      "minutes": "33:24",
+      "points": 11
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j02-torrelodones-alcobendas",
+      "jersey": "34",
+      "minutes": "25:10",
+      "points": 11
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j03-alcobendas-alcorcon",
+      "jersey": "34",
+      "minutes": "21:46",
+      "points": 4
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j04-alcobendas-laso",
+      "jersey": "34",
+      "minutes": "15:32",
+      "points": 1
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j05-zentro-alcobendas",
+      "jersey": "34",
+      "minutes": "29:46",
+      "points": 9
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j06-estudiantes-alcobendas",
+      "jersey": "34",
+      "minutes": "33:58",
+      "points": 11
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j07-alcobendas-torrelodones",
+      "jersey": "34",
+      "minutes": "12:58",
+      "points": 5
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j08-alcorcon-alcobendas",
+      "jersey": "34",
+      "minutes": "17:03",
+      "points": 10
+    }
+  ]
+}

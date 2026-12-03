@@ -1,0 +1,107 @@
+{
+  "id": "513899",
+  "games": [
+    {
+      "slug": "s67-kdt-oro-f1-g2-j01-alcobendas-estudiantes",
+      "jersey": "14",
+      "minutes": "22:48",
+      "points": 4
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j02-torrelodones-alcobendas",
+      "jersey": "14",
+      "minutes": "16:08",
+      "points": 8
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j03-alcobendas-alcorcon",
+      "jersey": "14",
+      "minutes": "22:13",
+      "points": 5
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j04-alcobendas-laso",
+      "jersey": "14",
+      "minutes": "28:11",
+      "points": 9
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j05-zentro-alcobendas",
+      "jersey": "14",
+      "minutes": "22:37",
+      "points": 4
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j06-estudiantes-alcobendas",
+      "jersey": "14",
+      "minutes": "25:00",
+      "points": 8
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j07-alcobendas-torrelodones",
+      "jersey": "14",
+      "minutes": "19:18",
+      "points": 6
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j08-alcorcon-alcobendas",
+      "jersey": "14",
+      "minutes": "18:07",
+      "points": 5
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j09-laso-alcobendas",
+      "jersey": "14",
+      "minutes": "20:48",
+      "points": 7
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g4-j01-distrito-b-alcobendas-b",
+      "jersey": "14",
+      "minutes": "20:50",
+      "points": 7
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g4-j02-alcobendas-b-atocha",
+      "jersey": "14",
+      "minutes": "22:13",
+      "points": 6
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g4-j03-estudiantes-b-alcobendas-b",
+      "jersey": "14",
+      "minutes": "20:34",
+      "points": 9
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g4-j04-alcorcon-b-alcobendas-b",
+      "jersey": "14",
+      "minutes": "17:25",
+      "points": 10
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g4-j05-alcobendas-b-zentro-b",
+      "jersey": "14",
+      "minutes": "27:53",
+      "points": 23
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g4-j06-alcobendas-b-distrito-b",
+      "jersey": "14",
+      "minutes": "24:02",
+      "points": 10
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g4-j07-atocha-alcobendas-b",
+      "jersey": "14",
+      "minutes": "17:01",
+      "points": 4
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g4-j08-alcobendas-b-estudiantes-b",
+      "jersey": "14",
+      "minutes": "16:45",
+      "points": 9
+    }
+  ]
+}

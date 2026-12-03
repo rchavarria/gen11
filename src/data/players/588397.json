@@ -1,0 +1,65 @@
+{
+  "id": "588397",
+  "games": [
+    {
+      "slug": "s56-kdt-oro-f1-g1-j04-alcobendas-estudiantes",
+      "jersey": "51",
+      "minutes": "06:48",
+      "points": 2
+    },
+    {
+      "slug": "s56-kdt-oro-f1-g1-j08-estudiantes-alcobendas",
+      "jersey": "51",
+      "minutes": "19:21",
+      "points": 5
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j01-alcobendas-estudiantes",
+      "jersey": "51",
+      "minutes": "29:20",
+      "points": 8
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j02-estudiantes-alcorcon",
+      "jersey": "51",
+      "minutes": "00:00",
+      "points": 0
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j03-zentro-estudiantes",
+      "jersey": "51",
+      "minutes": "21:47",
+      "points": 6
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j04-estudiantes-torrelodones",
+      "jersey": "51",
+      "minutes": "19:36",
+      "points": 6
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j05-laso-estudiantes",
+      "jersey": "51",
+      "minutes": "21:53",
+      "points": 10
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j06-estudiantes-alcobendas",
+      "jersey": "51",
+      "minutes": "11:23",
+      "points": 0
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j07-alcorcon-estudiantes",
+      "jersey": "51",
+      "minutes": "17:42",
+      "points": 9
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j08-estudiantes-zentro",
+      "jersey": "51",
+      "minutes": "26:07",
+      "points": 6
+    }
+  ]
+}

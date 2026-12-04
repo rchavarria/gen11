@@ -14,6 +14,7 @@
 
 ## Done list
 
+- 2026-12-04: sync: games vs players: relacionar ambos, desde partidos apuntar a jugadores, desde jugadores apuntar a partidos
 - 2026-12-04: sync: players: guardar más estadísticas de cada jugador (puntos, rebotes, asistencias, valoración…)
 - 2026-12-03: sync: generar ficheros sobre jugadores, con estadísticas de cada jugador en cada partido. he comenzado con poquitos datos y poquitos jugadores
 - 2026-12-03: standings: actualizar manualmente las clasificaciones para cadete plata y junior

@@ -921,13 +921,13 @@
                   "venue": "ferrandiz",
                   "home": {
                     "slug": "alcobendas",
-                    "score": null
+                    "score": 44
                   },
                   "away": {
                     "slug": "zentro",
-                    "score": null
+                    "score": 97
                   },
-                  "downloaded": false
+                  "downloaded": true
                 },
                 {
                   "id": "340048003400760032006900480035006D006C0057005900570072004E0044004400620069004700520077003D003D00",
@@ -935,13 +935,13 @@
                   "venue": "magariños",
                   "home": {
                     "slug": "estudiantes",
-                    "score": null
+                    "score": 69
                   },
                   "away": {
                     "slug": "laso",
-                    "score": null
+                    "score": 78
                   },
-                  "downloaded": false
+                  "downloaded": true
                 },
                 {
                   "id": "6200370038004E004B007000710061006C00420067007900520037006E0048004B006A0072006400550041003D003D00",

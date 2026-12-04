@@ -1,5 +1,5 @@
 {
-  "id": "513899",
+  "id": 513899,
   "name": "Ca Ro, An",
   "games": [
     {
@@ -316,6 +316,41 @@
       },
       "plusMinus": -7,
       "efficiency": 8
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j10-alcobendas-zentro",
+      "jersey": "14",
+      "msPlayed": 1275040,
+      "starter": true,
+      "freeThrows": {
+        "made": 0,
+        "attempted": 0
+      },
+      "twoPointers": {
+        "made": 4,
+        "attempted": 8
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 0
+      },
+      "rebounds": {
+        "defensive": 3,
+        "offensive": 4
+      },
+      "assists": 1,
+      "turnovers": 0,
+      "steals": 3,
+      "blocks": {
+        "made": 1,
+        "received": 2
+      },
+      "fouls": {
+        "committed": 2,
+        "received": 1
+      },
+      "plusMinus": -29,
+      "efficiency": 13
     },
     {
       "slug": "s67-kdt-oro-f1-g4-j01-distrito-b-alcobendas-b",

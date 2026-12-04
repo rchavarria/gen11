@@ -1,5 +1,5 @@
 {
-  "id": "590953",
+  "id": 590953,
   "name": "Zi Zi, Jo",
   "games": [
     {
@@ -526,6 +526,41 @@
       },
       "plusMinus": -5,
       "efficiency": -6
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j10-alcobendas-zentro",
+      "jersey": "9",
+      "msPlayed": 1436749,
+      "starter": true,
+      "freeThrows": {
+        "made": 2,
+        "attempted": 4
+      },
+      "twoPointers": {
+        "made": 0,
+        "attempted": 3
+      },
+      "threePointers": {
+        "made": 1,
+        "attempted": 3
+      },
+      "rebounds": {
+        "defensive": 8,
+        "offensive": 3
+      },
+      "assists": 1,
+      "turnovers": 5,
+      "steals": 3,
+      "blocks": {
+        "made": 0,
+        "received": 2
+      },
+      "fouls": {
+        "committed": 1,
+        "received": 4
+      },
+      "plusMinus": -27,
+      "efficiency": 9
     }
   ]
 }

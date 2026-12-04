@@ -1,5 +1,5 @@
 {
-  "id": "636042",
+  "id": 636042,
   "name": "Ma Ma Ce, An",
   "games": [
     {
@@ -316,6 +316,41 @@
       },
       "plusMinus": 5,
       "efficiency": 21
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j10-estudiantes-laso",
+      "jersey": "17",
+      "msPlayed": 1328667,
+      "starter": true,
+      "freeThrows": {
+        "made": 2,
+        "attempted": 2
+      },
+      "twoPointers": {
+        "made": 0,
+        "attempted": 6
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 2
+      },
+      "rebounds": {
+        "defensive": 2,
+        "offensive": 2
+      },
+      "assists": 0,
+      "turnovers": 3,
+      "steals": 0,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 2,
+        "received": 2
+      },
+      "plusMinus": -5,
+      "efficiency": -5
     }
   ]
 }

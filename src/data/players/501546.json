@@ -1,5 +1,5 @@
 {
-  "id": "501546",
+  "id": 501546,
   "name": "Ch Lo, Ei",
   "games": [
     {
@@ -1086,6 +1086,41 @@
       },
       "plusMinus": 10,
       "efficiency": 25
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j10-alcobendas-zentro",
+      "jersey": "55",
+      "msPlayed": 973935,
+      "starter": false,
+      "freeThrows": {
+        "made": 0,
+        "attempted": 0
+      },
+      "twoPointers": {
+        "made": 0,
+        "attempted": 6
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 1
+      },
+      "rebounds": {
+        "defensive": 1,
+        "offensive": 0
+      },
+      "assists": 0,
+      "turnovers": 3,
+      "steals": 0,
+      "blocks": {
+        "made": 0,
+        "received": 1
+      },
+      "fouls": {
+        "committed": 0,
+        "received": 1
+      },
+      "plusMinus": -19,
+      "efficiency": -9
     }
   ]
 }

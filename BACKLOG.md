@@ -2,6 +2,7 @@
 
 ## To Do list
 
+- competitions: toda fase debe tener un grupo, si no tiene, pues me lo invento manualmente y pongo g1
 - standings: a nivel de grupo, se puede indicar que la clasificación esta congelada y no se debe recalcular
 - encima de la tabla de clasificación, poner un enlace al FMB calendario, jornadas y clasificación???
 - web: play-by-play: mostrar el número de faltas cometidas que lleva cada jugador

@@ -12,7 +12,7 @@ function fixture(t) {
   const scores = path.join(root, 'scores');
   const stats = path.join(root, 'stats');
   for (const dir of [dataDir, scores, stats]) fs.mkdirSync(dir);
-  write(path.join(dataDir, 'players.json'), { players: ['619393'] });
+  write(path.join(dataDir, 'players.json'), { players: [619393] });
   write(path.join(dataDir, 'teams.json'), [
     { name: 'FUNDAL ALCOBENDAS "A"', slug: 'alcobendas' },
     { name: 'OPONENTE', slug: 'oponente' },
@@ -151,17 +151,28 @@ function expectedGame(slug, made) {
 
 test('builds player histories from both sides, including changed matching IDs', async (t) => {
   const f = fixture(t);
-  write(path.join(f.dataDir, 'players.json'), { players: ['619393', '501546'] });
+  write(path.join(f.dataDir, 'players.json'), { players: [619393, 501546] });
   game(f, 'BBB', { side: 'visitante', photo: 'other-photo', points: 6 });
   game(f, 'AAA', { photo: 'photo', points: 25 });
   game(f, 'CCC', { playerId: 501546 });
   await buildPlayers(f.config, { dataDir: f.dataDir });
   assert.deepEqual(result(f, '619393'), {
-    id: '619393',
+    id: 619393,
     name: 'No',
     games: [expectedGame('c1-f1-g1-j01-alcobendas-oponente', 25), expectedGame('c1-f1-g1-j01-oponente-alcobendas', 6)],
   });
   assert.equal(result(f, '501546').games[0].slug, 'c1-f1-g1-j01-alcobendas-oponente');
+  assert.equal(result(f, '501546').id, 501546);
+});
+
+test('does not match string IDs from scores or overwrite existing histories', async (t) => {
+  const f = fixture(t);
+  game(f, 'AAA');
+  await buildPlayers(f.config, { dataDir: f.dataDir });
+  const previous = result(f, '619393');
+  game(f, 'AAA', { playerId: '619393' });
+  await assert.rejects(buildPlayers(f.config, { dataDir: f.dataDir }), /No games found for player 619393/);
+  assert.deepEqual(result(f, '619393'), previous);
 });
 
 test('rebuilds histories instead of appending or retaining removed games', async (t) => {
@@ -200,9 +211,11 @@ test('rejects missing or ambiguous matches without replacing existing player fil
 
 test('rejects invalid player IDs, unknown teams and invalid statistics', async (t) => {
   const f = fixture(t);
-  write(path.join(f.dataDir, 'players.json'), { players: ['619393', '619393'] });
-  await assert.rejects(buildPlayers(f.config, { dataDir: f.dataDir }), /Invalid player IDs/);
-  write(path.join(f.dataDir, 'players.json'), { players: ['619393'] });
+  for (const players of [[619393, 619393], ['619393'], [0], [-1], [1.5], [Number.MAX_SAFE_INTEGER + 1], [null]]) {
+    write(path.join(f.dataDir, 'players.json'), { players });
+    await assert.rejects(buildPlayers(f.config, { dataDir: f.dataDir }), /Invalid player IDs/);
+  }
+  write(path.join(f.dataDir, 'players.json'), { players: [619393] });
   const { stats } = game(f, 'AAA');
   const treeFile = path.join(f.dataDir, 'c1.json');
   const tree = JSON.parse(fs.readFileSync(treeFile, 'utf8'));
@@ -321,7 +334,7 @@ test('fails before overwriting histories when any selected player has no games',
   game(f, 'AAA');
   await buildPlayers(f.config, { dataDir: f.dataDir });
   const previous = result(f, '619393');
-  write(path.join(f.dataDir, 'players.json'), { players: ['619393', '999'] });
+  write(path.join(f.dataDir, 'players.json'), { players: [619393, 999] });
   await assert.rejects(buildPlayers(f.config, { dataDir: f.dataDir }), /No games found for player 999/);
   assert.deepEqual(result(f, '619393'), previous);
   assert.equal(fs.existsSync(path.join(f.dataDir, 'players', '999.json')), false);

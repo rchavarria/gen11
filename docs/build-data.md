@@ -76,7 +76,7 @@ Para obtener el `id` de cada fila:
    `EnVivoJugadoresOTT.JugadoresEnVivoLocal` o `JugadoresEnVivoVisitante` del
    fichero de scores.
 2. Solo se acepta una coincidencia si `componente_id` es una cadena **no vacía**
-   que aparece **una vez** en las estadísticas de ese equipo y coincide con 
+   que aparece **una vez** en las estadísticas de ese equipo y coincide con
    **una sola entrada** de su plantilla.
 3. Se usa el `IdJugador` de esa entrada únicamente si es un entero seguro
    positivo y aparece una sola vez entre ambas plantillas. Ese ID permite

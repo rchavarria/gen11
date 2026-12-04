@@ -24,10 +24,10 @@ function readPlayerIds(file) {
   const players = readJson(file)?.players;
   if (
     !Array.isArray(players) ||
-    players.some((id) => typeof id !== 'string' || !/^[1-9]\d*$/.test(id) || !Number.isSafeInteger(Number(id))) ||
+    players.some((id) => !Number.isSafeInteger(id) || id <= 0) ||
     new Set(players).size !== players.length
   ) {
-    throw new Error(`Invalid player IDs in ${file}: expected unique positive integer strings.`);
+    throw new Error(`Invalid player IDs in ${file}: expected unique positive safe integers.`);
   }
   return players;
 }
@@ -150,7 +150,7 @@ async function buildPlayers(config, { dataDir = DATA_DIR } = {}) {
         throw new Error(`Missing ${side} player data in game ${gameId}.`);
       }
       for (const player of players) {
-        const id = String(player.IdJugador);
+        const id = player.IdJugador;
         if (!histories.has(id)) continue;
         if (found.has(id)) throw new Error(`Duplicate player ${id} in game ${gameId}.`);
         found.add(id);

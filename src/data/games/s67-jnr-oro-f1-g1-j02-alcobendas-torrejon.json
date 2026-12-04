@@ -16,6 +16,7 @@
     ],
     "players": [
       {
+        "id": 587940,
         "jersey": "1",
         "msPlayed": 0,
         "starter": false,
@@ -50,6 +51,7 @@
         "efficiency": 0
       },
       {
+        "id": 436455,
         "jersey": "7",
         "msPlayed": 944336,
         "starter": false,
@@ -84,6 +86,7 @@
         "efficiency": 1
       },
       {
+        "id": 588294,
         "jersey": "8",
         "msPlayed": 2124187,
         "starter": true,
@@ -118,6 +121,7 @@
         "efficiency": 14
       },
       {
+        "id": 400728,
         "jersey": "11",
         "msPlayed": 591205,
         "starter": false,
@@ -152,6 +156,7 @@
         "efficiency": 3
       },
       {
+        "id": 96281,
         "jersey": "14",
         "msPlayed": 1258098,
         "starter": false,
@@ -186,6 +191,7 @@
         "efficiency": 13
       },
       {
+        "id": 544974,
         "jersey": "15",
         "msPlayed": 230483,
         "starter": true,
@@ -220,6 +226,7 @@
         "efficiency": 0
       },
       {
+        "id": 587934,
         "jersey": "19",
         "msPlayed": 2234025,
         "starter": true,
@@ -254,6 +261,7 @@
         "efficiency": 29
       },
       {
+        "id": 96440,
         "jersey": "23",
         "msPlayed": 1372692,
         "starter": true,
@@ -288,6 +296,7 @@
         "efficiency": -1
       },
       {
+        "id": 544973,
         "jersey": "X",
         "msPlayed": 1900754,
         "starter": true,
@@ -322,6 +331,7 @@
         "efficiency": 3
       },
       {
+        "id": 501546,
         "jersey": "55",
         "msPlayed": 1344220,
         "starter": false,
@@ -368,6 +378,7 @@
     ],
     "players": [
       {
+        "id": 576494,
         "jersey": "2",
         "msPlayed": 1265070,
         "starter": true,
@@ -402,6 +413,7 @@
         "efficiency": 11
       },
       {
+        "id": 637802,
         "jersey": "5",
         "msPlayed": 1469756,
         "starter": false,
@@ -436,6 +448,7 @@
         "efficiency": 5
       },
       {
+        "id": 637815,
         "jersey": "6",
         "msPlayed": 1409921,
         "starter": true,
@@ -470,6 +483,7 @@
         "efficiency": 12
       },
       {
+        "id": 400779,
         "jersey": "11",
         "msPlayed": 1036777,
         "starter": false,
@@ -504,6 +518,7 @@
         "efficiency": 1
       },
       {
+        "id": 618505,
         "jersey": "14",
         "msPlayed": 1420823,
         "starter": true,
@@ -538,6 +553,7 @@
         "efficiency": 23
       },
       {
+        "id": 638062,
         "jersey": "22",
         "msPlayed": 1729877,
         "starter": true,
@@ -572,6 +588,7 @@
         "efficiency": 8
       },
       {
+        "id": 502971,
         "jersey": "24",
         "msPlayed": 199470,
         "starter": false,
@@ -606,6 +623,7 @@
         "efficiency": -1
       },
       {
+        "id": 637946,
         "jersey": "27",
         "msPlayed": 262648,
         "starter": false,
@@ -640,6 +658,7 @@
         "efficiency": 2
       },
       {
+        "id": 637806,
         "jersey": "33",
         "msPlayed": 1806778,
         "starter": true,
@@ -674,6 +693,7 @@
         "efficiency": 30
       },
       {
+        "id": 601679,
         "jersey": "67",
         "msPlayed": 1029329,
         "starter": false,
@@ -708,6 +728,7 @@
         "efficiency": 12
       },
       {
+        "id": 637811,
         "jersey": "91",
         "msPlayed": 369551,
         "starter": false,

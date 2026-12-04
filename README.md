@@ -69,8 +69,8 @@ the build rather than producing incomplete data.
 
 | Under `src/data/`    | Purpose                                                                                                                                                                                                                                                               |
 | -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `competitions.json`  | Season, source category, phases and optional groups with their team slugs. Maintained by hand.                                                                                                                                                                        |
-| `<competition>.json` | Games by phase, optional group and round, plus `pending-games`. The source `IdPartido` is the game `id`.                                                                                                                                                              |
+| `competitions.json`  | Season, source category, phases and their groups with team slugs. Every phase needs at least one group, assigned by hand as `g1` when necessary.                                                                                                                      |
+| `<competition>.json` | Games by phase, group and round, plus `pending-games`. The source `IdPartido` is the game `id`.                                                                                                                                                                       |
 | `teams.json`         | Unique `slug` and `name`, plus `initials`, `club` and `logo` (filename in `src/web/public/logos/`). Source team names match `name` after trimming and uppercasing; `club` is not a lookup key.                                                                        |
 | `venues.json`        | Venue `slug`, `name`, `address` and optional `maps` link. `CampoJuego` must match `name` exactly; an unmatched venue does not overwrite an existing one.                                                                                                              |
 | `calendar.json`      | Generated from placed games and `games-scores/<id>.json` under `outputDir`. Without a score file the game is unplayed. `home.club` and `away.club` contain team slugs.                                                                                                |
@@ -79,7 +79,7 @@ the build rather than producing incomplete data.
 Each player's stats in a game include a numeric source `id`, or `null` if it
 cannot be resolved reliably from the score and stats downloads.
 
-Game URLs use `<competition>-<phase>[-<group>]-<round>-<home>-<away>`. When
+Game URLs use `<competition>-<phase>-<group>-<round>-<home>-<away>`. When
 renaming a team slug, update its references in competitions and game trees,
 regenerate the web data and remove only the replaced detail files.
 

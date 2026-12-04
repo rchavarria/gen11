@@ -19,7 +19,8 @@ GitHub Pages runs lint and tests before building. Run `npm run lint` (or
 
 ## Refresh game data
 
-See the [sync flow diagram](docs/sync-flow.md) for the automated steps and manual handoff.
+See the [sync flow diagram](docs/sync-flow.md) for the automated steps and manual handoff,
+and [build-data](docs/build-data.md) for how the web data is generated.
 
 Copy `config.example.json` to `config.json` at the project root (git-ignored).
 Set `baseUrl`, `deviceId` and `key`; the API client saves rotated keys.
@@ -74,6 +75,9 @@ the build rather than producing incomplete data.
 | `venues.json`        | Venue `slug`, `name`, `address` and optional `maps` link. `CampoJuego` must match `name` exactly; an unmatched venue does not overwrite an existing one.                                                                                                              |
 | `calendar.json`      | Generated from placed games and `games-scores/<id>.json` under `outputDir`. Without a score file the game is unplayed. `home.club` and `away.club` contain team slugs.                                                                                                |
 | `games/<slug>.json`  | Generated when both scores are numeric. Includes period scores, the play-by-play (`playByPlay`, see [docs/play-by-play.md](docs/play-by-play.md)), from which the web computes the score evolution, and, when `games-stats/<id>.json` exists, player stats by jersey. |
+
+Each player's stats in a game include a numeric source `id`, or `null` if it
+cannot be resolved reliably from the score and stats downloads.
 
 Game URLs use `<competition>-<phase>[-<group>]-<round>-<home>-<away>`. When
 renaming a team slug, update its references in competitions and game trees,

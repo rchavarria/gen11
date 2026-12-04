@@ -6,9 +6,11 @@ sus datos, consulta el [README](../README.md).
 
 ## Privacidad
 
-Los jugadores se identifican solo por dorsal; no se publican nombres de jugadores
-ni de entrenadores. El calendario omite el `id` de la fuente, pero el JSON público
-de detalle lo conserva aunque no se muestre en pantalla. `noindex, nofollow` y
+La interfaz identifica a los jugadores por dorsal y no muestra nombres de jugadores
+ni de entrenadores. Los JSON de partido incluyen identificadores numéricos de
+jugadores cuando están disponibles; son públicos y permiten correlacionar sus
+partidos. El calendario omite el `id` del partido, pero el JSON público de detalle
+lo conserva aunque no se muestre en pantalla. `noindex, nofollow` y
 `robots.txt` desaconsejan la indexación; no restringen el acceso.
 
 ## Competiciones · `/#/competitions`

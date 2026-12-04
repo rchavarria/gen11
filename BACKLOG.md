@@ -2,7 +2,6 @@
 
 ## To Do list
 
-- standings: a nivel de grupo, se puede indicar que la clasificación esta congelada y no se debe recalcular
 - encima de la tabla de clasificación, poner un enlace al FMB calendario, jornadas y clasificación???
 - web: games vs players: relacionar ambos, desde partidos apuntar a jugadores, desde jugadores apuntar a partidos
 - web: play-by-play: mostrar el número de faltas cometidas que lleva cada jugador
@@ -13,6 +12,7 @@
 
 ## Done list
 
+- 2026-12-04: standings: a nivel de grupo, se puede indicar que la clasificación esta congelada y no se debe recalcular
 - 2026-12-04: competitions: toda fase debe tener un grupo, si no tiene, pues me lo invento manualmente y pongo g1
 - 2026-12-04: sync: games vs players: relacionar ambos, desde partidos apuntar a jugadores, desde jugadores apuntar a partidos
 - 2026-12-04: sync: players: guardar más estadísticas de cada jugador (puntos, rebotes, asistencias, valoración…)

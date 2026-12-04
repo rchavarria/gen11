@@ -34,7 +34,8 @@ test('renders players in jersey order, formatted stats and team totals', () => {
   ];
   render(<Boxscore players={players} clubName="Alcobendas" />);
 
-  const table = screen.getByRole('table', { name: 'Boxscore de Alcobendas' });
+  const region = screen.getByRole('region', { name: 'Boxscore de Alcobendas' });
+  const table = within(region).getByRole('table');
   const rows = within(table).getAllByRole('row');
   const rowText = (row) =>
     within(row)

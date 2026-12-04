@@ -211,44 +211,49 @@
     },
     {
       "id": "playoffs",
-      "rounds": [
+      "groups": [
         {
-          "id": "j01",
-          "games": [
+          "id": "g1",
+          "rounds": [
             {
-              "id": "54007A007800300057004E004F006B00530050005300420033006700790078006E00470068007500650041003D003D00",
-              "date": "2026-04-19T16:30:00Z",
-              "venue": "diaz-miguel",
-              "video": "https://youtu.be/rFkqu-vmDsg",
-              "home": {
-                "slug": "zentro",
-                "score": 101
-              },
-              "away": {
-                "slug": "alcobendas",
-                "score": 46
-              },
-              "downloaded": true
-            }
-          ]
-        },
-        {
-          "id": "j02",
-          "games": [
+              "id": "j01",
+              "games": [
+                {
+                  "id": "54007A007800300057004E004F006B00530050005300420033006700790078006E00470068007500650041003D003D00",
+                  "date": "2026-04-19T16:30:00Z",
+                  "venue": "diaz-miguel",
+                  "video": "https://youtu.be/rFkqu-vmDsg",
+                  "home": {
+                    "slug": "zentro",
+                    "score": 101
+                  },
+                  "away": {
+                    "slug": "alcobendas",
+                    "score": 46
+                  },
+                  "downloaded": true
+                }
+              ]
+            },
             {
-              "id": "340032006F005200640032004E00610054007A002F006B00670044002B00450063005A007A004800530051003D003D00",
-              "date": "2026-04-25T11:15:00Z",
-              "venue": "antela",
-              "video": "https://youtu.be/vsUpa_ruBD8",
-              "home": {
-                "slug": "alcobendas",
-                "score": 68
-              },
-              "away": {
-                "slug": "zentro",
-                "score": 105
-              },
-              "downloaded": true
+              "id": "j02",
+              "games": [
+                {
+                  "id": "340032006F005200640032004E00610054007A002F006B00670044002B00450063005A007A004800530051003D003D00",
+                  "date": "2026-04-25T11:15:00Z",
+                  "venue": "antela",
+                  "video": "https://youtu.be/vsUpa_ruBD8",
+                  "home": {
+                    "slug": "alcobendas",
+                    "score": 68
+                  },
+                  "away": {
+                    "slug": "zentro",
+                    "score": 105
+                  },
+                  "downloaded": true
+                }
+              ]
             }
           ]
         }
@@ -256,122 +261,127 @@
     },
     {
       "id": "f3",
-      "rounds": [
+      "groups": [
         {
-          "id": "j01",
-          "games": [
+          "id": "g1",
+          "rounds": [
             {
-              "id": "5400500067006200610046006D00780061004E0047004A00450038004B00640039003900480055006F0041003D003D00",
-              "date": "2026-05-10T09:30:00Z",
-              "venue": "torrelodones",
-              "home": {
-                "slug": "torrelodones",
-                "score": 77
-              },
-              "away": {
-                "slug": "alcobendas",
-                "score": 57
-              },
-              "downloaded": true
-            }
-          ]
-        },
-        {
-          "id": "j02",
-          "games": [
+              "id": "j01",
+              "games": [
+                {
+                  "id": "5400500067006200610046006D00780061004E0047004A00450038004B00640039003900480055006F0041003D003D00",
+                  "date": "2026-05-10T09:30:00Z",
+                  "venue": "torrelodones",
+                  "home": {
+                    "slug": "torrelodones",
+                    "score": 77
+                  },
+                  "away": {
+                    "slug": "alcobendas",
+                    "score": 57
+                  },
+                  "downloaded": true
+                }
+              ]
+            },
             {
-              "id": "38004D00740051004D0062004600340055006200340033006A005300580053003600760039003900490041003D003D00",
-              "date": "2026-05-17T16:30:00Z",
-              "venue": "arroyo",
-              "home": {
-                "slug": "fuenlabrada",
-                "score": 80
-              },
-              "away": {
-                "slug": "alcobendas",
-                "score": 62
-              },
-              "downloaded": true
-            }
-          ]
-        },
-        {
-          "id": "j03",
-          "games": [
+              "id": "j02",
+              "games": [
+                {
+                  "id": "38004D00740051004D0062004600340055006200340033006A005300580053003600760039003900490041003D003D00",
+                  "date": "2026-05-17T16:30:00Z",
+                  "venue": "arroyo",
+                  "home": {
+                    "slug": "fuenlabrada",
+                    "score": 80
+                  },
+                  "away": {
+                    "slug": "alcobendas",
+                    "score": 62
+                  },
+                  "downloaded": true
+                }
+              ]
+            },
             {
-              "id": "640076002F0067003200740053005A00580044004300650038005800330057007800610044003700300051003D003D00",
-              "date": "2026-05-24T09:15:00Z",
-              "venue": "antela",
-              "video": "https://youtu.be/f7yVj_eW8xI",
-              "home": {
-                "slug": "alcobendas",
-                "score": 68
-              },
-              "away": {
-                "slug": "distritokdtantiguo",
-                "score": 71
-              },
-              "downloaded": true
-            }
-          ]
-        },
-        {
-          "id": "j04",
-          "games": [
+              "id": "j03",
+              "games": [
+                {
+                  "id": "640076002F0067003200740053005A00580044004300650038005800330057007800610044003700300051003D003D00",
+                  "date": "2026-05-24T09:15:00Z",
+                  "venue": "antela",
+                  "video": "https://youtu.be/f7yVj_eW8xI",
+                  "home": {
+                    "slug": "alcobendas",
+                    "score": 68
+                  },
+                  "away": {
+                    "slug": "distritokdtantiguo",
+                    "score": 71
+                  },
+                  "downloaded": true
+                }
+              ]
+            },
             {
-              "id": "6300590075003000460077005600620063004C0055006C005000540075006A00390036005A007900640067003D003D00",
-              "date": "2026-05-31T16:00:00Z",
-              "venue": "antela",
-              "video": "https://youtu.be/D1Pi5W__kZI",
-              "home": {
-                "slug": "alcobendas",
-                "score": 75
-              },
-              "away": {
-                "slug": "torrelodones",
-                "score": 92
-              },
-              "downloaded": true
-            }
-          ]
-        },
-        {
-          "id": "j05",
-          "games": [
+              "id": "j04",
+              "games": [
+                {
+                  "id": "6300590075003000460077005600620063004C0055006C005000540075006A00390036005A007900640067003D003D00",
+                  "date": "2026-05-31T16:00:00Z",
+                  "venue": "antela",
+                  "video": "https://youtu.be/D1Pi5W__kZI",
+                  "home": {
+                    "slug": "alcobendas",
+                    "score": 75
+                  },
+                  "away": {
+                    "slug": "torrelodones",
+                    "score": 92
+                  },
+                  "downloaded": true
+                }
+              ]
+            },
             {
-              "id": "33003600780072006B006F007700640054003800550036003100330074004E007000610073004800620051003D003D00",
-              "date": "2026-05-14T18:30:00Z",
-              "venue": "antela",
-              "video": "https://youtu.be/MQDhN5svKF4",
-              "home": {
-                "slug": "alcobendas",
-                "score": 79
-              },
-              "away": {
-                "slug": "fuenlabrada",
-                "score": 117
-              },
-              "downloaded": true
-            }
-          ]
-        },
-        {
-          "id": "j06",
-          "games": [
+              "id": "j05",
+              "games": [
+                {
+                  "id": "33003600780072006B006F007700640054003800550036003100330074004E007000610073004800620051003D003D00",
+                  "date": "2026-05-14T18:30:00Z",
+                  "venue": "antela",
+                  "video": "https://youtu.be/MQDhN5svKF4",
+                  "home": {
+                    "slug": "alcobendas",
+                    "score": 79
+                  },
+                  "away": {
+                    "slug": "fuenlabrada",
+                    "score": 117
+                  },
+                  "downloaded": true
+                }
+              ]
+            },
             {
-              "id": "3200330031007600410050004600710042007600650049005400580072004A006600510062006C00450067003D003D00",
-              "date": "2026-05-27T18:30:00Z",
-              "venue": "circular",
-              "video": "https://youtu.be/yFW3dLNGHVE",
-              "home": {
-                "slug": "distritokdtantiguo",
-                "score": 96
-              },
-              "away": {
-                "slug": "alcobendas",
-                "score": 101
-              },
-              "downloaded": true
+              "id": "j06",
+              "games": [
+                {
+                  "id": "3200330031007600410050004600710042007600650049005400580072004A006600510062006C00450067003D003D00",
+                  "date": "2026-05-27T18:30:00Z",
+                  "venue": "circular",
+                  "video": "https://youtu.be/yFW3dLNGHVE",
+                  "home": {
+                    "slug": "distritokdtantiguo",
+                    "score": 96
+                  },
+                  "away": {
+                    "slug": "alcobendas",
+                    "score": 101
+                  },
+                  "downloaded": true
+                }
+              ]
             }
           ]
         }

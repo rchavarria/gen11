@@ -88,7 +88,13 @@
           "standings": {
             "type": "manual"
           },
-          "teams": ["zentro", "alcobendas"]
+          "groups": [
+            {
+              "id": "g1",
+              "name": "Grupo 1",
+              "teams": ["zentro", "alcobendas"]
+            }
+          ]
         },
         {
           "id": "f3",
@@ -97,7 +103,13 @@
           "standings": {
             "type": "manual"
           },
-          "teams": ["torrelodones", "alcobendas", "fuenlabrada", "distritokdtantiguo"]
+          "groups": [
+            {
+              "id": "g1",
+              "name": "Grupo 1",
+              "teams": ["torrelodones", "alcobendas", "fuenlabrada", "distritokdtantiguo"]
+            }
+          ]
         }
       ]
     }

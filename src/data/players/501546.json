@@ -318,7 +318,7 @@
       "efficiency": 5
     },
     {
-      "slug": "s56-kdt-oro-f3-j01-torrelodones-alcobendas",
+      "slug": "s56-kdt-oro-f3-g1-j01-torrelodones-alcobendas",
       "jersey": "55",
       "msPlayed": 1389808,
       "starter": true,
@@ -353,7 +353,7 @@
       "efficiency": 10
     },
     {
-      "slug": "s56-kdt-oro-f3-j03-alcobendas-distritokdtantiguo",
+      "slug": "s56-kdt-oro-f3-g1-j03-alcobendas-distritokdtantiguo",
       "jersey": "55",
       "msPlayed": 1184661,
       "starter": true,
@@ -388,7 +388,7 @@
       "efficiency": 0
     },
     {
-      "slug": "s56-kdt-oro-f3-j05-alcobendas-fuenlabrada",
+      "slug": "s56-kdt-oro-f3-g1-j05-alcobendas-fuenlabrada",
       "jersey": "55",
       "msPlayed": 1421260,
       "starter": true,
@@ -423,7 +423,7 @@
       "efficiency": -4
     },
     {
-      "slug": "s56-kdt-oro-f3-j06-distritokdtantiguo-alcobendas",
+      "slug": "s56-kdt-oro-f3-g1-j06-distritokdtantiguo-alcobendas",
       "jersey": "55",
       "msPlayed": 2113590,
       "starter": true,
@@ -458,7 +458,7 @@
       "efficiency": 9
     },
     {
-      "slug": "s56-kdt-oro-playoffs-j01-zentro-alcobendas",
+      "slug": "s56-kdt-oro-playoffs-g1-j01-zentro-alcobendas",
       "jersey": "55",
       "msPlayed": 1353138,
       "starter": false,
@@ -493,7 +493,7 @@
       "efficiency": 7
     },
     {
-      "slug": "s56-kdt-oro-playoffs-j02-alcobendas-zentro",
+      "slug": "s56-kdt-oro-playoffs-g1-j02-alcobendas-zentro",
       "jersey": "55",
       "msPlayed": 760482,
       "starter": true,

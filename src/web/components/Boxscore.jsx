@@ -9,7 +9,6 @@ export default function Boxscore({ players, clubName }) {
     // biome-ignore lint/a11y/noNoninteractiveTabindex: Keyboard users need to scroll the table horizontally.
     <section className="game-detail__table-scroll" aria-label={`Boxscore de ${clubName}`} tabIndex={0}>
       <table className="quarter-scores boxscore">
-        <caption>Boxscore de {clubName}</caption>
         <thead>
           <tr>
             <th scope="col">Dorsal</th>

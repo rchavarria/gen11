@@ -130,7 +130,6 @@ function GameDetail({ game }) {
       {/* biome-ignore lint/a11y/noNoninteractiveTabindex: Keyboard users need to scroll the table horizontally. */}
       <section className="game-detail__table-scroll" aria-label="Marcador por cuartos" tabIndex={0}>
         <table className="quarter-scores">
-          <caption>Marcador por cuartos</caption>
           <thead>
             <tr>
               <th scope="col">Equipo</th>

@@ -30,6 +30,9 @@
             },
             {
               "id": "g4",
+              "standings": {
+                "type": "manual"
+              },
               "name": "Grupo 4",
               "teams": ["zentro-b", "estudiantes-b", "alcobendas-b", "distrito-b", "atocha", "alcorcon-b"]
             }

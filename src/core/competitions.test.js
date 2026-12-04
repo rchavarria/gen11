@@ -69,6 +69,20 @@ test('competitions reject phases without groups', async (t) => {
   }
 });
 
+test('competitions reject group standings types other than manual', async (t) => {
+  const dir = await tempDir(t);
+  const invalidTypes = ['computed', 'frozen', 'unknown'];
+
+  for (const type of invalidTypes) {
+    const invalidCompetition = {
+      ...competition,
+      phases: [{ id: 'f1', groups: [{ id: 'g1', standings: { type } }] }],
+    };
+    await fs.writeFile(path.join(dir, 'competitions.json'), JSON.stringify({ competitions: [invalidCompetition] }));
+    await assert.rejects(readCompetitions(dir), /standings\.type must be "manual"/);
+  }
+});
+
 test('missing tree files return an empty tree with phases and groups', async (t) => {
   const dir = await tempDir(t);
   assert.deepEqual(await readCompetitionTree(competition, dir), {

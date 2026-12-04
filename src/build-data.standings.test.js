@@ -30,7 +30,7 @@ async function fixture(t, phases, tree, previous) {
   return dataDir;
 }
 
-test('refreshes computed groups from their tree without changing manual standings or the tree', async (t) => {
+test('refreshes computed groups, preserves manual groups and phases, and leaves the tree unchanged', async (t) => {
   const manual = {
     id: 'manual',
     groups: [
@@ -42,7 +42,32 @@ test('refreshes computed groups from their tree without changing manual standing
   };
   const previous = {
     competitions: [
-      { id: 'cup', phases: [{ id: 'league', groups: [{ id: 'g1', standings: [{ team: 'old' }] }] }, manual] },
+      {
+        id: 'cup',
+        phases: [
+          {
+            id: 'league',
+            groups: [
+              { id: 'g1', standings: [{ team: 'old' }] },
+              {
+                id: 'g2',
+                standings: [
+                  {
+                    team: 'manual-team',
+                    gamesPlayed: 4,
+                    wins: 3,
+                    losses: 1,
+                    pointsFor: 200,
+                    pointsAgainst: 100,
+                    points: 7,
+                  },
+                ],
+              },
+            ],
+          },
+          manual,
+        ],
+      },
       { id: 'archive', phases: [manual] },
     ],
   };
@@ -63,7 +88,11 @@ test('refreshes computed groups from their tree without changing manual standing
     t,
     [
       { id: 'manual', standings: { type: 'manual' }, groups: [{ id: 'g1' }] },
-      { id: 'league', standings: computed, groups: [{ id: 'g2' }, { id: 'g1' }] },
+      {
+        id: 'league',
+        standings: computed,
+        groups: [{ id: 'g2', standings: { type: 'manual' } }, { id: 'g1' }],
+      },
     ],
     tree,
     previous,
@@ -91,8 +120,15 @@ test('refreshes computed groups from their tree without changing manual standing
               {
                 id: 'g2',
                 standings: [
-                  { team: 'd', gamesPlayed: 1, wins: 1, losses: 0, pointsFor: 60, pointsAgainst: 50, points: 3 },
-                  { team: 'c', gamesPlayed: 1, wins: 0, losses: 1, pointsFor: 50, pointsAgainst: 60, points: 1 },
+                  {
+                    team: 'manual-team',
+                    gamesPlayed: 4,
+                    wins: 3,
+                    losses: 1,
+                    pointsFor: 200,
+                    pointsAgainst: 100,
+                    points: 7,
+                  },
                 ],
               },
             ],
@@ -104,6 +140,87 @@ test('refreshes computed groups from their tree without changing manual standing
     ],
   });
   assert.equal(await fs.readFile(treeFile, 'utf8'), originalTree);
+});
+
+test('manual groups without previous standings remain absent', async (t) => {
+  const dataDir = await fixture(
+    t,
+    [
+      {
+        id: 'league',
+        standings: computed,
+        groups: [{ id: 'manual', standings: { type: 'manual' } }, { id: 'computed' }],
+      },
+    ],
+    {
+      phases: [
+        {
+          id: 'league',
+          groups: [
+            { id: 'manual', rounds: rounds(game('AA', 'a', 'b', 60, 70)) },
+            { id: 'computed', rounds: rounds(game('BB', 'c', 'd', 50, 60)) },
+          ],
+        },
+      ],
+      'pending-games': [],
+    },
+  );
+
+  await buildStandings({ dataDir });
+
+  assert.deepEqual(JSON.parse(await fs.readFile(path.join(dataDir, 'standings.json'), 'utf8')), {
+    competitions: [
+      {
+        id: 'cup',
+        phases: [
+          {
+            id: 'league',
+            groups: [
+              {
+                id: 'computed',
+                standings: [
+                  { team: 'd', gamesPlayed: 1, wins: 1, losses: 0, pointsFor: 60, pointsAgainst: 50, points: 3 },
+                  { team: 'c', gamesPlayed: 1, wins: 0, losses: 1, pointsFor: 50, pointsAgainst: 60, points: 1 },
+                ],
+              },
+            ],
+          },
+        ],
+      },
+    ],
+  });
+});
+
+test('manual phases do not create standings when no computed phases exist', async (t) => {
+  const dataDir = await fixture(t, [{ id: 'manual', standings: { type: 'manual' }, groups: [{ id: 'g1' }] }], {
+    phases: [{ id: 'manual', groups: [{ id: 'g1', rounds: rounds(game('AA', 'a', 'b', 60, 70)) }] }],
+    'pending-games': [],
+  });
+
+  await buildStandings({ dataDir });
+
+  await assert.rejects(fs.access(path.join(dataDir, 'standings.json')), { code: 'ENOENT' });
+});
+
+test('computed phases with only manual groups do not create standings', async (t) => {
+  const dataDir = await fixture(
+    t,
+    [
+      {
+        id: 'league',
+        standings: computed,
+        groups: [{ id: 'g1', standings: { type: 'manual' } }],
+      },
+    ],
+    {
+      phases: [{ id: 'league', groups: [{ id: 'g1', rounds: rounds(game('AA', 'a', 'b', 60, 70)) }] }],
+      'pending-games': [],
+    },
+  );
+
+  await buildStandings({ dataDir });
+
+  await assert.rejects(fs.access(path.join(dataDir, 'standings.json')), { code: 'ENOENT' });
 });
 
 test('creates standings.json for a computed phase with a single group', async (t) => {

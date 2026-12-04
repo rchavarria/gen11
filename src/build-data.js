@@ -289,15 +289,19 @@ async function buildStandings({ dataDir = DATA_DIR } = {}) {
 
   for (const { competition, tree } of await readCompetitionTrees(dataDir)) {
     for (const phase of tree.phases) {
-      const rules = competition.phases.find(({ id }) => id === phase.id)?.standings;
+      const competitionPhase = competition.phases.find(({ id }) => id === phase.id);
+      const rules = competitionPhase?.standings;
       if (rules?.type !== 'computed') continue;
 
-      data ??= readStandings(file);
-      const outputCompetition = findOrAddById(data.competitions, competition.id);
-      outputCompetition.phases ??= [];
-      const outputPhase = findOrAddById(outputCompetition.phases, phase.id);
-      outputPhase.groups ??= [];
       for (const { id, rounds } of phase.groups) {
+        const groupConfig = competitionPhase.groups.find((group) => group.id === id);
+        if (groupConfig?.standings?.type === 'manual') continue;
+
+        data ??= readStandings(file);
+        const outputCompetition = findOrAddById(data.competitions, competition.id);
+        outputCompetition.phases ??= [];
+        const outputPhase = findOrAddById(outputCompetition.phases, phase.id);
+        outputPhase.groups ??= [];
         const outputGroup = findOrAddById(outputPhase.groups, id);
         outputGroup.standings = calculateStandings(rules, rounds);
       }

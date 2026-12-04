@@ -56,6 +56,14 @@ async function readCompetitions(dataDir = DATA_DIR) {
       if (!Array.isArray(phase?.groups) || phase.groups.length === 0) {
         throw new Error(`Invalid competition in ${file}: phase "${phase?.id}" needs at least one group.`);
       }
+      for (const group of phase.groups) {
+        const groupStandingsType = group?.standings?.type;
+        if (groupStandingsType !== undefined && groupStandingsType !== 'manual') {
+          throw new Error(
+            `Invalid group in ${file}: "${phase.id}-${group?.id}" standings.type must be "manual" when specified.`,
+          );
+        }
+      }
     }
   }
   return data.competitions;

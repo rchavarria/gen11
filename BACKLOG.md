@@ -4,7 +4,6 @@
 
 - encima de la tabla de clasificación, poner un enlace al FMB calendario, jornadas y clasificación???
 - web: play-by-play: mostrar el número de faltas cometidas que lleva cada jugador
-- sync: players: guardar más estadísticas de cada jugador (puntos, rebotes, asistencias, valoración…)
 - sync: games vs players: relacionar ambos, desde partidos apuntar a jugadores, desde jugadores apuntar a partidos
 - sync: players: guardar datos de más jugadores
 - web: ampliar el boxscore con más columnas (tiros, rebotes, asistencias…)
@@ -13,6 +12,7 @@
 
 ## Done list
 
+- 2026-12-04: sync: players: guardar más estadísticas de cada jugador (puntos, rebotes, asistencias, valoración…)
 - 2026-12-03: sync: generar ficheros sobre jugadores, con estadísticas de cada jugador en cada partido. he comenzado con poquitos datos y poquitos jugadores
 - 2026-12-03: standings: actualizar manualmente las clasificaciones para cadete plata y junior
 - 2026-11-30: sync y web: `timelyScores` ya no se genera; la web calcula la evolución del marcador al vuelo desde el play-by-play

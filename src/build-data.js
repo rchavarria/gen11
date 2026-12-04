@@ -128,9 +128,38 @@ function fromDatedGame(game, teams, scoreFile) {
   };
 }
 
-// The source appends a "TOTALES" row (empty jersey, no player id) to each team.
-function toPlayers(list) {
-  return (list || []).filter((raw) => raw.nombre !== 'TOTALES').map(toPlayer);
+/**
+ * Matches each stats row's componente_id to IdJugadorFoto in the same team's
+ * scores roster, then uses its IdJugador as the player's ID across games.
+ * The match must be unique in both lists, and the ID must be positive and unique
+ * across both rosters; otherwise it is null.
+ *
+ * 1. Stats rows include a row for each user, this function takes its `componente_id`
+ * 2. Matches it to the `IdJugadorFoto` in the same team's roster, on Scores file
+ * 3. If the match is unique, it takes the `IdJugador` from the roster and uses it as the player's ID
+ */
+function toPlayers(list, roster = [], idCounts = new Map()) {
+  // The source appends a "TOTALES" row (empty jersey, no player id) to each team, remove this line
+  const players = (list || []).filter((raw) => raw.nombre !== 'TOTALES');
+
+  // count occurrences of each componente_id to detect duplicates (e.g. same player in both teams)
+  const componentCounts = new Map();
+  for (const raw of players) {
+    if (typeof raw.componente_id === 'string' && raw.componente_id) {
+      componentCounts.set(raw.componente_id, (componentCounts.get(raw.componente_id) || 0) + 1);
+    }
+  }
+
+  // extend each player with its resolved IdJugador (or null if not found or duplicated)
+  return players.map((raw) => {
+    const matches =
+      typeof raw.componente_id === 'string' && raw.componente_id && componentCounts.get(raw.componente_id) === 1
+        ? roster.filter((player) => player?.IdJugadorFoto === raw.componente_id)
+        : [];
+    const playerId = matches.length === 1 ? matches[0].IdJugador : null;
+    const valid = Number.isSafeInteger(playerId) && playerId > 0 && idCounts.get(playerId) === 1;
+    return { id: valid ? playerId : null, ...toPlayer(raw) };
+  });
 }
 
 function buildGameDetail(game, teams, scoreData, statsData) {
@@ -145,6 +174,25 @@ function buildGameDetail(game, teams, scoreData, statsData) {
   const periods = [...(match.periodos || [])].sort((a, b) => a.periodo - b.periodo);
 
   const stats = statsData?.estadisticas;
+  const roster = scoreData?.EnVivoJugadoresOTT;
+  const localPlayers = Array.isArray(roster?.JugadoresEnVivoLocal) ? roster.JugadoresEnVivoLocal : [];
+  const visitorPlayers = Array.isArray(roster?.JugadoresEnVivoVisitante) ? roster.JugadoresEnVivoVisitante : [];
+  // count occurrences of each IdJugador to detect duplicates (e.g. same player in both teams), unknown players with weird IDs
+  const idCounts = new Map();
+  for (const player of [...localPlayers, ...visitorPlayers]) {
+    const id = player?.IdJugador;
+    if (Number.isSafeInteger(id) && id > 0) idCounts.set(id, (idCounts.get(id) || 0) + 1);
+  }
+
+  const homePlayers = stats && toPlayers(stats.estadisticasequipolocal, localPlayers, idCounts);
+  const awayPlayers = stats && toPlayers(stats.estadisticasequipovisitante, visitorPlayers, idCounts);
+
+  // Warn if any player could not be resolved to a unique player ID
+  if (stats) {
+    const unresolved = [...homePlayers, ...awayPlayers].filter((player) => player.id === null).length;
+    if (unresolved) console.warn(`Cannot resolve ${unresolved} player ID(s) for ${game.slug}.`);
+  }
+
   let playByPlay;
   try {
     playByPlay = getPlayByPlay(scoreData);
@@ -158,13 +206,13 @@ function buildGameDetail(game, teams, scoreData, statsData) {
       slug: home.club,
       score: home.score,
       quarterScores: periods.map((period) => toScore(period.tanteo_periodo_local)),
-      ...(stats && { players: toPlayers(stats.estadisticasequipolocal) }),
+      ...(stats && { players: homePlayers }),
     },
     away: {
       slug: away.club,
       score: away.score,
       quarterScores: periods.map((period) => toScore(period.tanteo_periodo_visitante)),
-      ...(stats && { players: toPlayers(stats.estadisticasequipovisitante) }),
+      ...(stats && { players: awayPlayers }),
     },
     playByPlay,
   };

@@ -43,6 +43,7 @@ test('players are mapped to the renamed fields and the totals row is excluded', 
   const players = toPlayers([rawPlayer, { nombre: 'TOTALES', dorsal: '' }]);
   assert.deepEqual(players, [
     {
+      id: null,
       jersey: '5',
       msPlayed: 1000,
       starter: true,
@@ -59,6 +60,73 @@ test('players are mapped to the renamed fields and the totals row is excluded', 
       efficiency: 16,
     },
   ]);
+});
+
+test('joins player IDs using the matching team roster and preserves statistics', () => {
+  const score = {
+    ...scoreData,
+    EnVivoJugadoresOTT: {
+      JugadoresEnVivoLocal: [{ IdJugador: 619393, IdJugadorFoto: 'home-photo' }],
+      JugadoresEnVivoVisitante: [{ IdJugador: 501546, IdJugadorFoto: 'away-photo' }],
+    },
+  };
+  const stats = {
+    estadisticas: {
+      estadisticasequipolocal: [{ ...rawPlayer, componente_id: 'home-photo' }, { nombre: 'TOTALES' }],
+      estadisticasequipovisitante: [{ ...rawPlayer, componente_id: 'away-photo' }],
+    },
+  };
+  const detail = buildGameDetail(game, clubs, score, stats);
+  assert.equal(detail.home.players[0].id, 619393);
+  assert.equal(detail.away.players[0].id, 501546);
+  assert.deepEqual({ ...detail.home.players[0], id: null }, toPlayers([rawPlayer])[0]);
+  assert.equal(detail.home.players.length, 1);
+});
+
+test('leaves invalid, ambiguous and cross-team identifiers unresolved', () => {
+  const score = {
+    ...scoreData,
+    EnVivoJugadoresOTT: {
+      JugadoresEnVivoLocal: [
+        { IdJugador: -1, IdJugadorFoto: 'negative' },
+        { IdJugador: 0, IdJugadorFoto: 'zero' },
+        { IdJugador: 12, IdJugadorFoto: 'duplicate-photo' },
+        { IdJugador: 13, IdJugadorFoto: 'duplicate-photo' },
+        { IdJugador: 14, IdJugadorFoto: 'duplicate-id' },
+        { IdJugador: 15, IdJugadorFoto: 'duplicate-stats' },
+        { IdJugador: '16', IdJugadorFoto: 'string' },
+        { IdJugadorFoto: 'missing-id' },
+      ],
+      JugadoresEnVivoVisitante: [
+        { IdJugador: 14, IdJugadorFoto: 'other-side-duplicate-id' },
+        { IdJugador: 17, IdJugadorFoto: 'other-side' },
+      ],
+    },
+  };
+  const keys = [
+    'negative',
+    'zero',
+    'duplicate-photo',
+    'duplicate-id',
+    'duplicate-stats',
+    'duplicate-stats',
+    'string',
+    'missing-id',
+    'other-side',
+    'missing',
+  ];
+  const stats = {
+    estadisticas: {
+      estadisticasequipolocal: keys.map((componente_id) => ({ ...rawPlayer, componente_id })),
+      estadisticasequipovisitante: [],
+    },
+  };
+  const detail = buildGameDetail(game, clubs, score, stats);
+  assert.deepEqual(
+    detail.home.players.map((player) => player.id),
+    keys.map(() => null),
+  );
+  assert.deepEqual(detail.away.players, []);
 });
 
 test('game details add players per side only when stats are available', () => {

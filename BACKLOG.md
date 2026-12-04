@@ -5,6 +5,7 @@
 - encima de la tabla de clasificación, poner un enlace al FMB calendario, jornadas y clasificación???
 - web: play-by-play: mostrar el número de faltas cometidas que lleva cada jugador
 - sync: players: guardar más estadísticas de cada jugador (puntos, rebotes, asistencias, valoración…)
+- sync: games vs players: relacionar ambos, desde partidos apuntar a jugadores, desde jugadores apuntar a partidos
 - sync: players: guardar datos de más jugadores
 - web: ampliar el boxscore con más columnas (tiros, rebotes, asistencias…)
 - web: inspirarse en la [federación Catalana](https://www.basquetcatala.cat/competicions/resultats/23288/11) para diseñar la página de detalle de jugador

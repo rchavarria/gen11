@@ -4,22 +4,19 @@ const teamsByName = new Map(teams.map((team) => [team.name.trim().toUpperCase(),
 
 export function phaseGroupOptions(competition) {
   return competition.phases.flatMap((phase) =>
-    phase.groups?.length
-      ? phase.groups.map((group) => ({
-          id: `${phase.id}:${group.id}`,
-          phaseId: phase.id,
-          groupId: group.id,
-          label: `${phase.name} · ${group.name}`,
-        }))
-      : [{ id: `${phase.id}:`, phaseId: phase.id, groupId: null, label: phase.name }],
+    phase.groups.map((group) => ({
+      id: `${phase.id}:${group.id}`,
+      phaseId: phase.id,
+      groupId: group.id,
+      label: `${phase.name} · ${group.name}`,
+    })),
   );
 }
 
 export function findRounds(tree, phaseId, groupId) {
   const phase = tree.phases.find((item) => item.id === phaseId);
   if (!phase) return [];
-  if (groupId) return phase.groups?.find((group) => group.id === groupId)?.rounds ?? [];
-  return phase.rounds ?? [];
+  return phase.groups.find((group) => group.id === groupId)?.rounds ?? [];
 }
 
 export function sortRounds(rounds) {

@@ -33,7 +33,12 @@ async function fixture(t, phases, tree, previous) {
 test('refreshes computed groups from their tree without changing manual standings or the tree', async (t) => {
   const manual = {
     id: 'manual',
-    standings: [{ team: 'm', gamesPlayed: 0, wins: 0, losses: 0, pointsFor: 0, pointsAgainst: 0, points: 0 }],
+    groups: [
+      {
+        id: 'g1',
+        standings: [{ team: 'm', gamesPlayed: 0, wins: 0, losses: 0, pointsFor: 0, pointsAgainst: 0, points: 0 }],
+      },
+    ],
   };
   const previous = {
     competitions: [
@@ -50,14 +55,14 @@ test('refreshes computed groups from their tree without changing manual standing
           { id: 'g2', rounds: rounds(game('CC', 'c', 'd', 50, 60)) },
         ],
       },
-      { id: 'manual', rounds: rounds(game('DD', 'm', 'n', 80, 60)) },
+      { id: 'manual', groups: [{ id: 'g1', rounds: rounds(game('DD', 'm', 'n', 80, 60)) }] },
     ],
     'pending-games': [game('EE', 'b', 'a', 100, 50)],
   };
   const dataDir = await fixture(
     t,
     [
-      { id: 'manual', standings: { type: 'manual' } },
+      { id: 'manual', standings: { type: 'manual' }, groups: [{ id: 'g1' }] },
       { id: 'league', standings: computed, groups: [{ id: 'g2' }, { id: 'g1' }] },
     ],
     tree,
@@ -101,9 +106,9 @@ test('refreshes computed groups from their tree without changing manual standing
   assert.equal(await fs.readFile(treeFile, 'utf8'), originalTree);
 });
 
-test('creates standings.json for a computed phase without groups', async (t) => {
-  const dataDir = await fixture(t, [{ id: 'league', standings: computed }], {
-    phases: [{ id: 'league', rounds: rounds(game('AA', 'a', 'b', 60, 70)) }],
+test('creates standings.json for a computed phase with a single group', async (t) => {
+  const dataDir = await fixture(t, [{ id: 'league', standings: computed, groups: [{ id: 'g1' }] }], {
+    phases: [{ id: 'league', groups: [{ id: 'g1', rounds: rounds(game('AA', 'a', 'b', 60, 70)) }] }],
     'pending-games': [],
   });
 
@@ -116,9 +121,14 @@ test('creates standings.json for a computed phase without groups', async (t) => 
         phases: [
           {
             id: 'league',
-            standings: [
-              { team: 'b', gamesPlayed: 1, wins: 1, losses: 0, pointsFor: 70, pointsAgainst: 60, points: 3 },
-              { team: 'a', gamesPlayed: 1, wins: 0, losses: 1, pointsFor: 60, pointsAgainst: 70, points: 1 },
+            groups: [
+              {
+                id: 'g1',
+                standings: [
+                  { team: 'b', gamesPlayed: 1, wins: 1, losses: 0, pointsFor: 70, pointsAgainst: 60, points: 3 },
+                  { team: 'a', gamesPlayed: 1, wins: 0, losses: 1, pointsFor: 60, pointsAgainst: 70, points: 1 },
+                ],
+              },
             ],
           },
         ],

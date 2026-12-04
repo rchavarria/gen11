@@ -93,9 +93,7 @@ export default function CompetitionsPage() {
   const standingsPhase = standingsData.competitions
     .find((item) => item.id === competition?.id)
     ?.phases.find((phase) => phase.id === phaseOption?.phaseId);
-  const standings = phaseOption?.groupId
-    ? standingsPhase?.groups?.find((group) => group.id === phaseOption.groupId)?.standings
-    : standingsPhase?.standings;
+  const standings = standingsPhase?.groups?.find((group) => group.id === phaseOption?.groupId)?.standings;
 
   useEffect(() => {
     if (selectedRound) {

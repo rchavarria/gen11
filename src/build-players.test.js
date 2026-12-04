@@ -19,7 +19,13 @@ function fixture(t) {
   ]);
   write(path.join(dataDir, 'competitions.json'), {
     competitions: [
-      { id: 'c1', phases: [{ id: 'f1', groups: [{ id: 'g1' }, { id: 'g2' }] }, { id: 'f2' }] },
+      {
+        id: 'c1',
+        phases: [
+          { id: 'f1', groups: [{ id: 'g1' }, { id: 'g2' }] },
+          { id: 'f2', groups: [{ id: 'g1' }] },
+        ],
+      },
       { id: 'c2', phases: [{ id: 'f1', groups: [{ id: 'g1' }] }] },
     ],
   });
@@ -32,7 +38,7 @@ function fixture(t) {
           { id: 'g2', rounds: [] },
         ],
       },
-      { id: 'f2', rounds: [] },
+      { id: 'f2', groups: [{ id: 'g1', rounds: [] }] },
     ],
     'pending-games': [],
   });
@@ -56,7 +62,7 @@ function place(
   const file = path.join(f.dataDir, `${competition}.json`);
   const tree = JSON.parse(fs.readFileSync(file, 'utf8'));
   const phaseData = tree.phases.find((item) => item.id === phase);
-  const parent = group === null ? phaseData : phaseData.groups.find((item) => item.id === group);
+  const parent = phaseData.groups.find((item) => item.id === group);
   let roundData = parent.rounds.find((item) => item.id === round);
   if (!roundData) {
     roundData = { id: round, games: [] };
@@ -244,7 +250,7 @@ test('rejects missing statistics before overwriting histories', async (t) => {
 test('orders games by slug even when game IDs have a different order', async (t) => {
   const f = fixture(t);
   game(f, 'AAA', { position: { competition: 'c2', phase: 'f1', group: 'g1', round: 'j01' } });
-  game(f, 'BBB', { position: { competition: 'c1', phase: 'f2', group: null, round: 'j01' } });
+  game(f, 'BBB', { position: { competition: 'c1', phase: 'f2', group: 'g1', round: 'j01' } });
   game(f, 'CCC', { position: { competition: 'c1', phase: 'f1', group: 'g2', round: 'j01' } });
   game(f, 'DDD', { position: { competition: 'c1', phase: 'f1', group: 'g1', round: 'j02' } });
   game(f, 'FFF');
@@ -258,7 +264,7 @@ test('orders games by slug even when game IDs have a different order', async (t)
       'c1-f1-g1-j01-oponente-alcobendas',
       'c1-f1-g1-j02-alcobendas-oponente',
       'c1-f1-g2-j01-alcobendas-oponente',
-      'c1-f2-j01-alcobendas-oponente',
+      'c1-f2-g1-j01-alcobendas-oponente',
       'c2-f1-g1-j01-alcobendas-oponente',
     ],
   );

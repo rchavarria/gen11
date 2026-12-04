@@ -7,8 +7,8 @@
  * Game tree file:
  *   { "phases": [ { "id", "groups": [ { "id", "rounds": [ { "id", "games": [...] } ] } ] } ],
  *     "pending-games": [...] }
- * Phases without groups hold `rounds` directly. Games are identified by `id`
- * (IdPartido). Their slug is computed from their position in the tree.
+ * Every phase has at least one group. Games are identified by `id` (IdPartido).
+ * Their slug is computed from their position in the tree.
  */
 
 const fs = require('node:fs/promises');
@@ -52,6 +52,11 @@ async function readCompetitions(dataDir = DATA_DIR) {
     if (typeof competition?.id !== 'string' || !Array.isArray(competition.phases)) {
       throw new Error(`Invalid competition in ${file}: "id" and "phases" are required.`);
     }
+    for (const phase of competition.phases) {
+      if (!Array.isArray(phase?.groups) || phase.groups.length === 0) {
+        throw new Error(`Invalid competition in ${file}: phase "${phase?.id}" needs at least one group.`);
+      }
+    }
   }
   return data.competitions;
 }
@@ -90,11 +95,10 @@ async function loadTeams(dataDir = DATA_DIR) {
  */
 function emptyTree(competition) {
   return {
-    phases: competition.phases.map((phase) =>
-      phase.groups
-        ? { id: phase.id, groups: phase.groups.map((group) => ({ id: group.id, rounds: [] })) }
-        : { id: phase.id, rounds: [] },
-    ),
+    phases: competition.phases.map((phase) => ({
+      id: phase.id,
+      groups: phase.groups.map((group) => ({ id: group.id, rounds: [] })),
+    })),
     [PENDING]: [],
   };
 }
@@ -105,12 +109,8 @@ function competitionFile(dataDir, competitionId) {
 
 function* roundsOf(tree) {
   for (const phase of tree.phases) {
-    if (phase.groups) {
-      for (const group of phase.groups) {
-        for (const round of group.rounds) yield { round, position: { phase: phase.id, group: group.id } };
-      }
-    } else {
-      for (const round of phase.rounds) yield { round, position: { phase: phase.id } };
+    for (const group of phase.groups) {
+      for (const round of group.rounds) yield { round, position: { phase: phase.id, group: group.id } };
     }
   }
 }
@@ -125,14 +125,12 @@ function validateTree(tree, competition, file) {
   for (const phase of tree.phases) {
     const known = competition.phases.find((item) => item.id === phase?.id);
     if (!known) fail(`unknown phase "${phase?.id}".`);
-    if (known.groups) {
-      if (!Array.isArray(phase.groups)) fail(`phase "${phase.id}" needs a "groups" array.`);
-      for (const group of phase.groups) {
-        if (!known.groups.some((item) => item.id === group?.id)) fail(`unknown group "${phase.id}-${group?.id}".`);
-        if (!Array.isArray(group.rounds)) fail(`group "${phase.id}-${group.id}" needs a "rounds" array.`);
-      }
-    } else if (!Array.isArray(phase.rounds)) {
-      fail(`phase "${phase.id}" needs a "rounds" array.`);
+    if (!Array.isArray(phase.groups) || phase.groups.length === 0) {
+      fail(`phase "${phase.id}" needs at least one group.`);
+    }
+    for (const group of phase.groups) {
+      if (!known.groups.some((item) => item.id === group?.id)) fail(`unknown group "${phase.id}-${group?.id}".`);
+      if (!Array.isArray(group.rounds)) fail(`group "${phase.id}-${group.id}" needs a "rounds" array.`);
     }
   }
   const games = [...tree[PENDING]];
@@ -187,7 +185,7 @@ async function writeCompetitionTree(competition, tree, dataDir = DATA_DIR) {
 
 /**
  * Games placed in rounds, with their position.
- * @returns {{game: object, position: {phase: string, group?: string, round: string}}[]}
+ * @returns {{game: object, position: {phase: string, group: string, round: string}}[]}
  */
 function placedGames(tree) {
   const result = [];
@@ -227,7 +225,7 @@ function sideSlug(teams, side) {
 
 /**
  * Builds the slug of a placed game:
- * <competitionId>-<phaseId>[-<groupId>]-<roundId>-<homeTeamSlug>-<awayTeamSlug>.
+ * <competitionId>-<phaseId>-<groupId>-<roundId>-<homeTeamSlug>-<awayTeamSlug>.
  * Throws when a team is not in teams.json.
  */
 function computeSlug(competitionId, position, game, teams) {

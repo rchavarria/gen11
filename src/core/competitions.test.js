@@ -24,7 +24,7 @@ const competition = {
   category: 'Cat',
   phases: [
     { id: 'f1', type: 'league', groups: [{ id: 'g1', teams: [] }] },
-    { id: 'playoffs', type: 'knockout' },
+    { id: 'playoffs', type: 'knockout', groups: [{ id: 'g1', teams: [] }] },
   ],
 };
 
@@ -58,12 +58,23 @@ test('the real competitions.json is valid', async () => {
   assert.ok(competitions.some((item) => item.id === 's67-kdt-oro'));
 });
 
+test('competitions reject phases without groups', async (t) => {
+  const dir = await tempDir(t);
+  for (const phase of [{ id: 'f1' }, { id: 'f1', groups: [] }]) {
+    await fs.writeFile(
+      path.join(dir, 'competitions.json'),
+      JSON.stringify({ competitions: [{ id: 'x', phases: [phase] }] }),
+    );
+    await assert.rejects(readCompetitions(dir), /at least one group/);
+  }
+});
+
 test('missing tree files return an empty tree with phases and groups', async (t) => {
   const dir = await tempDir(t);
   assert.deepEqual(await readCompetitionTree(competition, dir), {
     phases: [
       { id: 'f1', groups: [{ id: 'g1', rounds: [] }] },
-      { id: 'playoffs', rounds: [] },
+      { id: 'playoffs', groups: [{ id: 'g1', rounds: [] }] },
     ],
     'pending-games': [],
   });
@@ -76,7 +87,7 @@ test('trees are written, read back and walked with positions', async (t) => {
   const second = game('BB', '2027-05-01T10:00:00Z');
   const pending = game('CC', '2026-11-01T10:00:00Z');
   tree.phases[0].groups[0].rounds.push({ id: 'j01', games: [first] });
-  tree.phases[1].rounds.push({ id: 'j1', games: [second] });
+  tree.phases[1].groups[0].rounds.push({ id: 'j1', games: [second] });
   tree['pending-games'].push(pending);
   await writeCompetitionTree(competition, tree, dir);
 
@@ -84,7 +95,7 @@ test('trees are written, read back and walked with positions', async (t) => {
   assert.deepEqual(read, tree);
   assert.deepEqual(placedGames(read), [
     { game: first, position: { phase: 'f1', group: 'g1', round: 'j01' } },
-    { game: second, position: { phase: 'playoffs', round: 'j1' } },
+    { game: second, position: { phase: 'playoffs', group: 'g1', round: 'j1' } },
   ]);
   assert.deepEqual(
     allGames(read).map(({ id }) => id),
@@ -99,11 +110,11 @@ test('trees are written, read back and walked with positions', async (t) => {
   assert.equal(
     computeSlug(
       's67-kdt-oro',
-      { phase: 'playoffs', round: 'j1' },
+      { phase: 'playoffs', group: 'g1', round: 'j1' },
       { ...second, home: { name: ' away team ', score: 0 } },
       clubs,
     ),
-    's67-kdt-oro-playoffs-j1-away-away',
+    's67-kdt-oro-playoffs-g1-j1-away-away',
   );
   assert.throws(
     () => computeSlug('x', { phase: 'f1', round: 'j1' }, { ...first, away: { name: 'Unknown', score: 0 } }, clubs),
@@ -133,7 +144,8 @@ test('invalid trees are rejected', async (t) => {
     '{"phases":[{"id":"f9","rounds":[]}],"pending-games":[]}',
     '{"phases":[{"id":"f1","groups":[{"id":"g9","rounds":[]}]}],"pending-games":[]}',
     '{"phases":[{"id":"f1","rounds":[]}],"pending-games":[]}',
-    '{"phases":[{"id":"playoffs","rounds":[{"id":"","games":[]}]}],"pending-games":[]}',
+    '{"phases":[{"id":"playoffs","groups":[{"id":"g1","rounds":[{"id":"","games":[]}]}]}],"pending-games":[]}',
+    '{"phases":[{"id":"playoffs","groups":[]}],"pending-games":[]}',
     '{"phases":[],"pending-games":[{"id":"AA","date":"2026-10-04"}]}',
   ]) {
     await fs.writeFile(file, content);
@@ -155,7 +167,7 @@ test('real competition participants and team lists reference the team catalog', 
   const teams = await loadTeams();
   for (const { competition, tree } of await readCompetitionTrees()) {
     for (const phase of competition.phases) {
-      for (const slug of [...(phase.teams || []), ...(phase.groups || []).flatMap((group) => group.teams)]) {
+      for (const slug of phase.groups.flatMap((group) => group.teams)) {
         assert.ok(teams.has(`\0${slug}`), `Unknown team ${slug} in ${competition.id}`);
       }
     }
@@ -187,7 +199,7 @@ test('team catalog rejects invalid entries and duplicate names or slugs', async 
 
 test('sortTreeGames sorts rounds and pending games by date', () => {
   const tree = emptyTree(competition);
-  tree.phases[1].rounds.push({
+  tree.phases[1].groups[0].rounds.push({
     id: 'j1',
     games: [game('B', '2026-10-05T00:00:00Z'), game('A', '2026-10-04T00:00:00Z')],
   });

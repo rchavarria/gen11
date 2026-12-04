@@ -13,28 +13,28 @@ const competition = {
         { id: 'g2', name: 'Grupo 2' },
       ],
     },
-    { id: 'playoffs', name: 'Playoffs' },
+    { id: 'playoffs', name: 'Playoffs', groups: [{ id: 'g1', name: 'Grupo 1' }] },
   ],
 };
 
-test('creates a selectable option for each phase and group, or the phase alone', () => {
+test('creates a selectable option for each phase and group', () => {
   expect(phaseGroupOptions(competition)).toEqual([
     { id: 'f1:g1', phaseId: 'f1', groupId: 'g1', label: 'Primera fase · Grupo 1' },
     { id: 'f1:g2', phaseId: 'f1', groupId: 'g2', label: 'Primera fase · Grupo 2' },
-    { id: 'playoffs:', phaseId: 'playoffs', groupId: null, label: 'Playoffs' },
+    { id: 'playoffs:g1', phaseId: 'playoffs', groupId: 'g1', label: 'Playoffs · Grupo 1' },
   ]);
 });
 
-test('finds rounds in grouped and ungrouped phases', () => {
+test('finds rounds in the selected phase and group', () => {
   const tree = {
     phases: [
       { id: 'f1', groups: [{ id: 'g1', rounds: [{ id: 'j01' }] }] },
-      { id: 'playoffs', rounds: [{ id: 'j1' }] },
+      { id: 'playoffs', groups: [{ id: 'g1', rounds: [{ id: 'j1' }] }] },
     ],
   };
   expect(findRounds(tree, 'f1', 'g1')).toEqual([{ id: 'j01' }]);
   expect(findRounds(tree, 'f1', null)).toEqual([]);
-  expect(findRounds(tree, 'playoffs', null)).toEqual([{ id: 'j1' }]);
+  expect(findRounds(tree, 'playoffs', 'g1')).toEqual([{ id: 'j1' }]);
   expect(findRounds(tree, 'missing', null)).toEqual([]);
 });
 

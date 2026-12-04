@@ -8,7 +8,7 @@
  *   whose structure is described in src/data/competitions.json. Only games
  *   placed in a round are used; `pending-games` are ignored.
  * - Slugs are computed from the position of each game in the tree:
- *   <competitionId>-<phaseId>[-<groupId>]-<roundId>-<homeTeam>-<awayTeam>.
+ *   <competitionId>-<phaseId>-<groupId>-<roundId>-<homeTeam>-<awayTeam>.
  * - The category is the one of the competition.
  * - Scores and played status come from score files (<id>.json), matched by game id.
  *   Standings use the scores stored in the competition trees instead.
@@ -290,20 +290,16 @@ async function buildStandings({ dataDir = DATA_DIR } = {}) {
   for (const { competition, tree } of await readCompetitionTrees(dataDir)) {
     for (const phase of tree.phases) {
       const rules = competition.phases.find(({ id }) => id === phase.id)?.standings;
-      if (rules?.type !== 'computed' || phase.groups?.length === 0) continue;
+      if (rules?.type !== 'computed') continue;
 
       data ??= readStandings(file);
       const outputCompetition = findOrAddById(data.competitions, competition.id);
       outputCompetition.phases ??= [];
       const outputPhase = findOrAddById(outputCompetition.phases, phase.id);
-      if (phase.groups) {
-        outputPhase.groups ??= [];
-        for (const { id, rounds } of phase.groups) {
-          const outputGroup = findOrAddById(outputPhase.groups, id);
-          outputGroup.standings = calculateStandings(rules, rounds);
-        }
-      } else {
-        outputPhase.standings = calculateStandings(rules, phase.rounds);
+      outputPhase.groups ??= [];
+      for (const { id, rounds } of phase.groups) {
+        const outputGroup = findOrAddById(outputPhase.groups, id);
+        outputGroup.standings = calculateStandings(rules, rounds);
       }
     }
   }

@@ -94,24 +94,29 @@ test('ignores the j URL parameter', async () => {
   expect(Element.prototype.scrollTo).not.toHaveBeenCalled();
 });
 
-test('uses just the phase for competitions without groups', async () => {
+test('navigates a phase with a manually assigned group', async () => {
   renderPage('/?c=s56-kdt-oro');
 
-  fireEvent.click(screen.getByRole('button', { name: 'Tercera fase' }));
-  expect(screen.getByTestId('location')).toHaveTextContent('?c=s56-kdt-oro&ph=f3');
+  fireEvent.click(screen.getByRole('button', { name: 'Tercera fase · Grupo 1' }));
+  expect(screen.getByTestId('location')).toHaveTextContent('?c=s56-kdt-oro&ph=f3&g=g1');
   expect(await screen.findByRole('button', { name: 'Inicio' })).toBeInTheDocument();
   expect(screen.getByRole('region', { name: 'Jornada 1', exact: true })).toBeInTheDocument();
+  expect(screen.getByRole('table', { name: 'Tercera fase · Grupo 1' })).toBeInTheDocument();
+  expect(within(screen.getByRole('region', { name: 'Jornada 1' })).getByRole('link')).toHaveAttribute(
+    'href',
+    '/game/s56-kdt-oro-f3-g1-j01-torrelodones-alcobendas',
+  );
 
   const secondRound = screen.getByRole('region', { name: 'Jornada 2', exact: true });
   secondRound.parentElement.getBoundingClientRect = () => ({ top: 100 });
   secondRound.getBoundingClientRect = () => ({ top: 500 });
   fireEvent.click(screen.getByRole('button', { name: 'Adelante 1' }));
 
-  expect(screen.getByTestId('location')).toHaveTextContent('?c=s56-kdt-oro&ph=f3&r=j02');
+  expect(screen.getByTestId('location')).toHaveTextContent('?c=s56-kdt-oro&ph=f3&g=g1&r=j02');
   await waitFor(() => expect(Element.prototype.scrollTo).toHaveBeenLastCalledWith({ top: 400, behavior: 'smooth' }));
 
   fireEvent.click(screen.getByRole('button', { name: 'Atrás 1' }));
-  expect(screen.getByTestId('location')).toHaveTextContent('?c=s56-kdt-oro&ph=f3&r=j01');
+  expect(screen.getByTestId('location')).toHaveTextContent('?c=s56-kdt-oro&ph=f3&g=g1&r=j01');
 });
 
 test('ignores a phase/group selection that is invalid for the selected competition', () => {
@@ -165,7 +170,7 @@ test('shows group standings before the rounds and scrolls to them using the midd
 test('shows an explicit message when standings are unavailable for a phase', async () => {
   const missingStandings = vi.spyOn(standingsData.competitions, 'find').mockReturnValue(undefined);
   try {
-    renderPage('/?c=s56-kdt-oro&ph=f3');
+    renderPage('/?c=s56-kdt-oro&ph=f3&g=g1');
 
     await screen.findByRole('region', { name: 'Jornada 1', exact: true });
     expect(screen.getByText('Clasificación no disponible.')).toBeInTheDocument();

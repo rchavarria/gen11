@@ -37,9 +37,10 @@ marcador, se reutilizan; si solo existe uno, la ejecución se detiene. Si la API
 responde «sin datos», se continúa con el siguiente partido.
 
 **Clasificaciones.** Tanto `npm run sync` como `npm run build-data` calculan las
-fases con `standings.type: "computed"` en `src/data/competitions.json`. Usan los
-marcadores guardados en las jornadas de `src/data/<competitionId>.json` y
-actualizan `src/data/standings.json` sin reemplazar las clasificaciones manuales.
+fases con `standings.type: "computed"` en `src/data/competitions.json`. Una fase
+o grupo `manual` no calcula ninguna clasificación.
+El cálculo usa los marcadores guardados en `src/data/<competitionId>.json` y
+actualiza `src/data/standings.json` sin reemplazar las clasificaciones manuales.
 
 **Informe.** Si falla la configuración, el proceso termina sin informe. Ante un
 fallo posterior que interrumpa la ejecución, se intenta guardar el progreso y el

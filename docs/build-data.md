@@ -90,10 +90,13 @@ IDs no resueltos, sin nombres.
 ## Clasificaciones calculadas
 
 Se procesan solo las fases cuyo `standings.type` es `computed` en
-`competitions.json`; una fase con una lista de grupos vacía se omite. Se calculan
-por grupo, o por fase si esta no tiene grupos, usando los marcadores guardados
-en los árboles de competición, **no** los archivos de scores. Se ignoran
-partidos sin ambos marcadores y un empate en un partido provoca un error.
+`competitions.json`; las fases `manual` se omiten por completo. Dentro de una
+fase calculada, un grupo puede declarar `standings.type: "manual"` para
+conservar su clasificación y omitir solo ese grupo. Los grupos no pueden
+declarar `type: "computed"`: se calculan por defecto dentro de una fase
+calculada. Se usan los marcadores guardados en los árboles de competición,
+**no** los archivos de scores. Se ignoran partidos sin ambos marcadores y un
+empate en un partido provoca un error.
 
 Para cada equipo se acumulan partidos, victorias, derrotas, puntos a favor y en
 contra, y puntos de clasificación según `winPoints` y `lossPoints`. Se ordena
@@ -102,7 +105,9 @@ exactamente dos equipos mediante la diferencia agregada de sus enfrentamientos
 directos. Los demás empates conservan su orden.
 
 Se actualizan o crean las entradas calculadas en `src/data/standings.json`,
-sin sustituir las clasificaciones manuales ni modificar los árboles. Si el
-archivo no existe, se crea cuando hay alguna fase calculada; si existe pero no
-contiene un array `competitions`, se produce un error. Si no hay fases que
-procesar, no se escribe el archivo.
+sin sustituir las clasificaciones manuales ni modificar los árboles. Los datos
+de una fase o grupo manual se conservan; si no existe una clasificación previa
+para un grupo manual, no se crea una entrada para él. Si el archivo no existe,
+se crea cuando hay algún grupo calculable; si existe pero no contiene un array
+`competitions`, se produce un error. Si no hay grupos que procesar, no se
+escribe el archivo.

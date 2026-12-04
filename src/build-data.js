@@ -30,6 +30,7 @@ const { writeJson } = require('./core/files');
 const { isValidGame } = require('./core/games');
 const { calculateStandings } = require('./core/standings');
 const { getPlayByPlay } = require('./core/play-by-play');
+const { toPlayer } = require('./core/player-stats');
 const {
   DATA_DIR,
   computeSlug,
@@ -124,25 +125,6 @@ function fromDatedGame(game, teams, scoreFile) {
     played: match.estado_partido === 'FINALIZADO' || (home !== null && away !== null),
     home: buildSide(teams, game.home, home),
     away: buildSide(teams, game.away, away),
-  };
-}
-
-function toPlayer(raw) {
-  return {
-    jersey: raw.dorsal,
-    msPlayed: raw.milisegundos_jugados,
-    starter: raw.quintetotitular,
-    freeThrows: { made: raw.canasta1p, attempted: raw.tiro1p },
-    twoPointers: { made: raw.canasta2p, attempted: raw.tiro2p },
-    threePointers: { made: raw.canasta3p, attempted: raw.tiro3p },
-    rebounds: { defensive: raw.rebotedefensivo, offensive: raw.reboteofensivo },
-    assists: raw.asistencias,
-    turnovers: raw.perdidas,
-    steals: raw.recuperaciones,
-    blocks: { made: raw.taponescometidos, received: raw.taponesrecibidos },
-    fouls: { committed: raw.faltascometidas, received: raw.faltasrecibidas },
-    plusMinus: raw.masMenos,
-    efficiency: raw.valoracion,
   };
 }
 

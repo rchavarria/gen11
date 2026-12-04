@@ -100,8 +100,25 @@ function game(
   stats.estadisticas[`estadisticasequipo${side}`].push({
     componente_id: photo,
     dorsal: '47',
-    tiempo_jugado: '33:52',
-    puntos: points,
+    milisegundos_jugados: 256335,
+    quintetotitular: false,
+    canasta1p: 0,
+    tiro1p: 0,
+    canasta2p: points,
+    tiro2p: points + 1,
+    canasta3p: 2,
+    tiro3p: 3,
+    rebotedefensivo: 4,
+    reboteofensivo: 5,
+    asistencias: 6,
+    perdidas: 7,
+    recuperaciones: 8,
+    taponescometidos: 9,
+    taponesrecibidos: 10,
+    faltascometidas: 11,
+    faltasrecibidas: 12,
+    masMenos: -1,
+    valoracion: -2,
   });
   write(path.join(f.scores, `${id}.json`), score);
   write(path.join(f.stats, `${id}.json`), stats);
@@ -110,6 +127,26 @@ function game(
 
 function result(f, id) {
   return JSON.parse(fs.readFileSync(path.join(f.dataDir, 'players', `${id}.json`), 'utf8'));
+}
+
+function expectedGame(slug, made) {
+  return {
+    slug,
+    jersey: '47',
+    msPlayed: 256335,
+    starter: false,
+    freeThrows: { made: 0, attempted: 0 },
+    twoPointers: { made, attempted: made + 1 },
+    threePointers: { made: 2, attempted: 3 },
+    rebounds: { defensive: 4, offensive: 5 },
+    assists: 6,
+    turnovers: 7,
+    steals: 8,
+    blocks: { made: 9, received: 10 },
+    fouls: { committed: 11, received: 12 },
+    plusMinus: -1,
+    efficiency: -2,
+  };
 }
 
 test('builds player histories from both sides, including changed matching IDs', async (t) => {
@@ -122,20 +159,7 @@ test('builds player histories from both sides, including changed matching IDs', 
   assert.deepEqual(result(f, '619393'), {
     id: '619393',
     name: 'No',
-    games: [
-      {
-        slug: 'c1-f1-g1-j01-alcobendas-oponente',
-        jersey: '47',
-        minutes: '33:52',
-        points: 25,
-      },
-      {
-        slug: 'c1-f1-g1-j01-oponente-alcobendas',
-        jersey: '47',
-        minutes: '33:52',
-        points: 6,
-      },
-    ],
+    games: [expectedGame('c1-f1-g1-j01-alcobendas-oponente', 25), expectedGame('c1-f1-g1-j01-oponente-alcobendas', 6)],
   });
   assert.equal(result(f, '501546').games[0].slug, 'c1-f1-g1-j01-alcobendas-oponente');
 });
@@ -151,14 +175,7 @@ test('rebuilds histories instead of appending or retaining removed games', async
   fs.unlinkSync(path.join(f.stats, 'BBB.json'));
   game(f, 'AAA', { points: 10 });
   await buildPlayers(f.config, { dataDir: f.dataDir });
-  assert.deepEqual(result(f, '619393').games, [
-    {
-      slug: 'c1-f1-g1-j01-alcobendas-oponente',
-      jersey: '47',
-      minutes: '33:52',
-      points: 10,
-    },
-  ]);
+  assert.deepEqual(result(f, '619393').games, [expectedGame('c1-f1-g1-j01-alcobendas-oponente', 10)]);
   assert.deepEqual(JSON.parse(fs.readFileSync(unrelated, 'utf8')), { id: '123', games: [{ id: 'preserved' }] });
 });
 
@@ -195,9 +212,20 @@ test('rejects invalid player IDs, unknown teams and invalid statistics', async (
   await assert.rejects(buildPlayers(f.config, { dataDir: f.dataDir }), /Team not found/);
   away.slug = 'oponente';
   write(treeFile, tree);
-  stats.estadisticas.estadisticasequipolocal[0].tiempo_jugado = 'invalid';
+  stats.estadisticas.estadisticasequipolocal[0].milisegundos_jugados = 'invalid';
   write(path.join(f.stats, 'AAA.json'), stats);
   await assert.rejects(buildPlayers(f.config, { dataDir: f.dataDir }), /Invalid player statistics/);
+});
+
+test('rejects missing statistics before overwriting histories', async (t) => {
+  const f = fixture(t);
+  const { stats } = game(f, 'AAA');
+  await buildPlayers(f.config, { dataDir: f.dataDir });
+  const previous = result(f, '619393');
+  delete stats.estadisticas.estadisticasequipolocal[0].taponesrecibidos;
+  write(path.join(f.stats, 'AAA.json'), stats);
+  await assert.rejects(buildPlayers(f.config, { dataDir: f.dataDir }), /Invalid player statistics/);
+  assert.deepEqual(result(f, '619393'), previous);
 });
 
 test('orders games by slug even when game IDs have a different order', async (t) => {

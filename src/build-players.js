@@ -10,6 +10,7 @@ const path = require('node:path');
 const { DATA_DIR, computeSlug, loadTeams, placedGames, readCompetitionTrees } = require('./core/competitions');
 const { loadConfig } = require('./core/config');
 const { isValidGame } = require('./core/games');
+const { toPlayer } = require('./core/player-stats');
 
 function readJson(file) {
   try {
@@ -75,21 +76,34 @@ function playerGame(gameId, slug, player, rows) {
   const matches = rows.filter((row) => row.componente_id === player.IdJugadorFoto);
   if (matches.length !== 1) throw new Error(`Cannot uniquely match player ${player.IdJugador} in game ${gameId}.`);
   const stats = matches[0];
+  const numericFields = [
+    'milisegundos_jugados',
+    'canasta1p',
+    'tiro1p',
+    'canasta2p',
+    'tiro2p',
+    'canasta3p',
+    'tiro3p',
+    'rebotedefensivo',
+    'reboteofensivo',
+    'asistencias',
+    'perdidas',
+    'recuperaciones',
+    'taponescometidos',
+    'taponesrecibidos',
+    'faltascometidas',
+    'faltasrecibidas',
+    'masMenos',
+    'valoracion',
+  ];
   if (
     typeof stats.dorsal !== 'string' ||
-    typeof stats.tiempo_jugado !== 'string' ||
-    !/^\d+:[0-5]\d$/.test(stats.tiempo_jugado) ||
-    !Number.isInteger(stats.puntos) ||
-    stats.puntos < 0
+    typeof stats.quintetotitular !== 'boolean' ||
+    numericFields.some((field) => !Number.isInteger(stats[field]))
   ) {
     throw new Error(`Invalid player statistics for ${player.IdJugador} in game ${gameId}.`);
   }
-  return {
-    slug,
-    jersey: stats.dorsal,
-    minutes: stats.tiempo_jugado,
-    points: stats.puntos,
-  };
+  return { slug, ...toPlayer(stats) };
 }
 
 async function buildPlayers(config, { dataDir = DATA_DIR } = {}) {

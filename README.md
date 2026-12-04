@@ -55,8 +55,10 @@ for each selected player without making API requests. Pending games and
 downloads not referenced by a round are ignored.
 
 Each file contains the player `id`, a shortened `name` from their latest game,
-and `games`, whose entries contain the game `slug`, `jersey`, `minutes` as
-`MM:SS`, and `points`. Each word in the name is reduced to two unaccented
+and `games`, whose entries contain the game `slug` and the same player
+statistics as the game detail files, including `jersey`, `msPlayed`, shooting,
+rebounds, assists, turnovers, steals, blocks, fouls, plus-minus and efficiency.
+Each word in the name is reduced to two unaccented
 letters; this does not guarantee anonymity. Games are sorted by slug.
 Games with neither download are skipped; an unpaired download,
 unresolved team, ambiguous player match or selected player without games stops

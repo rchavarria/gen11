@@ -2,6 +2,7 @@
 
 ## To Do list
 
+- data: volver a poner el guion en los slugs de los equipos que lo tenían (real-madrid, san-jorge)
 - encima de la tabla de clasificación, poner un enlace al FMB calendario, jornadas y clasificación???
 - web: games vs players: relacionar ambos, desde partidos apuntar a jugadores, desde jugadores apuntar a partidos
 - web: play-by-play: mostrar el número de faltas cometidas que lleva cada jugador

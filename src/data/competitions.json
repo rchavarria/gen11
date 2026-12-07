@@ -38,6 +38,48 @@
             }
           ]
         }
+      ],
+      "phases_not_stated_yet": [
+        {
+          "id": "f2",
+          "name": "Segunda fase",
+          "type": "league",
+          "standings": {
+            "type": "computed",
+            "winPoints": 2,
+            "lossPoints": 1,
+            "walkoverPoints": 0,
+            "tieBreaker": ["head-to-head", "point-difference", "points-for"]
+          },
+          "groups": [
+            {
+              "id": "ga",
+              "name": "Grupo A",
+              "teams": ["realmadrid", "distrito", "sba", "laso", "zentro", "estudiantes"]
+            },
+            {
+              "id": "gb",
+              "name": "Grupo B",
+              "_comment_01": "4º Grupo 1, 6º Grupo 2, 1º Grupo 3, 3º Grupo 4, 4º Grupo 3, 1º Grupo 8",
+              "_comment_02": "3º Grupo 4 => estudiantes-b || alcobendas-b",
+              "_comment_03": "1º Grupo 8 => torrejon || uros-b",
+              "teams": ["fuenlabrada", "alcorcon", "realmadrid-b", "estudiantes-b", "laso-b", "torrejon"]
+            },
+            {
+              "id": "gc",
+              "name": "Grupo C",
+              "_comment_01": "4º Grupo 2, 6º Grupo 1, 1º Grupo 4, 3º Grupo 3, 4º Grupo 4, 1º Grupo 7",
+              "teams": ["torrelodones", "sanjorge", "zentro-b", "rozas", "distrito-b", "uros"]
+            },
+            {
+              "id": "gd",
+              "name": "Grupo D",
+              "_comment_01": "5º Grupo 1, 5º Grupo 2, 2º Grupo 3, 2º Grupo 4, 1º Grupo 5, 1º Grupo 6",
+              "_comment_02": "2º Grupo 4 => alcobendas-b || estudiantes-b",
+              "teams": ["canoe", "alcobendas", "tres-cantos", "alcobendas-b", "alcala", "sba-b"]
+            }
+          ]
+        }
       ]
     },
     {

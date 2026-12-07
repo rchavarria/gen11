@@ -80,17 +80,17 @@ test('adapts a tree game to a GameCard game with the canonical slug', () => {
     {
       date: '2026-09-19T16:00:00Z',
       venue: 'valdebebas',
-      home: { slug: 'realmadrid', score: 107 },
+      home: { slug: 'real-madrid', score: 107 },
       away: { slug: 'sba', score: 51 },
     },
     { competition, phaseId: 'f1', groupId: 'g1', roundId: 'j01' },
   );
   expect(game).toMatchObject({
-    slug: 's67-kdt-oro-f1-g1-j01-realmadrid-sba',
+    slug: 's67-kdt-oro-f1-g1-j01-real-madrid-sba',
     date: new Date('2026-09-19T16:00:00Z'),
     category: 'Cadete Masculino',
     played: true,
-    home: { club: 'realmadrid', score: 107 },
+    home: { club: 'real-madrid', score: 107 },
     away: { club: 'sba', score: 51 },
   });
 });

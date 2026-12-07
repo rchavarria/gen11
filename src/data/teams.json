@@ -1,5 +1,12 @@
 [
   {
+    "slug": "alcala",
+    "initials": "BAL",
+    "name": "BALONCESTO ALCALA \"A\"",
+    "club": "BALONCESTO ALCALA",
+    "logo": "alcala.png"
+  },
+  {
     "slug": "alcobendas",
     "initials": "CBA",
     "name": "FUNDAL ALCOBENDAS \"A\"",
@@ -91,6 +98,13 @@
     "logo": "laso.png"
   },
   {
+   "slug": "laso-b",
+    "initials": "PLA",
+    "name": "LASO ACADEMY \"B\"",
+    "club": "GIGANTES YOUTH SPORTS ACADEMY C.D.B.",
+    "logo": "laso.png"
+  },
+  {
     "slug": "patrocinio",
     "initials": "PAT",
     "name": "PATROCINIO SAN JOSE",
@@ -98,9 +112,17 @@
     "logo": "patrocinio.png"
   },
   {
+    "_todo": "volver a poner el guion `real-madrid`",
     "slug": "realmadrid",
     "initials": "RMA",
     "name": "REAL MADRID ´A´",
+    "club": "REAL MADRID C.F.",
+    "logo": "real-madrid.png"
+  },
+  {
+    "slug": "realmadrid-b",
+    "initials": "RMA",
+    "name": "REAL MADRID ´B´",
     "club": "REAL MADRID C.F.",
     "logo": "real-madrid.png"
   },
@@ -119,6 +141,7 @@
     "logo": "rozas.png"
   },
   {
+    "_todo": "volver a poner el guion `san-jorge`",
     "slug": "sanjorge",
     "initials": "SJO",
     "name": "SANJORGE",
@@ -152,6 +175,20 @@
     "name": "JANSEN BT \"A\"",
     "club": "TORRELODONES A.D.",
     "logo": "torrelodones.png"
+  },
+  {
+    "slug": "tres-cantos",
+    "initials": "3CT",
+    "name": " CLINICA MOTRIZ TRES CANTOS A",
+    "club": "TRES CANTOS C.B.",
+    "logo": "tres-cantos.png"
+  },
+  {
+    "slug": "uros",
+    "initials": "URO",
+    "name": "UROS DE RIVAS `A´",
+    "club": "UROS DE RIVAS C.D.E.",
+    "logo": "uros.png"
   },
   {
     "slug": "zentro",

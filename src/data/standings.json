@@ -10,7 +10,7 @@
               "id": "g1",
               "standings": [
                 {
-                  "team": "realmadrid",
+                  "team": "real-madrid",
                   "gamesPlayed": 9,
                   "wins": 8,
                   "losses": 1,
@@ -55,7 +55,7 @@
                   "points": 11
                 },
                 {
-                  "team": "sanjorge",
+                  "team": "san-jorge",
                   "gamesPlayed": 9,
                   "wins": 1,
                   "losses": 8,
@@ -197,7 +197,7 @@
               "id": "g1",
               "standings": [
                 {
-                  "team": "realmadridjnr",
+                  "team": "real-madrid-jnr",
                   "gamesPlayed": 9,
                   "wins": 9,
                   "losses": 0,
@@ -233,7 +233,7 @@
                   "points": 12
                 },
                 {
-                  "team": "sanjorge",
+                  "team": "san-jorge",
                   "gamesPlayed": 9,
                   "wins": 3,
                   "losses": 6,
@@ -266,7 +266,7 @@
               "id": "g1",
               "standings": [
                 {
-                  "team": "realmadrid",
+                  "team": "real-madrid",
                   "gamesPlayed": 10,
                   "wins": 10,
                   "losses": 0,

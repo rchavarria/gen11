@@ -54,7 +54,7 @@
                   "date": "2026-10-04T11:30:00Z",
                   "venue": "diaz-miguel",
                   "home": {
-                    "slug": "sanjorge",
+                    "slug": "san-jorge",
                     "score": 105
                   },
                   "away": {
@@ -98,7 +98,7 @@
                     "score": 60
                   },
                   "away": {
-                    "slug": "realmadridjnr",
+                    "slug": "real-madrid-jnr",
                     "score": 131
                   },
                   "downloaded": true
@@ -157,7 +157,7 @@
                     "score": 83
                   },
                   "away": {
-                    "slug": "sanjorge",
+                    "slug": "san-jorge",
                     "score": 62
                   },
                   "downloaded": true
@@ -192,7 +192,7 @@
                   "date": "2026-12-13T19:00:00Z",
                   "venue": "valdebebas",
                   "home": {
-                    "slug": "realmadridjnr",
+                    "slug": "real-madrid-jnr",
                     "score": null
                   },
                   "away": {

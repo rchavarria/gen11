@@ -3,7 +3,7 @@
   "name": "Zi Zi, Jo",
   "games": [
     {
-      "slug": "s56-kdt-oro-f1-g1-j01-realmadrid-alcobendas",
+      "slug": "s56-kdt-oro-f1-g1-j01-real-madrid-alcobendas",
       "jersey": "1",
       "msPlayed": 1016204,
       "starter": false,
@@ -73,7 +73,7 @@
       "efficiency": 1
     },
     {
-      "slug": "s56-kdt-oro-f1-g1-j06-alcobendas-realmadrid",
+      "slug": "s56-kdt-oro-f1-g1-j06-alcobendas-real-madrid",
       "jersey": "9",
       "msPlayed": 647451,
       "starter": true,

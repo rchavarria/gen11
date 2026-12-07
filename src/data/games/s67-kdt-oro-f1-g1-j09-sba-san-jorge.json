@@ -1,5 +1,5 @@
 {
-  "slug": "s67-kdt-oro-f1-g1-j09-sba-sanjorge",
+  "slug": "s67-kdt-oro-f1-g1-j09-sba-san-jorge",
   "venue": "sba",
   "id": "640048002B004C004C00610032004D004A006700580041002B004A0062003500430051002F004A004C0077003D003D00",
   "date": "2026-11-28T13:00:00Z",
@@ -367,7 +367,7 @@
     ]
   },
   "away": {
-    "slug": "sanjorge",
+    "slug": "san-jorge",
     "score": 93,
     "quarterScores": [
       20,

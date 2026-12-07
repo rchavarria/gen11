@@ -14,7 +14,7 @@
                   "date": "2026-09-19T16:00:00Z",
                   "venue": "valdebebas",
                   "home": {
-                    "slug": "realmadrid",
+                    "slug": "real-madrid",
                     "score": 107
                   },
                   "away": {
@@ -46,7 +46,7 @@
                     "score": 84
                   },
                   "away": {
-                    "slug": "sanjorge",
+                    "slug": "san-jorge",
                     "score": 71
                   },
                   "downloaded": true
@@ -75,7 +75,7 @@
                   "date": "2026-10-11T14:00:00Z",
                   "venue": "diaz-miguel",
                   "home": {
-                    "slug": "sanjorge",
+                    "slug": "san-jorge",
                     "score": 52
                   },
                   "away": {
@@ -93,7 +93,7 @@
                     "score": 95
                   },
                   "away": {
-                    "slug": "realmadrid",
+                    "slug": "real-madrid",
                     "score": 97
                   },
                   "downloaded": true
@@ -136,11 +136,11 @@
                   "date": "2026-10-03T15:00:00Z",
                   "venue": "valdebebas",
                   "home": {
-                    "slug": "realmadrid",
+                    "slug": "real-madrid",
                     "score": 91
                   },
                   "away": {
-                    "slug": "sanjorge",
+                    "slug": "san-jorge",
                     "score": 58
                   },
                   "downloaded": true
@@ -159,7 +159,7 @@
                     "score": 73
                   },
                   "away": {
-                    "slug": "realmadrid",
+                    "slug": "real-madrid",
                     "score": 80
                   },
                   "downloaded": true
@@ -183,7 +183,7 @@
                   "date": "2026-10-18T18:15:00Z",
                   "venue": "diaz-miguel",
                   "home": {
-                    "slug": "sanjorge",
+                    "slug": "san-jorge",
                     "score": 86
                   },
                   "away": {
@@ -216,7 +216,7 @@
                   "date": "2026-10-24T15:00:00Z",
                   "venue": "valdebebas",
                   "home": {
-                    "slug": "realmadrid",
+                    "slug": "real-madrid",
                     "score": 79
                   },
                   "away": {
@@ -234,7 +234,7 @@
                     "score": 100
                   },
                   "away": {
-                    "slug": "sanjorge",
+                    "slug": "san-jorge",
                     "score": 62
                   },
                   "downloaded": true
@@ -267,7 +267,7 @@
                     "score": 63
                   },
                   "away": {
-                    "slug": "realmadrid",
+                    "slug": "real-madrid",
                     "score": 140
                   },
                   "downloaded": true
@@ -277,7 +277,7 @@
                   "date": "2026-11-26T20:15:00Z",
                   "venue": "caja-magica",
                   "home": {
-                    "slug": "sanjorge",
+                    "slug": "san-jorge",
                     "score": 59
                   },
                   "away": {
@@ -296,7 +296,7 @@
                   "date": "2026-11-14T09:00:00Z",
                   "venue": "valdebebas",
                   "home": {
-                    "slug": "realmadrid",
+                    "slug": "real-madrid",
                     "score": 78
                   },
                   "away": {
@@ -314,7 +314,7 @@
                     "score": 94
                   },
                   "away": {
-                    "slug": "sanjorge",
+                    "slug": "san-jorge",
                     "score": 48
                   },
                   "downloaded": true
@@ -357,11 +357,11 @@
                   "date": "2026-11-22T19:15:00Z",
                   "venue": "diaz-miguel",
                   "home": {
-                    "slug": "sanjorge",
+                    "slug": "san-jorge",
                     "score": 73
                   },
                   "away": {
-                    "slug": "realmadrid",
+                    "slug": "real-madrid",
                     "score": 79
                   },
                   "downloaded": true
@@ -390,7 +390,7 @@
                   "date": "2026-11-28T09:30:00Z",
                   "venue": "valdebebas",
                   "home": {
-                    "slug": "realmadrid",
+                    "slug": "real-madrid",
                     "score": 74
                   },
                   "away": {
@@ -408,7 +408,7 @@
                     "score": 100
                   },
                   "away": {
-                    "slug": "sanjorge",
+                    "slug": "san-jorge",
                     "score": 93
                   },
                   "downloaded": true
@@ -437,7 +437,7 @@
                   "date": "2026-12-09T17:45:00Z",
                   "venue": "diaz-miguel",
                   "home": {
-                    "slug": "sanjorge",
+                    "slug": "san-jorge",
                     "score": null
                   },
                   "away": {
@@ -469,7 +469,7 @@
                     "score": null
                   },
                   "away": {
-                    "slug": "realmadrid",
+                    "slug": "real-madrid",
                     "score": null
                   },
                   "downloaded": false

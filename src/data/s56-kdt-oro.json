@@ -15,7 +15,7 @@
                   "venue": "valdebebas",
                   "video": "https://youtu.be/hnspnJ7Qous",
                   "home": {
-                    "slug": "realmadrid",
+                    "slug": "real-madrid",
                     "score": 132
                   },
                   "away": {
@@ -119,7 +119,7 @@
                     "score": 71
                   },
                   "away": {
-                    "slug": "realmadrid",
+                    "slug": "real-madrid",
                     "score": 108
                   },
                   "downloaded": true

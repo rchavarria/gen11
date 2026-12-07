@@ -1,12 +1,12 @@
 [
   {
-    "slug": "s56-kdt-oro-f1-g1-j01-realmadrid-alcobendas",
+    "slug": "s56-kdt-oro-f1-g1-j01-real-madrid-alcobendas",
     "date": "2025-09-20T09:00:00Z",
     "venue": "valdebebas",
     "category": "Cadete Masculino LIGA AHORRAMAS",
     "played": true,
     "home": {
-      "club": "realmadrid",
+      "club": "real-madrid",
       "score": 132
     },
     "away": {
@@ -75,7 +75,7 @@
     }
   },
   {
-    "slug": "s56-kdt-oro-f1-g1-j06-alcobendas-realmadrid",
+    "slug": "s56-kdt-oro-f1-g1-j06-alcobendas-real-madrid",
     "date": "2025-11-09T17:00:00Z",
     "venue": "antela",
     "category": "Cadete Masculino LIGA AHORRAMAS",
@@ -85,7 +85,7 @@
       "score": 71
     },
     "away": {
-      "club": "realmadrid",
+      "club": "real-madrid",
       "score": 108
     }
   },
@@ -270,13 +270,13 @@
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g1-j01-realmadrid-sba",
+    "slug": "s67-kdt-oro-f1-g1-j01-real-madrid-sba",
     "date": "2026-09-19T16:00:00Z",
     "venue": "valdebebas",
     "category": "Cadete Masculino LIGA AHORRAMAS",
     "played": true,
     "home": {
-      "club": "realmadrid",
+      "club": "real-madrid",
       "score": 107
     },
     "away": {
@@ -315,7 +315,7 @@
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g1-j01-canoe-sanjorge",
+    "slug": "s67-kdt-oro-f1-g1-j01-canoe-san-jorge",
     "date": "2026-09-20T09:15:00Z",
     "venue": "canoe",
     "category": "Cadete Masculino LIGA AHORRAMAS",
@@ -325,7 +325,7 @@
       "score": 84
     },
     "away": {
-      "club": "sanjorge",
+      "club": "san-jorge",
       "score": 71
     }
   },
@@ -495,17 +495,17 @@
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g1-j03-realmadrid-sanjorge",
+    "slug": "s67-kdt-oro-f1-g1-j03-real-madrid-san-jorge",
     "date": "2026-10-03T15:00:00Z",
     "venue": "valdebebas",
     "category": "Cadete Masculino LIGA AHORRAMAS",
     "played": true,
     "home": {
-      "club": "realmadrid",
+      "club": "real-madrid",
       "score": 91
     },
     "away": {
-      "club": "sanjorge",
+      "club": "san-jorge",
       "score": 58
     }
   },
@@ -540,13 +540,13 @@
     }
   },
   {
-    "slug": "s67-jnr-oro-f1-g1-j03-sanjorge-alcobendas",
+    "slug": "s67-jnr-oro-f1-g1-j03-san-jorge-alcobendas",
     "date": "2026-10-04T11:30:00Z",
     "venue": "diaz-miguel",
     "category": "Junior Masculino LIGA AHORRAMAS",
     "played": true,
     "home": {
-      "club": "sanjorge",
+      "club": "san-jorge",
       "score": 105
     },
     "away": {
@@ -585,13 +585,13 @@
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g1-j02-sanjorge-distrito",
+    "slug": "s67-kdt-oro-f1-g1-j02-san-jorge-distrito",
     "date": "2026-10-11T14:00:00Z",
     "venue": "diaz-miguel",
     "category": "Cadete Masculino LIGA AHORRAMAS",
     "played": true,
     "home": {
-      "club": "sanjorge",
+      "club": "san-jorge",
       "score": 52
     },
     "away": {
@@ -600,7 +600,7 @@
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g1-j04-distrito-realmadrid",
+    "slug": "s67-kdt-oro-f1-g1-j04-distrito-real-madrid",
     "date": "2026-10-17T14:30:00Z",
     "venue": "circular",
     "category": "Cadete Masculino LIGA AHORRAMAS",
@@ -610,7 +610,7 @@
       "score": 73
     },
     "away": {
-      "club": "realmadrid",
+      "club": "real-madrid",
       "score": 80
     }
   },
@@ -705,13 +705,13 @@
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g1-j04-sanjorge-sba",
+    "slug": "s67-kdt-oro-f1-g1-j04-san-jorge-sba",
     "date": "2026-10-18T18:15:00Z",
     "venue": "diaz-miguel",
     "category": "Cadete Masculino LIGA AHORRAMAS",
     "played": true,
     "home": {
-      "club": "sanjorge",
+      "club": "san-jorge",
       "score": 86
     },
     "away": {
@@ -735,13 +735,13 @@
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g1-j05-realmadrid-canoe",
+    "slug": "s67-kdt-oro-f1-g1-j05-real-madrid-canoe",
     "date": "2026-10-24T15:00:00Z",
     "venue": "valdebebas",
     "category": "Cadete Masculino LIGA AHORRAMAS",
     "played": true,
     "home": {
-      "club": "realmadrid",
+      "club": "real-madrid",
       "score": 79
     },
     "away": {
@@ -780,7 +780,7 @@
     }
   },
   {
-    "slug": "s67-jnr-oro-f1-g1-j05-alcobendas-realmadridjnr",
+    "slug": "s67-jnr-oro-f1-g1-j05-alcobendas-real-madrid-jnr",
     "date": "2026-10-25T12:15:00Z",
     "venue": "antela",
     "category": "Junior Masculino LIGA AHORRAMAS",
@@ -790,12 +790,12 @@
       "score": 60
     },
     "away": {
-      "club": "realmadridjnr",
+      "club": "real-madrid-jnr",
       "score": 131
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g1-j05-fuenlabrada-sanjorge",
+    "slug": "s67-kdt-oro-f1-g1-j05-fuenlabrada-san-jorge",
     "date": "2026-10-25T15:30:00Z",
     "venue": "fernando-martin",
     "category": "Cadete Masculino LIGA AHORRAMAS",
@@ -805,7 +805,7 @@
       "score": 100
     },
     "away": {
-      "club": "sanjorge",
+      "club": "san-jorge",
       "score": 62
     }
   },
@@ -900,7 +900,7 @@
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g1-j06-sba-realmadrid",
+    "slug": "s67-kdt-oro-f1-g1-j06-sba-real-madrid",
     "date": "2026-11-07T13:00:00Z",
     "venue": "sba",
     "category": "Cadete Masculino LIGA AHORRAMAS",
@@ -910,7 +910,7 @@
       "score": 63
     },
     "away": {
-      "club": "realmadrid",
+      "club": "real-madrid",
       "score": 140
     }
   },
@@ -960,7 +960,7 @@
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g1-j02-fuenlabrada-realmadrid",
+    "slug": "s67-kdt-oro-f1-g1-j02-fuenlabrada-real-madrid",
     "date": "2026-11-08T12:30:00Z",
     "venue": "fernando-martin",
     "category": "Cadete Masculino LIGA AHORRAMAS",
@@ -970,7 +970,7 @@
       "score": 95
     },
     "away": {
-      "club": "realmadrid",
+      "club": "real-madrid",
       "score": 97
     }
   },
@@ -990,13 +990,13 @@
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g1-j07-realmadrid-fuenlabrada",
+    "slug": "s67-kdt-oro-f1-g1-j07-real-madrid-fuenlabrada",
     "date": "2026-11-14T09:00:00Z",
     "venue": "valdebebas",
     "category": "Cadete Masculino LIGA AHORRAMAS",
     "played": true,
     "home": {
-      "club": "realmadrid",
+      "club": "real-madrid",
       "score": 78
     },
     "away": {
@@ -1005,7 +1005,7 @@
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g1-j07-distrito-sanjorge",
+    "slug": "s67-kdt-oro-f1-g1-j07-distrito-san-jorge",
     "date": "2026-11-14T12:30:00Z",
     "venue": "circular",
     "category": "Cadete Masculino LIGA AHORRAMAS",
@@ -1015,7 +1015,7 @@
       "score": 94
     },
     "away": {
-      "club": "sanjorge",
+      "club": "san-jorge",
       "score": 48
     }
   },
@@ -1155,7 +1155,7 @@
     }
   },
   {
-    "slug": "s67-jnr-oro-f1-g1-j08-alcobendas-sanjorge",
+    "slug": "s67-jnr-oro-f1-g1-j08-alcobendas-san-jorge",
     "date": "2026-11-22T17:30:00Z",
     "venue": "antela",
     "category": "Junior Masculino LIGA AHORRAMAS",
@@ -1165,22 +1165,22 @@
       "score": 83
     },
     "away": {
-      "club": "sanjorge",
+      "club": "san-jorge",
       "score": 62
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g1-j08-sanjorge-realmadrid",
+    "slug": "s67-kdt-oro-f1-g1-j08-san-jorge-real-madrid",
     "date": "2026-11-22T19:15:00Z",
     "venue": "diaz-miguel",
     "category": "Cadete Masculino LIGA AHORRAMAS",
     "played": true,
     "home": {
-      "club": "sanjorge",
+      "club": "san-jorge",
       "score": 73
     },
     "away": {
-      "club": "realmadrid",
+      "club": "real-madrid",
       "score": 79
     }
   },
@@ -1200,13 +1200,13 @@
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g1-j06-sanjorge-canoe",
+    "slug": "s67-kdt-oro-f1-g1-j06-san-jorge-canoe",
     "date": "2026-11-26T20:15:00Z",
     "venue": "caja-magica",
     "category": "Cadete Masculino LIGA AHORRAMAS",
     "played": true,
     "home": {
-      "club": "sanjorge",
+      "club": "san-jorge",
       "score": 59
     },
     "away": {
@@ -1215,13 +1215,13 @@
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g1-j09-realmadrid-distrito",
+    "slug": "s67-kdt-oro-f1-g1-j09-real-madrid-distrito",
     "date": "2026-11-28T09:30:00Z",
     "venue": "valdebebas",
     "category": "Cadete Masculino LIGA AHORRAMAS",
     "played": true,
     "home": {
-      "club": "realmadrid",
+      "club": "real-madrid",
       "score": 74
     },
     "away": {
@@ -1245,7 +1245,7 @@
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g1-j09-sba-sanjorge",
+    "slug": "s67-kdt-oro-f1-g1-j09-sba-san-jorge",
     "date": "2026-11-28T13:00:00Z",
     "venue": "sba",
     "category": "Cadete Masculino LIGA AHORRAMAS",
@@ -1255,7 +1255,7 @@
       "score": 100
     },
     "away": {
-      "club": "sanjorge",
+      "club": "san-jorge",
       "score": 93
     }
   },
@@ -1380,13 +1380,13 @@
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g1-j10-sanjorge-fuenlabrada",
+    "slug": "s67-kdt-oro-f1-g1-j10-san-jorge-fuenlabrada",
     "date": "2026-12-09T17:45:00Z",
     "venue": "diaz-miguel",
     "category": "Cadete Masculino LIGA AHORRAMAS",
     "played": false,
     "home": {
-      "club": "sanjorge",
+      "club": "san-jorge",
       "score": null
     },
     "away": {
@@ -1425,7 +1425,7 @@
     }
   },
   {
-    "slug": "s67-kdt-oro-f1-g1-j10-canoe-realmadrid",
+    "slug": "s67-kdt-oro-f1-g1-j10-canoe-real-madrid",
     "date": "2026-12-13T14:00:00Z",
     "venue": "canoe",
     "category": "Cadete Masculino LIGA AHORRAMAS",
@@ -1435,18 +1435,18 @@
       "score": null
     },
     "away": {
-      "club": "realmadrid",
+      "club": "real-madrid",
       "score": null
     }
   },
   {
-    "slug": "s67-jnr-oro-f1-g1-j10-realmadridjnr-alcobendas",
+    "slug": "s67-jnr-oro-f1-g1-j10-real-madrid-jnr-alcobendas",
     "date": "2026-12-13T19:00:00Z",
     "venue": "valdebebas",
     "category": "Junior Masculino LIGA AHORRAMAS",
     "played": false,
     "home": {
-      "club": "realmadridjnr",
+      "club": "real-madrid-jnr",
       "score": null
     },
     "away": {

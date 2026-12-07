@@ -112,22 +112,21 @@
     "logo": "patrocinio.png"
   },
   {
-    "_todo": "volver a poner el guion `real-madrid`",
-    "slug": "realmadrid",
+    "slug": "real-madrid",
     "initials": "RMA",
     "name": "REAL MADRID ´A´",
     "club": "REAL MADRID C.F.",
     "logo": "real-madrid.png"
   },
   {
-    "slug": "realmadrid-b",
+    "slug": "real-madrid-b",
     "initials": "RMA",
     "name": "REAL MADRID ´B´",
     "club": "REAL MADRID C.F.",
     "logo": "real-madrid.png"
   },
   {
-    "slug": "realmadridjnr",
+    "slug": "real-madrid-jnr",
     "initials": "RMA",
     "name": "REAL MADRID",
     "club": "REAL MADRID C.F.",
@@ -141,8 +140,7 @@
     "logo": "rozas.png"
   },
   {
-    "_todo": "volver a poner el guion `san-jorge`",
-    "slug": "sanjorge",
+    "slug": "san-jorge",
     "initials": "SJO",
     "name": "SANJORGE",
     "club": "SAN JORGE BALONCESTO",

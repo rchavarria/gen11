@@ -1,5 +1,5 @@
 {
-  "slug": "s67-jnr-oro-f1-g1-j08-alcobendas-sanjorge",
+  "slug": "s67-jnr-oro-f1-g1-j08-alcobendas-san-jorge",
   "venue": "antela",
   "id": "7A0063006B003900500056006C0047006B0075006400570035003100630070003800450044004100460041003D003D00",
   "date": "2026-11-22T17:30:00Z",
@@ -403,7 +403,7 @@
     ]
   },
   "away": {
-    "slug": "sanjorge",
+    "slug": "san-jorge",
     "score": 62,
     "quarterScores": [
       9,

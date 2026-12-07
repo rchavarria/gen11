@@ -3,7 +3,7 @@
   "name": "Ch Lo, Ei",
   "games": [
     {
-      "slug": "s56-kdt-oro-f1-g1-j01-realmadrid-alcobendas",
+      "slug": "s56-kdt-oro-f1-g1-j01-real-madrid-alcobendas",
       "jersey": "55",
       "msPlayed": 1068239,
       "starter": true,
@@ -178,7 +178,7 @@
       "efficiency": -4
     },
     {
-      "slug": "s56-kdt-oro-f1-g1-j06-alcobendas-realmadrid",
+      "slug": "s56-kdt-oro-f1-g1-j06-alcobendas-real-madrid",
       "jersey": "55",
       "msPlayed": 964114,
       "starter": false,
@@ -633,7 +633,7 @@
       "efficiency": 1
     },
     {
-      "slug": "s67-jnr-oro-f1-g1-j05-alcobendas-realmadridjnr",
+      "slug": "s67-jnr-oro-f1-g1-j05-alcobendas-real-madrid-jnr",
       "jersey": "55",
       "msPlayed": 487365,
       "starter": false,
@@ -738,7 +738,7 @@
       "efficiency": -4
     },
     {
-      "slug": "s67-jnr-oro-f1-g1-j08-alcobendas-sanjorge",
+      "slug": "s67-jnr-oro-f1-g1-j08-alcobendas-san-jorge",
       "jersey": "55",
       "msPlayed": 655777,
       "starter": false,

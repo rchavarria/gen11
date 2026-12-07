@@ -1,5 +1,5 @@
 {
-  "slug": "s67-kdt-oro-f1-g1-j05-fuenlabrada-sanjorge",
+  "slug": "s67-kdt-oro-f1-g1-j05-fuenlabrada-san-jorge",
   "venue": "fernando-martin",
   "id": "52002B00670066005600520077005200350033007500550054004400680053004F00360064004B006A0067003D003D00",
   "date": "2026-10-25T15:30:00Z",
@@ -437,7 +437,7 @@
     ]
   },
   "away": {
-    "slug": "sanjorge",
+    "slug": "san-jorge",
     "score": 62,
     "quarterScores": [
       18,

@@ -28,6 +28,15 @@
                   "points": 17
                 },
                 {
+                  "team": "fuenlabrada",
+                  "gamesPlayed": 10,
+                  "wins": 4,
+                  "losses": 6,
+                  "pointsFor": 879,
+                  "pointsAgainst": 907,
+                  "points": 14
+                },
+                {
                   "team": "sba",
                   "gamesPlayed": 9,
                   "wins": 5,
@@ -35,15 +44,6 @@
                   "pointsFor": 772,
                   "pointsAgainst": 892,
                   "points": 14
-                },
-                {
-                  "team": "fuenlabrada",
-                  "gamesPlayed": 9,
-                  "wins": 3,
-                  "losses": 6,
-                  "pointsFor": 774,
-                  "pointsAgainst": 809,
-                  "points": 12
                 },
                 {
                   "team": "canoe",
@@ -56,12 +56,12 @@
                 },
                 {
                   "team": "san-jorge",
-                  "gamesPlayed": 9,
+                  "gamesPlayed": 10,
                   "wins": 1,
-                  "losses": 8,
-                  "pointsFor": 602,
-                  "pointsAgainst": 840,
-                  "points": 10
+                  "losses": 9,
+                  "pointsFor": 700,
+                  "pointsAgainst": 945,
+                  "points": 11
                 }
               ]
             },

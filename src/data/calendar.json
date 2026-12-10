@@ -1384,14 +1384,14 @@
     "date": "2026-12-09T17:45:00Z",
     "venue": "diaz-miguel",
     "category": "Cadete Masculino LIGA AHORRAMAS",
-    "played": false,
+    "played": true,
     "home": {
       "club": "san-jorge",
-      "score": null
+      "score": 98
     },
     "away": {
       "club": "fuenlabrada",
-      "score": null
+      "score": 105
     }
   },
   {

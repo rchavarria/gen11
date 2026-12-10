@@ -438,13 +438,13 @@
                   "venue": "diaz-miguel",
                   "home": {
                     "slug": "san-jorge",
-                    "score": null
+                    "score": 98
                   },
                   "away": {
                     "slug": "fuenlabrada",
-                    "score": null
+                    "score": 105
                   },
-                  "downloaded": false
+                  "downloaded": true
                 },
                 {
                   "id": "590030007A004A004D0079006D00690036004B004D004300740069004100790044002F0067003600490051003D003D00",

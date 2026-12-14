@@ -1414,14 +1414,14 @@
     "date": "2026-12-13T12:30:00Z",
     "venue": "canaleja",
     "category": "Cadete Masculino LIGA AHORRAMAS",
-    "played": false,
+    "played": true,
     "home": {
       "club": "alcorcon",
-      "score": null
+      "score": 75
     },
     "away": {
       "club": "torrelodones",
-      "score": null
+      "score": 84
     }
   },
   {
@@ -1429,14 +1429,14 @@
     "date": "2026-12-13T14:00:00Z",
     "venue": "canoe",
     "category": "Cadete Masculino LIGA AHORRAMAS",
-    "played": false,
+    "played": true,
     "home": {
       "club": "canoe",
-      "score": null
+      "score": 62
     },
     "away": {
       "club": "real-madrid",
-      "score": null
+      "score": 96
     }
   },
   {
@@ -1444,14 +1444,14 @@
     "date": "2026-12-13T19:00:00Z",
     "venue": "valdebebas",
     "category": "Junior Masculino LIGA AHORRAMAS",
-    "played": false,
+    "played": true,
     "home": {
       "club": "real-madrid-jnr",
-      "score": null
+      "score": 151
     },
     "away": {
       "club": "alcobendas",
-      "score": null
+      "score": 55
     }
   },
   {
@@ -1459,14 +1459,14 @@
     "date": "2026-12-13T19:15:00Z",
     "venue": "diaz-miguel",
     "category": "Cadete Masculino LIGA AHORRAMAS",
-    "played": false,
+    "played": true,
     "home": {
       "club": "zentro-b",
-      "score": null
+      "score": 73
     },
     "away": {
       "club": "alcobendas-b",
-      "score": null
+      "score": 71
     }
   }
 ]

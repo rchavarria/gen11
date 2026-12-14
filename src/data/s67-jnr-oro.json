@@ -193,13 +193,13 @@
                   "venue": "valdebebas",
                   "home": {
                     "slug": "real-madrid-jnr",
-                    "score": null
+                    "score": 151
                   },
                   "away": {
                     "slug": "alcobendas",
-                    "score": null
+                    "score": 55
                   },
-                  "downloaded": false
+                  "downloaded": true
                 }
               ]
             }

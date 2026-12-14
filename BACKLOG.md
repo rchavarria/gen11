@@ -2,6 +2,9 @@
 
 ## To Do list
 
+- web: players: crear una página de detalle de jugador (boxscore, estadísticas y partidos jugados)
+  - partidos jugados
+  - estadísticas de los partidos?
 - encima de la tabla de clasificación, poner un enlace al FMB calendario, jornadas y clasificación???
 - web: games vs players: relacionar ambos, desde partidos apuntar a jugadores, desde jugadores apuntar a partidos
 - web: play-by-play: mostrar el número de faltas cometidas que lleva cada jugador

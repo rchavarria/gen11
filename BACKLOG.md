@@ -2,6 +2,11 @@
 
 ## To Do list
 
+- describir en un doc cómo buscar equipos o incluso partidos
+  llamar a {{host}}/v2/busqueda.ashx
+  con el texto "SELECCIONES AUTONÓMICAS DE LA COMUNIDAD DE MADRID"
+  - sábado: 6B003900560042006A0050004B004C0031006E00490074004A007A00710033003800530041005300620067003D003D00
+  - domingo: 79004D00790067005700540056006C006400300069007900440065006900680067004C0051003100340051003D003D00
 - web: players: crear una página de detalle de jugador (boxscore, estadísticas y partidos jugados)
   - partidos jugados
   - estadísticas de los partidos?

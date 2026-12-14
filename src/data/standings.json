@@ -11,12 +11,12 @@
               "standings": [
                 {
                   "team": "real-madrid",
-                  "gamesPlayed": 9,
-                  "wins": 8,
+                  "gamesPlayed": 10,
+                  "wins": 9,
                   "losses": 1,
-                  "pointsFor": 825,
-                  "pointsAgainst": 616,
-                  "points": 17
+                  "pointsFor": 921,
+                  "pointsAgainst": 678,
+                  "points": 19
                 },
                 {
                   "team": "distrito",
@@ -47,12 +47,12 @@
                 },
                 {
                   "team": "canoe",
-                  "gamesPlayed": 9,
+                  "gamesPlayed": 10,
                   "wins": 2,
-                  "losses": 7,
-                  "pointsFor": 554,
-                  "pointsAgainst": 715,
-                  "points": 11
+                  "losses": 8,
+                  "pointsFor": 616,
+                  "pointsAgainst": 811,
+                  "points": 12
                 },
                 {
                   "team": "san-jorge",
@@ -96,6 +96,15 @@
                   "points": 16
                 },
                 {
+                  "team": "torrelodones",
+                  "gamesPlayed": 10,
+                  "wins": 3,
+                  "losses": 7,
+                  "pointsFor": 737,
+                  "pointsAgainst": 817,
+                  "points": 13
+                },
+                {
                   "team": "alcobendas",
                   "gamesPlayed": 10,
                   "wins": 2,
@@ -105,22 +114,13 @@
                   "points": 12
                 },
                 {
-                  "team": "torrelodones",
-                  "gamesPlayed": 9,
-                  "wins": 2,
-                  "losses": 7,
-                  "pointsFor": 653,
-                  "pointsAgainst": 742,
-                  "points": 11
-                },
-                {
                   "team": "alcorcon",
-                  "gamesPlayed": 9,
+                  "gamesPlayed": 10,
                   "wins": 1,
-                  "losses": 8,
-                  "pointsFor": 586,
-                  "pointsAgainst": 822,
-                  "points": 10
+                  "losses": 9,
+                  "pointsFor": 661,
+                  "pointsAgainst": 906,
+                  "points": 11
                 }
               ]
             },
@@ -129,57 +129,57 @@
               "standings": [
                 {
                   "team": "zentro-b",
-                  "gamesPlayed": 9,
-                  "wins": 8,
+                  "gamesPlayed": 10,
+                  "wins": 9,
                   "losses": 1,
-                  "pointsFor": 834,
-                  "pointsAgainst": 640,
-                  "points": 17
+                  "pointsFor": 907,
+                  "pointsAgainst": 711,
+                  "points": 19
                 },
                 {
                   "team": "alcobendas-b",
-                  "gamesPlayed": 9,
+                  "gamesPlayed": 10,
                   "wins": 6,
-                  "losses": 3,
-                  "pointsFor": 679,
-                  "pointsAgainst": 578,
-                  "points": 15
+                  "losses": 4,
+                  "pointsFor": 750,
+                  "pointsAgainst": 651,
+                  "points": 16
                 },
                 {
                   "team": "estudiantes-b",
-                  "gamesPlayed": 9,
+                  "gamesPlayed": 10,
                   "wins": 6,
-                  "losses": 3,
-                  "pointsFor": 717,
-                  "pointsAgainst": 647,
-                  "points": 15
+                  "losses": 4,
+                  "pointsFor": 776,
+                  "pointsAgainst": 732,
+                  "points": 16
                 },
                 {
                   "team": "distrito-b",
-                  "gamesPlayed": 9,
-                  "wins": 4,
+                  "gamesPlayed": 10,
+                  "wins": 5,
                   "losses": 5,
-                  "pointsFor": 646,
-                  "pointsAgainst": 614,
-                  "points": 13
+                  "pointsFor": 731,
+                  "pointsAgainst": 673,
+                  "points": 15
                 },
                 {
                   "team": "atocha",
-                  "gamesPlayed": 9,
-                  "wins": 2,
+                  "gamesPlayed": 10,
+                  "wins": 3,
                   "losses": 7,
-                  "pointsFor": 520,
-                  "pointsAgainst": 753,
-                  "points": 11
+                  "pointsFor": 593,
+                  "pointsAgainst": 814,
+                  "points": 13
                 },
                 {
                   "team": "alcorcon-b",
-                  "gamesPlayed": 9,
+                  "gamesPlayed": 10,
                   "wins": 1,
-                  "losses": 8,
-                  "pointsFor": 593,
-                  "pointsAgainst": 757,
-                  "points": 10
+                  "losses": 9,
+                  "pointsFor": 654,
+                  "pointsAgainst": 830,
+                  "points": 11
                 }
               ]
             }
@@ -198,57 +198,57 @@
               "standings": [
                 {
                   "team": "real-madrid-jnr",
-                  "gamesPlayed": 9,
-                  "wins": 9,
+                  "gamesPlayed": 10,
+                  "wins": 10,
                   "losses": 0,
-                  "pointsFor": 1077,
-                  "pointsAgainst": 486,
-                  "points": 18
+                  "pointsFor": 1228,
+                  "pointsAgainst": 541,
+                  "points": 20
                 },
                 {
                   "team": "torrejon",
-                  "gamesPlayed": 9,
-                  "wins": 5,
+                  "gamesPlayed": 10,
+                  "wins": 6,
                   "losses": 4,
-                  "pointsFor": 817,
-                  "pointsAgainst": 873,
-                  "points": 14
+                  "pointsFor": 915,
+                  "pointsAgainst": 955,
+                  "points": 16
                 },
                 {
                   "team": "sbajnr",
-                  "gamesPlayed": 9,
-                  "wins": 5,
+                  "gamesPlayed": 10,
+                  "wins": 6,
                   "losses": 4,
-                  "pointsFor": 861,
-                  "pointsAgainst": 921,
-                  "points": 14
+                  "pointsFor": 963,
+                  "pointsAgainst": 992,
+                  "points": 16
                 },
                 {
                   "team": "canoe",
-                  "gamesPlayed": 9,
+                  "gamesPlayed": 10,
                   "wins": 3,
-                  "losses": 6,
-                  "pointsFor": 717,
-                  "pointsAgainst": 843,
-                  "points": 12
+                  "losses": 7,
+                  "pointsFor": 799,
+                  "pointsAgainst": 941,
+                  "points": 13
                 },
                 {
                   "team": "san-jorge",
-                  "gamesPlayed": 9,
+                  "gamesPlayed": 10,
                   "wins": 3,
-                  "losses": 6,
-                  "pointsFor": 677,
-                  "pointsAgainst": 853,
-                  "points": 12
+                  "losses": 7,
+                  "pointsFor": 748,
+                  "pointsAgainst": 955,
+                  "points": 13
                 },
                 {
                   "team": "alcobendas",
-                  "gamesPlayed": 9,
+                  "gamesPlayed": 10,
                   "wins": 2,
-                  "losses": 7,
-                  "pointsFor": 752,
-                  "pointsAgainst": 925,
-                  "points": 11
+                  "losses": 8,
+                  "pointsFor": 807,
+                  "pointsAgainst": 1076,
+                  "points": 12
                 }
               ]
             }

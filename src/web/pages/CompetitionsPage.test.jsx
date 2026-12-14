@@ -142,7 +142,7 @@ test('shows group standings before the rounds and scrolls to them using the midd
     within(rows[1])
       .getAllByRole('cell')
       .map((cell) => cell.textContent),
-  ).toEqual(['9', '8', '1', '825', '616', '17']);
+  ).toEqual(['10', '9', '1', '921', '678', '19']);
   const navigation = screen.getByRole('navigation', { name: 'Navegación por jornadas' });
   expect(
     within(navigation)

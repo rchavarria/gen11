@@ -452,13 +452,13 @@
                   "venue": "circular",
                   "home": {
                     "slug": "distrito",
-                    "score": null
+                    "score": 1
                   },
                   "away": {
                     "slug": "sba",
-                    "score": null
+                    "score": 1
                   },
-                  "downloaded": false
+                  "downloaded": true
                 },
                 {
                   "id": "720068002F00420052003300700053007200790056006300420078007200560066004A0031005300730067003D003D00",

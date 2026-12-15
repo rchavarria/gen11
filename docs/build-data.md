@@ -95,8 +95,9 @@ fase calculada, un grupo puede declarar `standings.type: "manual"` para
 conservar su clasificación y omitir solo ese grupo. Los grupos no pueden
 declarar `type: "computed"`: se calculan por defecto dentro de una fase
 calculada. Se usan los marcadores guardados en los árboles de competición,
-**no** los archivos de scores. Se ignoran partidos sin ambos marcadores y un
-empate en un partido provoca un error.
+**no** los archivos de scores. Se ignoran partidos sin ambos marcadores. Un
+empate (posible según la federación, p. ej. en partidos suspendidos) cuenta
+como derrota para ambos equipos, que reciben `lossPoints`.
 
 Para cada equipo se acumulan partidos, victorias, derrotas, puntos a favor y en
 contra, y puntos de clasificación según `winPoints` y `lossPoints`. Se ordena

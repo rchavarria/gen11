@@ -44,13 +44,11 @@ function calculateStandings(config, rounds) {
   for (const { games } of rounds) {
     for (const { home, away } of games) {
       if (home.score == null || away.score == null) continue;
-      if (home.score === away.score) {
-        throw new Error(`Tied game between ${home.slug} and ${away.slug} has no winner`);
-      }
-
+      // The federation counts a tied game as a loss for both teams.
       const homeWon = home.score > away.score;
+      const awayWon = away.score > home.score;
       recordResult(standings, home.slug, home.score, away.score, homeWon, homeWon ? winPoints : lossPoints);
-      recordResult(standings, away.slug, away.score, home.score, !homeWon, homeWon ? lossPoints : winPoints);
+      recordResult(standings, away.slug, away.score, home.score, awayWon, awayWon ? winPoints : lossPoints);
     }
   }
 

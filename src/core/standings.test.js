@@ -39,6 +39,15 @@ test('awards three points per win and zero per loss when configured', () => {
   ]);
 });
 
+test('counts a tied game as a loss for both teams', () => {
+  const schedule = rounds([game('a', 'b', 70, 60)], [game('b', 'a', 1, 1)]);
+
+  assert.deepEqual(calculateStandings(config, schedule), [
+    { team: 'a', gamesPlayed: 2, wins: 1, losses: 1, pointsFor: 71, pointsAgainst: 61, points: 3 },
+    { team: 'b', gamesPlayed: 2, wins: 0, losses: 2, pointsFor: 61, pointsAgainst: 71, points: 2 },
+  ]);
+});
+
 test('does not count the pending return game in any total', () => {
   const schedule = rounds([game('a', 'b', 70, 60)], [game('b', 'a', null, null)]);
 

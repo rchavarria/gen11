@@ -1158,6 +1158,219 @@
           ]
         }
       ]
+    },
+    {
+      "id": "f2",
+      "groups": [
+        {
+          "id": "ga",
+          "rounds": [
+            {
+              "id": "j01",
+              "games": [
+                {
+                  "id": "34007100760037004D0045003800770061006700420075006A00710038004D006E00650049004800530067003D003D00",
+                  "date": "2027-01-09T00:00:00Z",
+                  "venue": "circular",
+                  "home": {
+                    "slug": "distrito",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "sba",
+                    "score": null
+                  },
+                  "downloaded": false
+                },
+                {
+                  "id": "3200630072003600520044002F0069006B0075006B00580049004A0037006B006B004500480034004B0067003D003D00",
+                  "date": "2027-01-10T00:00:00Z",
+                  "venue": "diaz-miguel",
+                  "home": {
+                    "slug": "zentro",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "real-madrid",
+                    "score": null
+                  },
+                  "downloaded": false
+                },
+                {
+                  "id": "4F0043006A006B0043006100570065002B0065004C00570036004E00620039007500750072006E00330051003D003D00",
+                  "date": "2027-01-10T00:00:00Z",
+                  "venue": "magariños",
+                  "home": {
+                    "slug": "estudiantes",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "laso",
+                    "score": null
+                  },
+                  "downloaded": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gb",
+          "rounds": [
+            {
+              "id": "j01",
+              "games": [
+                {
+                  "id": "36006F0079002F00420045004F0068006A006200670043003300480047004A005A00650037004F00550067003D003D00",
+                  "date": "2027-01-09T00:00:00Z",
+                  "venue": "valdebebas",
+                  "home": {
+                    "slug": "real-madrid-b",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "alcorcon",
+                    "score": null
+                  },
+                  "downloaded": false
+                },
+                {
+                  "id": "5A00520033004600790079004A00750077002B007400750037007300650053003900750078005900520067003D003D00",
+                  "date": "2027-01-09T00:00:00Z",
+                  "venue": "limones",
+                  "home": {
+                    "slug": "torrejon",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "estudiantes-b",
+                    "score": null
+                  },
+                  "downloaded": false
+                },
+                {
+                  "id": "43002B00490074007300500035006E0044004600570073006F0072006C0062005000620066003500620077003D003D00",
+                  "date": "2027-01-10T00:00:00Z",
+                  "venue": "retamar",
+                  "home": {
+                    "slug": "laso-b",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "fuenlabrada",
+                    "score": null
+                  },
+                  "downloaded": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gc",
+          "rounds": [
+            {
+              "id": "j01",
+              "games": [
+                {
+                  "id": "66004F0053006500410031005700640050002F0057006300680033006D0064004A00470057006B006B0067003D003D00",
+                  "date": "2027-01-09T00:00:00Z",
+                  "venue": "torrelodones",
+                  "home": {
+                    "slug": "torrelodones",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "rozas",
+                    "score": null
+                  },
+                  "downloaded": false
+                },
+                {
+                  "id": "6F004A006A00360071003300680057004B00500064003700590048004F005700490046006B0058006A0077003D003D00",
+                  "date": "2027-01-10T00:00:00Z",
+                  "venue": "diaz-miguel",
+                  "home": {
+                    "slug": "san-jorge",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "distrito-b",
+                    "score": null
+                  },
+                  "downloaded": false
+                },
+                {
+                  "id": "36006600780045004E0079005A0079005600490069006B0042006D0058004F0031007A0032004300690077003D003D00",
+                  "date": "2027-01-10T00:00:00Z",
+                  "venue": "",
+                  "home": {
+                    "slug": "uros",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "zentro-b",
+                    "score": null
+                  },
+                  "downloaded": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gd",
+          "rounds": [
+            {
+              "id": "j01",
+              "games": [
+                {
+                  "id": "3900750067005500330066007500650044005A007800480038006E003700760033004C0065004B00590051003D003D00",
+                  "date": "2027-01-09T00:00:00Z",
+                  "venue": "",
+                  "home": {
+                    "slug": "alcala",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "tres-cantos",
+                    "score": null
+                  },
+                  "downloaded": false
+                },
+                {
+                  "id": "75003500300037005A005100350063006F0052003200640038005A004A0079006E0076006C0065002F0051003D003D00",
+                  "date": "2027-01-09T15:00:00Z",
+                  "venue": "ferrandiz",
+                  "home": {
+                    "slug": "alcobendas-b",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "alcobendas",
+                    "score": null
+                  },
+                  "downloaded": false
+                },
+                {
+                  "id": "32005000640065006F00660063006B0078006C002F0078007400340053006A005700760048003300580077003D003D00",
+                  "date": "2027-01-10T00:00:00Z",
+                  "venue": "canoe",
+                  "home": {
+                    "slug": "canoe",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "sba-b",
+                    "score": null
+                  },
+                  "downloaded": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "pending-games": []

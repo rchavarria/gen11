@@ -49,6 +49,13 @@
     "logo": "canoe.png"
   },
   {
+    "slug": "canoe-b",
+    "initials": "RCN",
+    "name": "REAL CANOE N.C. \"B\"",
+    "club": "REAL CANOE N.C.",
+    "logo": "canoe.png"
+  },
+  {
     "slug": "distrito",
     "initials": "DIS",
     "name": "DISTRITO OLIMPICO A",
@@ -66,6 +73,13 @@
     "slug": "distritokdtantiguo",
     "initials": "DIS",
     "name": "DISTRITO OLIMPICO EDU SPORTS A",
+    "club": "DISTRITO OLIMPICO",
+    "logo": "distrito-olimpico.png"
+  },
+  {
+    "slug": "distrito-jnr",
+    "initials": "DIS",
+    "name": "CESUR DISTRITO OLIMPICO A",
     "club": "DISTRITO OLIMPICO",
     "logo": "distrito-olimpico.png"
   },
@@ -98,7 +112,7 @@
     "logo": "laso.png"
   },
   {
-   "slug": "laso-b",
+    "slug": "laso-b",
     "initials": "PLA",
     "name": "LASO ACADEMY \"B\"",
     "club": "GIGANTES YOUTH SPORTS ACADEMY C.D.B.",
@@ -154,6 +168,13 @@
     "logo": "sba.png"
   },
   {
+    "slug": "sba-b",
+    "initials": "SBA",
+    "name": "SPANISH BASKETBALL ACADEMY B",
+    "club": "ELITE INTERNATIONAL SCHOOL C.D.E",
+    "logo": "sba.png"
+  },
+  {
     "slug": "sbajnr",
     "initials": "SBA",
     "name": "SPANISH BASKETBALL ACADEMY A",
@@ -171,6 +192,13 @@
     "slug": "torrelodones",
     "initials": "JBT",
     "name": "JANSEN BT \"A\"",
+    "club": "TORRELODONES A.D.",
+    "logo": "torrelodones.png"
+  },
+  {
+    "slug": "torrelodones-b",
+    "initials": "JBT",
+    "name": "JANSEN BT \"B\"",
     "club": "TORRELODONES A.D.",
     "logo": "torrelodones.png"
   },

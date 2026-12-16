@@ -90,6 +90,21 @@
               "teams": ["alcobendas", "sbajnr", "torrejon", "san-jorge", "canoe", "real-madrid-jnr"]
             }
           ]
+        },
+        {
+          "id": "f2",
+          "name": "Segunda fase",
+          "type": "league",
+          "standings": {
+            "type": "manual"
+          },
+          "groups": [
+            {
+              "id": "gc",
+              "name": "Grupo C",
+              "teams": ["alcobendas", "fuenlabrada", "alcorcon", "distrito-jnr", "canoe-b", "torrelodones-b"]
+            }
+          ]
         }
       ]
     },

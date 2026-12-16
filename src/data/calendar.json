@@ -1648,5 +1648,20 @@
       "club": "sba-b",
       "score": null
     }
+  },
+  {
+    "slug": "s67-jnr-oro-f2-gc-j01-alcobendas-distrito-jnr",
+    "date": "2027-01-10T17:00:00Z",
+    "venue": "antela",
+    "category": "Junior Masculino LIGA AHORRAMAS",
+    "played": false,
+    "home": {
+      "club": "alcobendas",
+      "score": null
+    },
+    "away": {
+      "club": "distrito-jnr",
+      "score": null
+    }
   }
 ]

@@ -184,6 +184,27 @@
               ]
             }
           ]
+        },
+        {
+          "id": "f2",
+          "groups": [
+            {
+              "id": "ga",
+              "standings": []
+            },
+            {
+              "id": "gb",
+              "standings": []
+            },
+            {
+              "id": "gc",
+              "standings": []
+            },
+            {
+              "id": "gd",
+              "standings": []
+            }
+          ]
         }
       ]
     },

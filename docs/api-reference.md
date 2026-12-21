@@ -148,6 +148,31 @@ Campos que interesan de cada partido (tanto de buscar partido como listar próxi
 
 ## Buscar equipo: `/v2/busqueda.ashx`
 
+Buscar equipos por texto (nombre del club). Ver la guía
+[Cómo buscar un equipo al que seguir](guides/search-team.md).
+
+```bash
+curl -s https://data.source/v2/busqueda.ashx \
+-d accion=buscarEquipo \
+--data-urlencode 'texto={Nombre del club}' \
+-d id_dispositivo={id-dispositivo-guardado} \
+-d key={key-guardada}
+```
+
+## Seguir a un equipo: `/v2/misequipos.ashx`
+
+Añade un equipo a los seguidos (`accion=insertar`) o deja de seguirlo (`accion=eliminar`).
+`id_equipo` es el `Id` que devuelve buscar equipo. Con `accion=listado` (sin `id_equipo`)
+devuelve los equipos seguidos en `misequipos`.
+
+```bash
+curl -s https://data.source/v2/misequipos.ashx \
+-d accion=insertar \
+-d id_equipo={id-del-equipo} \
+-d id_dispositivo={id-dispositivo-guardado} \
+-d key={key-guardada}
+```
+
 ## Marcador de un partido en vivo: `/v2/envivo/partido.ashx`
 
 Marcador, parciales por cuarto(`partido.periodos`) y jugadas (`envivo.historialacciones`)

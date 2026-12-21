@@ -20,8 +20,9 @@
 
 ## Done list
 
+- 2026-12-21: describir en un documento cómo buscar equipos (docs/guides/search-team.md)
 - 2026-12-07: data: volver a poner el guion en los slugs de los equipos que lo tenían (real-madrid, san-jorge)
-- 2026-12-04: standings: a nivel de grupo, se puede indicar que la clasificación esta congelada y no se debe recalcular
+- 2026-12-04: standings: a nivel de grupo, se puede indicar que la clasificación está congelada y no se debe recalcular
 - 2026-12-04: competitions: toda fase debe tener un grupo, si no tiene, pues me lo invento manualmente y pongo g1
 - 2026-12-04: sync: games vs players: relacionar ambos, desde partidos apuntar a jugadores, desde jugadores apuntar a partidos
 - 2026-12-04: sync: players: guardar más estadísticas de cada jugador (puntos, rebotes, asistencias, valoración…)

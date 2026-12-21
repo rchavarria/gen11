@@ -40,13 +40,13 @@ Recuerda las reglas de la fuente (ver [data-source.md](../data-source.md)):
 La búsqueda es por texto, con el nombre del **club**, que no siempre se parece al
 del equipo. Algunos ejemplos:
 
-| Equipo                   | Club                                 |
+| Equipo                   | Club                                              |
 | ------------------------ | ------------------------------------------------- |
-| Selección C. Madrid| SELECCIONES AUTONÓMICAS DE LA COMUNIDAD DE MADRID |
-| FUNDAL ALCOBENDAS "A"    | BALONCESTO ALCOBENDAS                |
-| MOVISTAR ESTUDIANTES "A" | ESTUDIANTES                          |
-| LASO ACADEMY "A"         | GIGANTES YOUTH SPORTS ACADEMY C.D.B. |
-| JANSEN BT "A"            | TORRELODONES A.D.                    |
+| Selección C. Madrid      | SELECCIONES AUTONÓMICAS DE LA COMUNIDAD DE MADRID |
+| FUNDAL ALCOBENDAS "A"    | BALONCESTO ALCOBENDAS                             |
+| MOVISTAR ESTUDIANTES "A" | ESTUDIANTES                                       |
+| LASO ACADEMY "A"         | GIGANTES YOUTH SPORTS ACADEMY C.D.B.              |
+| JANSEN BT "A"            | TORRELODONES A.D.                                 |
 
 Si solo conoces el nombre del equipo, búscalo en un partido suyo: los resultados
 de [buscar partido](../api-reference.md#buscar-partido-v2busquedaashx) y de los
@@ -73,33 +73,33 @@ Respuesta (resumida, con un solo elemento de `equipos`):
 
 ```json
 {
-    "equipos": [
-        {
-            "Id": "750064007A004F004E00570069006400420063007200530051004F007400540030006F0041006700440041003D003D00",
-            "IdClub": "76007600620055006B006B0055003000780074005700300032004200420067003100630032007A00680041003D003D00",
-            "IdCategoria": "58005300330046006300380068004C0036005A006D003900320072003100330056004D0058002F006B0051003D003D00",
-            "IdCompeticion": "320056006400520049006A007A0052003400560079004A00500069004F006E003000650056004D00570041003D003D00",
-            "IdCategoriaCompeticion": "6C0079004D00530045006F006400370045006D0066006F0068005A0066007200570041006C0057004E0051003D003D00",
-            "IdEquipoNotificacion": "836785",
-            "Nombre": "FUNDAL ALCOBENDAS \"A\"",
-            "Club": "BALONCESTO ALCOBENDAS",
-            "Escudo": "...",
-            "Delegacion": "Federación de Baloncesto de Madrid",
-            "Competicion": "COMPETICIONES FEDERADAS FBM",
-            "Categoria": "Cadete Masculino LIGA AHORRAMAS - PLATA/BRONCE",
-            "Temporada": "26/27",
-            "PartidosJugados": 0,
-            "PartidosPerdidos": 0,
-            "PartidosGanados": 0,
-            "MediaPuntos": 0,
-            "MediaPuntosEncajados": 0
-        }
-    ],
-    "resultado": "correcto",
-    "id_dispositivo": "",
-    "key": "...",
-    "error": "",
-    "numeroMaximoResultados": 50
+  "equipos": [
+    {
+      "Id": "750064007A004F004E00570069006400420063007200530051004F007400540030006F0041006700440041003D003D00",
+      "IdClub": "76007600620055006B006B0055003000780074005700300032004200420067003100630032007A00680041003D003D00",
+      "IdCategoria": "58005300330046006300380068004C0036005A006D003900320072003100330056004D0058002F006B0051003D003D00",
+      "IdCompeticion": "320056006400520049006A007A0052003400560079004A00500069004F006E003000650056004D00570041003D003D00",
+      "IdCategoriaCompeticion": "6C0079004D00530045006F006400370045006D0066006F0068005A0066007200570041006C0057004E0051003D003D00",
+      "IdEquipoNotificacion": "836785",
+      "Nombre": "FUNDAL ALCOBENDAS \"A\"",
+      "Club": "BALONCESTO ALCOBENDAS",
+      "Escudo": "...",
+      "Delegacion": "Federación de Baloncesto de Madrid",
+      "Competicion": "COMPETICIONES FEDERADAS FBM",
+      "Categoria": "Cadete Masculino LIGA AHORRAMAS - PLATA/BRONCE",
+      "Temporada": "26/27",
+      "PartidosJugados": 0,
+      "PartidosPerdidos": 0,
+      "PartidosGanados": 0,
+      "MediaPuntos": 0,
+      "MediaPuntosEncajados": 0
+    }
+  ],
+  "resultado": "correcto",
+  "id_dispositivo": "",
+  "key": "...",
+  "error": "",
+  "numeroMaximoResultados": 50
 }
 ```
 
@@ -154,35 +154,35 @@ Respuesta (resumida, con un solo elemento de `misequipos`):
 
 ```json
 {
-    "resultado": "correcto",
-    "id_dispositivo": "",
-    "key": "...",
-    "ruta": "https://data.source/",
-    "misequipos": [
-        {
-            "Id": "750064007A004F004E00570069006400420063007200530051004F007400540030006F0041006700440041003D003D00",
-            "IdClub": "76007600620055006B006B0055003000780074005700300032004200420067003100630032007A00680041003D003D00",
-            "IdCategoria": "58005300330046006300380068004C0036005A006D003900320072003100330056004D0058002F006B0051003D003D00",
-            "IdCompeticion": "320056006400520049006A007A0052003400560079004A00500069004F006E003000650056004D00570041003D003D00",
-            "IdCategoriaCompeticion": "6C0079004D00530045006F006400370045006D0066006F0068005A0066007200570041006C0057004E0051003D003D00",
-            "IdEquipoNotificacion": "836785",
-            "Nombre": "FUNDAL ALCOBENDAS \"A\"",
-            "Club": "BALONCESTO ALCOBENDAS",
-            "Escudo": "...",
-            "Delegacion": "Federación de Baloncesto de Madrid",
-            "Competicion": "COMPETICIONES FEDERADAS FBM",
-            "Categoria": "Cadete Masculino LIGA AHORRAMAS - PLATA/BRONCE",
-            "Temporada": "26/27",
-            "PartidosJugados": 0,
-            "PartidosPerdidos": 0,
-            "PartidosGanados": 0,
-            "MediaPuntos": 0,
-            "MediaPuntosEncajados": 0
-        }
-    ],
-    "jornadas": [],
-    "clasificacion": [],
-    "error": ""
+  "resultado": "correcto",
+  "id_dispositivo": "",
+  "key": "...",
+  "ruta": "https://data.source/",
+  "misequipos": [
+    {
+      "Id": "750064007A004F004E00570069006400420063007200530051004F007400540030006F0041006700440041003D003D00",
+      "IdClub": "76007600620055006B006B0055003000780074005700300032004200420067003100630032007A00680041003D003D00",
+      "IdCategoria": "58005300330046006300380068004C0036005A006D003900320072003100330056004D0058002F006B0051003D003D00",
+      "IdCompeticion": "320056006400520049006A007A0052003400560079004A00500069004F006E003000650056004D00570041003D003D00",
+      "IdCategoriaCompeticion": "6C0079004D00530045006F006400370045006D0066006F0068005A0066007200570041006C0057004E0051003D003D00",
+      "IdEquipoNotificacion": "836785",
+      "Nombre": "FUNDAL ALCOBENDAS \"A\"",
+      "Club": "BALONCESTO ALCOBENDAS",
+      "Escudo": "...",
+      "Delegacion": "Federación de Baloncesto de Madrid",
+      "Competicion": "COMPETICIONES FEDERADAS FBM",
+      "Categoria": "Cadete Masculino LIGA AHORRAMAS - PLATA/BRONCE",
+      "Temporada": "26/27",
+      "PartidosJugados": 0,
+      "PartidosPerdidos": 0,
+      "PartidosGanados": 0,
+      "MediaPuntos": 0,
+      "MediaPuntosEncajados": 0
+    }
+  ],
+  "jornadas": [],
+  "clasificacion": [],
+  "error": ""
 }
 ```
 

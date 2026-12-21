@@ -1,5 +1,11 @@
 [
   {
+    "slug": "almendros",
+    "name": "LOS ALMENDROS, PABELLON",
+    "address": "C. de Aigües Tortes, 28522 Rivas-Vaciamadrid, Madrid",
+    "maps": "https://maps.app.goo.gl/271Y7pzo1X8z2CWH9"
+  },
+  {
     "slug": "antela",
     "name": "ANTELA PARADA, PABELLON (PISTA CENTRAL)",
     "address": "FRANCISCO CHICO MENDES, 8, Alcobendas, Madrid",
@@ -60,6 +66,12 @@
     "maps": "https://maps.app.goo.gl/96DUrWd9EPtoDiuR6"
   },
   {
+    "slug": "espartales",
+    "name": "ESPARTALES, CIUDAD DEPORTIVA",
+    "address": "Av. de los Jesuitas, 44, 28805 Alcalá de Henares, Madrid",
+    "maps": "https://maps.app.goo.gl/spoGQyMnkFdF2TyP7"
+  },
+  {
     "slug": "espiniella",
     "name": "ALFREDO ESPINIELLA, PABELLON (PISTA CENTRAL)",
     "address": "COMUNIDAD DE LA RIOJA, 4, Rozas de Madrid, Las, Madrid",
@@ -82,6 +94,12 @@
     "name": "JAVI LIMONES, PABELLON (PISTA CENTRAL)",
     "address": "JOAQUIN BLUME, S/N, Torrejón de Ardoz, Madrid",
     "maps": "https://maps.app.goo.gl/mb741XvChQkkQkiK6"
+  },
+  {
+    "slug": "luz",
+    "name": "LA LUZ, PABELLON PISTA 3",
+    "address": "Av. de la Luz, s/n, 28760 Tres Cantos, Madrid",
+    "maps": "https://maps.app.goo.gl/ofTRJx3QgKQPFrSVA"
   },
   {
     "slug": "magariños",

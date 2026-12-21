@@ -1532,7 +1532,7 @@
   {
     "slug": "s67-kdt-oro-f2-gd-j01-alcala-tres-cantos",
     "date": "2027-01-09T00:00:00Z",
-    "venue": "",
+    "venue": "espartales",
     "category": "Cadete Masculino LIGA AHORRAMAS",
     "played": false,
     "home": {
@@ -1622,7 +1622,7 @@
   {
     "slug": "s67-kdt-oro-f2-gc-j01-uros-zentro-b",
     "date": "2027-01-10T00:00:00Z",
-    "venue": "",
+    "venue": "almendros",
     "category": "Cadete Masculino LIGA AHORRAMAS",
     "played": false,
     "home": {
@@ -1661,6 +1661,111 @@
     },
     "away": {
       "club": "distrito-jnr",
+      "score": null
+    }
+  },
+  {
+    "slug": "s67-kdt-oro-f2-ga-j02-laso-distrito",
+    "date": "2027-01-16T00:00:00Z",
+    "venue": "retamar",
+    "category": "Cadete Masculino LIGA AHORRAMAS",
+    "played": false,
+    "home": {
+      "club": "laso",
+      "score": null
+    },
+    "away": {
+      "club": "distrito",
+      "score": null
+    }
+  },
+  {
+    "slug": "s67-kdt-oro-f2-ga-j02-real-madrid-estudiantes",
+    "date": "2027-01-16T00:00:00Z",
+    "venue": "valdebebas",
+    "category": "Cadete Masculino LIGA AHORRAMAS",
+    "played": false,
+    "home": {
+      "club": "real-madrid",
+      "score": null
+    },
+    "away": {
+      "club": "estudiantes",
+      "score": null
+    }
+  },
+  {
+    "slug": "s67-kdt-oro-f2-gb-j02-fuenlabrada-torrejon",
+    "date": "2027-01-16T00:00:00Z",
+    "venue": "arroyo",
+    "category": "Cadete Masculino LIGA AHORRAMAS",
+    "played": false,
+    "home": {
+      "club": "fuenlabrada",
+      "score": null
+    },
+    "away": {
+      "club": "torrejon",
+      "score": null
+    }
+  },
+  {
+    "slug": "s67-kdt-oro-f2-gb-j02-estudiantes-b-real-madrid-b",
+    "date": "2027-01-16T00:00:00Z",
+    "venue": "magariños",
+    "category": "Cadete Masculino LIGA AHORRAMAS",
+    "played": false,
+    "home": {
+      "club": "estudiantes-b",
+      "score": null
+    },
+    "away": {
+      "club": "real-madrid-b",
+      "score": null
+    }
+  },
+  {
+    "slug": "s67-kdt-oro-f2-gc-j02-distrito-b-uros",
+    "date": "2027-01-16T00:00:00Z",
+    "venue": "circular",
+    "category": "Cadete Masculino LIGA AHORRAMAS",
+    "played": false,
+    "home": {
+      "club": "distrito-b",
+      "score": null
+    },
+    "away": {
+      "club": "uros",
+      "score": null
+    }
+  },
+  {
+    "slug": "s67-kdt-oro-f2-gc-j02-rozas-san-jorge",
+    "date": "2027-01-16T00:00:00Z",
+    "venue": "espiniella",
+    "category": "Cadete Masculino LIGA AHORRAMAS",
+    "played": false,
+    "home": {
+      "club": "rozas",
+      "score": null
+    },
+    "away": {
+      "club": "san-jorge",
+      "score": null
+    }
+  },
+  {
+    "slug": "s67-kdt-oro-f2-gd-j02-tres-cantos-alcobendas-b",
+    "date": "2027-01-16T00:00:00Z",
+    "venue": "luz",
+    "category": "Cadete Masculino LIGA AHORRAMAS",
+    "played": false,
+    "home": {
+      "club": "tres-cantos",
+      "score": null
+    },
+    "away": {
+      "club": "alcobendas-b",
       "score": null
     }
   }

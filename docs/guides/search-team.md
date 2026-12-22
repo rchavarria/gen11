@@ -6,53 +6,10 @@ primero hay que encontrarlo en la fuente con la búsqueda de equipos.
 
 ## Antes de empezar
 
-Necesitas un `id_dispositivo` y una `key` válidos.
+Consigue una `key` válida y averigua el nombre del club, como se explica en
+[Antes de empezar](before-starting.md).
 
-Antes de llamar a `busqueda.ashx`, asegúrate de que la `key` es válida forzando el
-registro del dispositivo en `dispositivo.ashx` (ver
-[Registrarse](../api-reference.md#registrarse)). Usa siempre el mismo `uid` para
-conservar los equipos que ya sigues:
-
-```bash
-curl -s https://data.source/dispositivo.ashx \
--d accion=registrar \
--d uid={uid-guardado} \
--d plataforma=android \
--d tipo_dispositivo=mobile \
--d version=5.0.35
-```
-
-Si el `uid` ya estaba registrado, la respuesta trae `"error": "uuid ya registrado"`,
-pero incluye una `key` nueva: guárdala y úsala en la búsqueda. Con un `uid` nuevo
-la respuesta es `resultado:"correcto"` y hay que guardar también el `id_dispositivo`.
-`node src/renew-key.js` hace esto mismo y guarda la key en `config.json`.
-
-Recuerda las reglas de la fuente (ver [data-source.md](../data-source.md)):
-
-- Haz las peticiones una a una, nunca en paralelo, y espera ~3-5 segundos entre ellas.
-- Cada respuesta trae una `key` nueva: guárdala y úsala en la siguiente petición.
-  Si no, la siguiente fallará con «Faltan parámetros».
-- `id_dispositivo` y `key` llevan el carácter `=`. Pásalos tal cual, sin codificar:
-  la fuente no reconoce `%3D`.
-
-## 1. Averigua el nombre del club
-
-La búsqueda es por texto, con el nombre del **club**, que no siempre se parece al
-del equipo. Algunos ejemplos:
-
-| Equipo                   | Club                                              |
-| ------------------------ | ------------------------------------------------- |
-| Selección C. Madrid      | SELECCIONES AUTONÓMICAS DE LA COMUNIDAD DE MADRID |
-| FUNDAL ALCOBENDAS "A"    | BALONCESTO ALCOBENDAS                             |
-| MOVISTAR ESTUDIANTES "A" | ESTUDIANTES                                       |
-| LASO ACADEMY "A"         | GIGANTES YOUTH SPORTS ACADEMY C.D.B.              |
-| JANSEN BT "A"            | TORRELODONES A.D.                                 |
-
-Si solo conoces el nombre del equipo, búscalo en un partido suyo: los resultados
-de [buscar partido](../api-reference.md#buscar-partido-v2busquedaashx) y de los
-próximos partidos incluyen `NombreClubLocal` y `NombreClubVisitante`.
-
-## 2. Busca el equipo
+## 1. Busca el equipo
 
 Llama a `/v2/busqueda.ashx` con `accion=buscarEquipo` y el nombre del club en `texto`:
 
@@ -67,7 +24,7 @@ curl -s https://data.source/v2/busqueda.ashx \
 `texto` puede llevar espacios, así que se pasa con `--data-urlencode`.
 `id_dispositivo` y `key` van con `-d` para que el `=` no se codifique.
 
-## 3. Elige el equipo
+## 2. Elige el equipo
 
 Respuesta (resumida, con un solo elemento de `equipos`):
 
@@ -118,7 +75,7 @@ buscas no aparece, puede estar en otra página.
 
 Guarda también la `key` de la respuesta para la siguiente petición.
 
-## 4. Sigue al equipo
+## 3. Sigue al equipo
 
 Llama a `/v2/misequipos.ashx` con `accion=insertar` y el `Id` guardado en `id_equipo`:
 
@@ -139,7 +96,7 @@ con `EsFavorito: true`.
 
 Para dejar de seguirlo, haz la misma llamada con `accion=eliminar` y el mismo `id_equipo`.
 
-## 5. Comprueba los equipos que sigues
+## 4. Comprueba los equipos que sigues
 
 Lista los equipos seguidos con `accion=listado` en `/v2/misequipos.ashx`:
 

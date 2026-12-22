@@ -644,6 +644,51 @@ a.game-card__venue:hover {
   overflow-x: auto;
 }
 
+.player-detail h2 {
+  margin-top: 1.5rem;
+  font-size: 1rem;
+}
+
+.player-detail__filter {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.75rem 0;
+}
+
+.player-detail__filter h3 {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+}
+
+.player-detail__summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
+  gap: 0.75rem;
+}
+
+.player-detail__summary div {
+  padding: 0.6rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+}
+
+.player-detail__summary dt {
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+}
+
+.player-detail__summary dd {
+  margin: 0.25rem 0 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.player-detail__games {
+  white-space: nowrap;
+}
+
 .quarter-scores {
   width: 100%;
   background: var(--color-surface);

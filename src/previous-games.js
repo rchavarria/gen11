@@ -46,7 +46,6 @@
  *
  * CONFIGURATION VARIABLES (in source)
  * -----------------------------------
- * TEXT                Search text, sent as `texto`.
  * PAGE_SIZE           Records per page (always 50).
  *
  * The pause between requests is defined by longWait() in src/core/wait.js
@@ -57,6 +56,8 @@
  * --------------------------------------------
  * 1. startPage   First page to download (integer >= 1).
  * 2. totalPages  Total number of pages to download (integer >= 1).
+ * 3. club        Club name to search for, sent as `texto` (not the team
+ *                name; e.g. "BALONCESTO ALCOBENDAS", "ESTUDIANTES").
  *
  * PAGINATION
  * ----------
@@ -83,10 +84,10 @@
  * ------------------
  *   cp config.example.json config.json    # then edit config.json with your values
  *
- *   node src/previous-games.js 1 10
+ *   node src/previous-games.js 1 10 "BALONCESTO ALCOBENDAS"
  *     Downloads pages 1 to 10 (games-0001.json ... games-0010.json).
  *
- *   node src/previous-games.js 101 50
+ *   node src/previous-games.js 101 50 ESTUDIANTES
  *     Downloads 50 pages starting from page 101.
  *     After every downloaded page, the received key is saved as "key" in
  *     config.json, so a later run resumes with the last valid key.
@@ -106,16 +107,9 @@ const { writeJson } = require('./core/files');
 // -----------------------------------------------------------------------------
 
 const SEPARATOR = '-'.repeat(50);
-const USAGE = 'Usage: node src/previous-games.js <startPage> <totalPages>';
+const USAGE = 'Usage: node src/previous-games.js <startPage> <totalPages> <club>';
 
 const PAGE_SIZE = 50;
-
-const TEXT = 'BALONCESTO ALCOBENDAS';
-// const TEXT = 'REAL MADRID C.F.';
-// const TEXT = 'ELITE INTERNATIONAL SCHOOL C.D.E'; // S.B.A.
-// const TEXT = 'TORRELODONES A.D.';
-// const TEXT = 'GIGANTES YOUTH SPORTS ACADEMY C.D.B.'; // Laso
-// const TEXT = 'ESTUDIANTES';
 
 // -----------------------------------------------------------------------------
 // Helpers
@@ -186,11 +180,12 @@ function logPage(info) {
  * received key in config.json before returning the data, so the key is never
  * lost if writing the page file fails.
  * @param {ApiClient} client
+ * @param {string} club Club name sent as `texto`.
  * @param {number} startPage
  * @param {number} totalPages
  * @returns {Promise<{pagesDownloaded: number, totalMatches: number, lastKey: string}>}
  */
-async function downloadPages(client, startPage, totalPages) {
+async function downloadPages(client, club, startPage, totalPages) {
   const stats = { pagesDownloaded: 0, totalMatches: 0, lastKey: client.key };
   const lastPage = startPage + totalPages - 1;
 
@@ -203,7 +198,7 @@ async function downloadPages(client, startPage, totalPages) {
     let finished;
     let fileName;
     try {
-      data = await client.searchGames({ text: TEXT, skip });
+      data = await client.searchGames({ text: club, skip });
       finished = new Date();
       fileName = await savePage(client.config, page, data);
     } catch (err) {
@@ -249,14 +244,14 @@ async function downloadPages(client, startPage, totalPages) {
 /**
  * Parses and validates command-line arguments.
  * @param {string[]} argv
- * @returns {{startPage: number, totalPages: number}}
+ * @returns {{startPage: number, totalPages: number, club: string}}
  */
 function parseArguments(argv) {
-  if (argv.length < 2) {
+  if (argv.length < 3) {
     throw new Error(`Missing arguments.\n${USAGE}`);
   }
 
-  const [startPageArg, totalPagesArg] = argv;
+  const [startPageArg, totalPagesArg, clubArg] = argv;
 
   const parsePositiveInt = (value, name) => {
     if (!/^\d+$/.test(value) || Number(value) < 1) {
@@ -268,11 +263,16 @@ function parseArguments(argv) {
   const startPage = parsePositiveInt(startPageArg, 'startPage');
   const totalPages = parsePositiveInt(totalPagesArg, 'totalPages');
 
+  const club = clubArg.trim();
+  if (club === '') {
+    throw new Error(`Invalid club: it must not be empty.\n${USAGE}`);
+  }
+
   if (startPage + totalPages - 1 > 9999) {
     console.warn('Warning: page numbers above 9999 will produce file names longer than 4 digits.');
   }
 
-  return { startPage, totalPages };
+  return { startPage, totalPages, club };
 }
 
 /**
@@ -310,10 +310,11 @@ async function main() {
   }
 
   console.log(`Output directory: ${client.config.paths.games}`);
+  console.log(`Club: ${args.club}`);
   console.log(`Downloading ${args.totalPages} page(s) starting from page ${args.startPage}.`);
 
   try {
-    const stats = await downloadPages(client, args.startPage, args.totalPages);
+    const stats = await downloadPages(client, args.club, args.startPage, args.totalPages);
     printSummary(stats, Date.now() - startTime);
   } catch (err) {
     console.error(`Error: ${err.message}`);

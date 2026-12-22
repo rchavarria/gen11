@@ -28,30 +28,30 @@ Respuesta (resumida, con un solo elemento de `partidos`):
 
 ```json
 {
-    "partidos": [
-        {
-            "IdPartido": "300070006700750046004E006E0031006400370045005400620075005A0038007500480057005100430077003D003D00",
-            "IdPartidoNotificacion": "306273",
-            "NombreEquipoLocal": "FUNDAL ALCOBENDAS",
-            "NombreEquipoVisitante": "OLIMPICO 64",
-            "Fecha": "09/09/2025",
-            "Hora": "21:15:00",
-            "Competicion": "COMPETICIONES FEDERADAS FBM",
-            "Categoria": "Liga VIPS Femenina",
-            "Estado": "Terminado",
-            "NombreClubLocal": "BALONCESTO ALCOBENDAS",
-            "NombreClubVisitante": "OLIMPICO 64",
-            "Resultados": {
-                "ResultadoLocal": "66",
-                "ResultadoVisitante": "34"
-            },
-            "TipoActa": "ESTADÍSTICAS"
-        }
-    ],
-    "resultado": "correcto",
-    "key": "...",
-    "error": "",
-    "numeroMaximoResultados": 50
+  "partidos": [
+    {
+      "IdPartido": "300070006700750046004E006E0031006400370045005400620075005A0038007500480057005100430077003D003D00",
+      "IdPartidoNotificacion": "306273",
+      "NombreEquipoLocal": "FUNDAL ALCOBENDAS",
+      "NombreEquipoVisitante": "OLIMPICO 64",
+      "Fecha": "09/09/2025",
+      "Hora": "21:15:00",
+      "Competicion": "COMPETICIONES FEDERADAS FBM",
+      "Categoria": "Liga VIPS Femenina",
+      "Estado": "Terminado",
+      "NombreClubLocal": "BALONCESTO ALCOBENDAS",
+      "NombreClubVisitante": "OLIMPICO 64",
+      "Resultados": {
+        "ResultadoLocal": "66",
+        "ResultadoVisitante": "34"
+      },
+      "TipoActa": "ESTADÍSTICAS"
+    }
+  ],
+  "resultado": "correcto",
+  "key": "...",
+  "error": "",
+  "numeroMaximoResultados": 50
 }
 ```
 

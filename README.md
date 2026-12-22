@@ -39,7 +39,7 @@ Optional `outputDir` controls where downloads and reports go (default: project r
 To run individual API steps:
 
 ```bash
-node src/previous-games.js <startPage> <totalPages>
+node src/previous-games.js <startPage> <totalPages> <club>
 node src/next-games.js
 node src/download-games.js
 node src/renew-key.js

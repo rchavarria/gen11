@@ -4,11 +4,12 @@
       "id": "s67-kdt-oro",
       "season": "s67",
       "category": "Cadete Masculino LIGA AHORRAMAS",
-      "shortName": "Cadete Oro",
+      "shortName": "Cadete",
       "phases": [
         {
           "id": "f1",
           "name": "Primera fase",
+          "shortName": "F1",
           "type": "league",
           "standings": {
             "type": "manual"
@@ -17,11 +18,13 @@
             {
               "id": "g1",
               "name": "Grupo 1",
+              "shortName": "G1",
               "teams": ["real-madrid", "sba", "distrito", "fuenlabrada", "canoe", "san-jorge"]
             },
             {
               "id": "g2",
               "name": "Grupo 2",
+              "shortName": "G2",
               "teams": ["alcobendas", "estudiantes", "alcorcon", "laso", "zentro", "torrelodones"]
             },
             {
@@ -30,6 +33,7 @@
                 "type": "manual"
               },
               "name": "Grupo 4",
+              "shortName": "G4",
               "teams": ["zentro-b", "estudiantes-b", "alcobendas-b", "distrito-b", "atocha", "alcorcon-b"]
             }
           ]
@@ -37,6 +41,7 @@
         {
           "id": "f2",
           "name": "Segunda fase",
+          "shortName": "F2",
           "type": "league",
           "standings": {
             "type": "computed",
@@ -49,21 +54,25 @@
             {
               "id": "ga",
               "name": "Grupo A",
+              "shortName": "GA",
               "teams": ["real-madrid", "distrito", "sba", "laso", "zentro", "estudiantes"]
             },
             {
               "id": "gb",
               "name": "Grupo B",
+              "shortName": "GB",
               "teams": ["alcorcon", "estudiantes-b", "fuenlabrada", "laso-b", "real-madrid-b", "torrejon"]
             },
             {
               "id": "gc",
               "name": "Grupo C",
+              "shortName": "GC",
               "teams": ["distrito-b", "rozas", "san-jorge", "torrelodones", "uros", "zentro-b"]
             },
             {
               "id": "gd",
               "name": "Grupo D",
+              "shortName": "GD",
               "teams": ["alcala", "alcobendas", "alcobendas-b", "canoe", "sba-b", "tres-cantos"]
             }
           ]
@@ -74,11 +83,12 @@
       "id": "s67-jnr-oro",
       "season": "s67",
       "category": "Junior Masculino LIGA AHORRAMAS",
-      "shortName": "Junior Oro",
+      "shortName": "Junior",
       "phases": [
         {
           "id": "f1",
           "name": "Primera fase",
+          "shortName": "F1",
           "type": "league",
           "standings": {
             "type": "manual"
@@ -87,6 +97,7 @@
             {
               "id": "g1",
               "name": "Grupo 1",
+              "shortName": "G1",
               "teams": ["alcobendas", "sbajnr", "torrejon", "san-jorge", "canoe", "real-madrid-jnr"]
             }
           ]
@@ -94,6 +105,7 @@
         {
           "id": "f2",
           "name": "Segunda fase",
+          "shortName": "F2",
           "type": "league",
           "standings": {
             "type": "manual"
@@ -102,6 +114,7 @@
             {
               "id": "gc",
               "name": "Grupo C",
+              "shortName": "GC",
               "teams": ["alcobendas", "fuenlabrada", "alcorcon", "distrito-jnr", "canoe-b", "torrelodones-b"]
             }
           ]
@@ -112,11 +125,12 @@
       "id": "s56-kdt-oro",
       "season": "s56",
       "category": "Cadete Masculino LIGA AHORRAMAS",
-      "shortName": "Cadete 2025/26",
+      "shortName": "Cadete 25/26",
       "phases": [
         {
           "id": "f1",
           "name": "Primera fase",
+          "shortName": "F1",
           "type": "league",
           "standings": {
             "type": "manual"
@@ -125,6 +139,7 @@
             {
               "id": "g1",
               "name": "Grupo 1",
+              "shortName": "G1",
               "teams": ["real-madrid", "alcobendas", "rozas", "patrocinio", "estudiantes", "fuenlabrada"]
             }
           ]
@@ -132,6 +147,7 @@
         {
           "id": "playoffs",
           "name": "Playoffs",
+          "shortName": "PO",
           "type": "knockout",
           "standings": {
             "type": "manual"
@@ -140,6 +156,7 @@
             {
               "id": "g1",
               "name": "Grupo 1",
+              "shortName": "G1",
               "teams": ["zentro", "alcobendas"]
             }
           ]
@@ -147,6 +164,7 @@
         {
           "id": "f3",
           "name": "Tercera fase",
+          "shortName": "F3",
           "type": "league",
           "standings": {
             "type": "manual"
@@ -155,6 +173,7 @@
             {
               "id": "g1",
               "name": "Grupo 1",
+              "shortName": "G1",
               "teams": ["torrelodones", "alcobendas", "fuenlabrada", "distritokdtantiguo"]
             }
           ]

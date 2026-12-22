@@ -2,14 +2,6 @@
 
 ## To Do list
 
-- describir en un doc cómo encontrar partidos ya jugados de un equipo
-  - url {{host}}/v2/busqueda.ashx
-  - accion=buscarPartido
-  - texto=nombre del **CLUB**
-  - a partir de la respuesta, filtrar manualmente por categoria, temporada, equipo...
-  - obtener el id, y llamar a ...
-    - sábado: 6B003900560042006A0050004B004C0031006E00490074004A007A00710033003800530041005300620067003D003D00
-    - domingo: 79004D00790067005700540056006C006400300069007900440065006900680067004C0051003100340051003D003D00
 - web: players: crear una página de detalle de jugador (boxscore, estadísticas y partidos jugados)
   - partidos jugados
   - estadísticas de los partidos?
@@ -23,6 +15,7 @@
 
 ## Done list
 
+- 2026-12-22: describir en un documento cómo encontrar partidos ya jugados de un equipo
 - 2026-12-21: describir en un documento cómo buscar equipos (docs/guides/search-team.md)
 - 2026-12-07: data: volver a poner el guion en los slugs de los equipos que lo tenían (real-madrid, san-jorge)
 - 2026-12-04: standings: a nivel de grupo, se puede indicar que la clasificación está congelada y no se debe recalcular

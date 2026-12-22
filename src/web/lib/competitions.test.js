@@ -8,20 +8,21 @@ const competition = {
     {
       id: 'f1',
       name: 'Primera fase',
+      shortName: 'F1',
       groups: [
-        { id: 'g1', name: 'Grupo 1' },
+        { id: 'g1', name: 'Grupo 1', shortName: 'G1' },
         { id: 'g2', name: 'Grupo 2' },
       ],
     },
-    { id: 'playoffs', name: 'Playoffs', groups: [{ id: 'g1', name: 'Grupo 1' }] },
+    { id: 'playoffs', name: 'Playoffs', groups: [{ id: 'g1', name: 'Grupo 1', shortName: 'G1' }] },
   ],
 };
 
 test('creates a selectable option for each phase and group', () => {
   expect(phaseGroupOptions(competition)).toEqual([
-    { id: 'f1:g1', phaseId: 'f1', groupId: 'g1', label: 'Primera fase · Grupo 1' },
-    { id: 'f1:g2', phaseId: 'f1', groupId: 'g2', label: 'Primera fase · Grupo 2' },
-    { id: 'playoffs:g1', phaseId: 'playoffs', groupId: 'g1', label: 'Playoffs · Grupo 1' },
+    { id: 'f1:g1', phaseId: 'f1', groupId: 'g1', label: 'Primera fase · Grupo 1', shortLabel: 'F1·G1' },
+    { id: 'f1:g2', phaseId: 'f1', groupId: 'g2', label: 'Primera fase · Grupo 2', shortLabel: 'F1·Grupo 2' },
+    { id: 'playoffs:g1', phaseId: 'playoffs', groupId: 'g1', label: 'Playoffs · Grupo 1', shortLabel: 'Playoffs·G1' },
   ]);
 });
 

@@ -9,6 +9,7 @@ export function phaseGroupOptions(competition) {
       phaseId: phase.id,
       groupId: group.id,
       label: `${phase.name} · ${group.name}`,
+      shortLabel: `${phase.shortName ?? phase.name}·${group.shortName ?? group.name}`,
     })),
   );
 }

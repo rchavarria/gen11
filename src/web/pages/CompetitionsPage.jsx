@@ -11,22 +11,42 @@ const competitionFiles = import.meta.glob('../../data/s*-*-*.json', { import: 'd
 const teamsBySlug = new Map(teams.map((team) => [team.slug, team]));
 
 function Chips({ label, options, selectedId, onSelect }) {
+  const listRef = useRef(null);
+
+  useEffect(() => {
+    const list = listRef.current;
+    if (!list || selectedId == null) return;
+    const active = list.querySelector('[aria-pressed="true"]');
+    if (!active) return;
+    list.scrollLeft = active.offsetLeft - (list.clientWidth - active.offsetWidth) / 2;
+  }, [selectedId]);
+
   return (
-    <fieldset className="competitions__chips">
-      <legend className="competitions__legend">{label}</legend>
+    <fieldset className="competitions__chips" ref={listRef}>
+      <legend className="visually-hidden">{label}</legend>
       {options.map((option) => (
         <button
           type="button"
           key={option.id}
           className={`competitions__chip${option.id === selectedId ? ' competitions__chip--active' : ''}`}
           aria-pressed={option.id === selectedId}
-          title={option.title}
+          aria-label={option.shortLabel ? option.label : undefined}
+          title={option.title ?? (option.shortLabel ? option.label : undefined)}
           onClick={() => onSelect(option)}
         >
-          {option.label}
+          {option.shortLabel ?? option.label}
         </button>
       ))}
     </fieldset>
+  );
+}
+
+function FilterTitle({ id, emoji, children }) {
+  return (
+    <h2 id={id} title={children}>
+      {emoji && <span aria-hidden="true">{emoji}</span>}
+      <span className="visually-hidden">{children}</span>
+    </h2>
   );
 }
 
@@ -138,7 +158,9 @@ export default function CompetitionsPage() {
     <main className="competitions page">
       <div className="competitions__filters">
         <section className="competitions__section competitions__filter" aria-labelledby="competitions-title">
-          <h2 id="competitions-title">Competición</h2>
+          <FilterTitle id="competitions-title" emoji="🏆">
+            Competición
+          </FilterTitle>
           <Chips
             label="Competiciones"
             options={competitions.map((item) => ({
@@ -153,14 +175,16 @@ export default function CompetitionsPage() {
 
         {competition && (
           <section className="competitions__section competitions__filter" aria-labelledby="phase-title">
-            <h2 id="phase-title">Fase + Grupo</h2>
+            <FilterTitle id="phase-title" emoji="👥">
+              Fase + Grupo
+            </FilterTitle>
             <Chips label="Fases y grupos" options={phases} selectedId={phaseGroupId} onSelect={choosePhase} />
           </section>
         )}
 
         {phaseOption && (
           <section className="competitions__section competitions__filter" aria-labelledby="round-title">
-            <h2 id="round-title">Jornada</h2>
+            <FilterTitle id="round-title">Jornada</FilterTitle>
             {loading && <p role="status">Cargando jornadas…</p>}
             {error && <p role="alert">No se pudo cargar la competición: {error.message}</p>}
             {!loading && !error && rounds.length === 0 && <p>No hay jornadas disponibles.</p>}

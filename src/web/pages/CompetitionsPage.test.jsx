@@ -30,9 +30,12 @@ test('navigates competition, phase, group, and rounds through URL parameters', a
 
   expect(screen.queryByRole('heading', { name: 'Competiciones' })).not.toBeInTheDocument();
   expect(screen.queryByRole('link', { name: /Calendario/ })).not.toBeInTheDocument();
-  fireEvent.click(screen.getAllByRole('button', { name: 'Cadete Oro', exact: true })[0]);
+  fireEvent.click(screen.getAllByRole('button', { name: 'Cadete', exact: true })[0]);
   expect(screen.getByTestId('location')).toHaveTextContent('?c=s67-kdt-oro');
-  fireEvent.click(screen.getByRole('button', { name: 'Primera fase · Grupo 1' }));
+  const firstGroup = screen.getByRole('button', { name: 'Primera fase · Grupo 1' });
+  expect(firstGroup).toHaveTextContent('F1·G1');
+  expect(firstGroup).toHaveAttribute('title', 'Primera fase · Grupo 1');
+  fireEvent.click(firstGroup);
   expect(screen.getByTestId('location')).toHaveTextContent('?c=s67-kdt-oro&ph=f1&g=g1');
 
   expect(await screen.findByRole('heading', { name: 'Jornada 1', exact: true })).toBeInTheDocument();
@@ -122,7 +125,7 @@ test('navigates a phase with a manually assigned group', async () => {
 test('ignores a phase/group selection that is invalid for the selected competition', () => {
   renderPage('/?c=s67-kdt-oro&ph=invalid&g=unknown&r=j01');
 
-  expect(screen.getAllByRole('button', { name: 'Cadete Oro', exact: true })[0]).toHaveAttribute('aria-pressed', 'true');
+  expect(screen.getAllByRole('button', { name: 'Cadete', exact: true })[0]).toHaveAttribute('aria-pressed', 'true');
   expect(screen.getByRole('heading', { name: 'Fase + Grupo' })).toBeInTheDocument();
   expect(screen.queryByRole('heading', { name: 'Jornada', exact: true })).not.toBeInTheDocument();
 });

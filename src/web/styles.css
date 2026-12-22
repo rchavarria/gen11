@@ -57,9 +57,7 @@ button {
 }
 
 .competitions__filters {
-  max-height: 50dvh;
-  overflow-y: auto;
-  overscroll-behavior-y: contain;
+  padding-bottom: 0.5rem;
 }
 
 .competitions__games {
@@ -79,28 +77,41 @@ button {
 
 .competitions__filter {
   display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
-  align-items: start;
-  gap: 0.75rem;
+  grid-template-columns: 1.75rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.competitions__filters .competitions__section {
+  margin: 0.75rem 0;
 }
 
 .competitions__filter h2 {
   margin: 0;
-  padding: calc(0.55rem + 1px) 0;
-  line-height: 1.4rem;
+  font-size: 1.4rem;
+  line-height: 1;
+  text-align: center;
 }
 
 .competitions__chips {
+  position: relative;
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 0.5rem;
   min-width: 0;
   margin: 0;
   padding: 0;
   border: 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
 }
 
-.competitions__legend {
+.competitions__chips::-webkit-scrollbar {
+  display: none;
+}
+
+.visually-hidden {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -113,6 +124,7 @@ button {
 }
 
 .competitions__chip {
+  flex: none;
   padding: 0.55rem 0.8rem;
   border: 1px solid var(--color-border);
   border-radius: 999px;
@@ -120,6 +132,7 @@ button {
   color: var(--color-text);
   font-size: 0.9rem;
   line-height: 1.4rem;
+  white-space: nowrap;
   cursor: pointer;
 }
 
@@ -153,6 +166,17 @@ button {
 
 .competitions__round-nav {
   align-items: center;
+}
+
+@media (max-width: 600px) {
+  .competitions__round-nav {
+    gap: 0.25rem;
+  }
+
+  .competitions__round-button {
+    min-width: 40px;
+    font-size: 1.6rem;
+  }
 }
 
 .competitions__chip--active {
@@ -302,11 +326,23 @@ a.game-card--highlighted:hover {
   color: var(--color-text-muted);
   font-size: 0.8rem;
   text-align: center;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
 
 .game-card__venue strong {
   font-size: 1rem;
+}
+
+@media (max-width: 600px) {
+  .game-card__venue {
+    padding: 0.4rem 0.3rem;
+    font-size: 0.65rem;
+  }
+
+  .game-card__venue strong {
+    font-size: 0.85rem;
+  }
 }
 
 a.game-card__venue {

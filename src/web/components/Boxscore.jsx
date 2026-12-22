@@ -1,4 +1,7 @@
+import { Link } from 'react-router-dom';
 import { boxscoreTotals, formatPlayed, formatPlusMinus, playerPoints, sortByJersey } from '../lib/boxscore.js';
+
+const playerFiles = import.meta.glob('../../data/players/*.json', { import: 'default' });
 
 export default function Boxscore({ players, clubName }) {
   if (!players) return <p className="tabs__placeholder">Estadísticas no disponibles.</p>;
@@ -22,7 +25,13 @@ export default function Boxscore({ players, clubName }) {
           {sortByJersey(players).map((player, index) => (
             // biome-ignore lint/suspicious/noArrayIndexKey: Jerseys can repeat and these rows have no local state.
             <tr key={index}>
-              <th scope="row">{player.jersey}</th>
+              <th scope="row">
+                {player.id != null && playerFiles[`../../data/players/${player.id}.json`] ? (
+                  <Link to={`/player/${player.id}`}>{player.jersey}</Link>
+                ) : (
+                  player.jersey
+                )}
+              </th>
               <td>{formatPlayed(player.msPlayed)}</td>
               <td>{playerPoints(player)}</td>
               <td>{player.efficiency}</td>

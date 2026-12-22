@@ -1,6 +1,7 @@
 // @vitest-environment jsdom
 
 import { render, screen, within } from '@testing-library/react';
+import { MemoryRouter } from 'react-router-dom';
 import { expect, test } from 'vitest';
 import Boxscore from './Boxscore.jsx';
 
@@ -59,4 +60,28 @@ test('renders an empty team with zero totals', () => {
       .getAllByRole('cell')
       .map((cell) => cell.textContent),
   ).toEqual(['', '0', '0', '']);
+});
+
+test('links only players with an available history', () => {
+  const stats = {
+    msPlayed: 0,
+    freeThrows: { made: 0 },
+    twoPointers: { made: 0 },
+    threePointers: { made: 0 },
+    efficiency: 0,
+    plusMinus: 0,
+  };
+  render(
+    <MemoryRouter>
+      <Boxscore
+        clubName="Alcobendas"
+        players={[
+          { ...stats, id: 619393, jersey: '4' },
+          { ...stats, id: 999999999, jersey: '10' },
+        ]}
+      />
+    </MemoryRouter>,
+  );
+  expect(screen.getByRole('link', { name: '4' })).toHaveAttribute('href', '/player/619393');
+  expect(screen.queryByRole('link', { name: '10' })).not.toBeInTheDocument();
 });

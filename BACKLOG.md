@@ -15,6 +15,7 @@
 
 ## Done list
 
+- 2026-12-22: web: competiciones en móvil: filtros con emoji y chips cortos en una fila deslizable; pabellón con fuente más pequeña
 - 2026-12-22: describir en un documento cómo encontrar partidos ya jugados de un equipo
 - 2026-12-21: describir en un documento cómo buscar equipos (docs/guides/search-team.md)
 - 2026-12-07: data: volver a poner el guion en los slugs de los equipos que lo tenían (real-madrid, san-jorge)

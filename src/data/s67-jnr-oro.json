@@ -219,7 +219,7 @@
               "games": [
                 {
                   "id": "4C006D0047004D00480038005A0044003000650078007A0073004A004F0044006B00440058007A00380051003D003D00",
-                  "date": "2027-01-10T17:00:00Z",
+                  "date": "2027-01-10T12:30:00Z",
                   "venue": "antela",
                   "home": {
                     "slug": "alcobendas",
@@ -227,6 +227,25 @@
                   },
                   "away": {
                     "slug": "distrito-jnr",
+                    "score": null
+                  },
+                  "downloaded": false
+                }
+              ]
+            },
+            {
+              "id": "j02",
+              "games": [
+                {
+                  "id": "48005300490031004D006400680043007300750064004B007900370078004C0038003500480063004D0077003D003D00",
+                  "date": "2027-01-17T00:00:00Z",
+                  "venue": "arroyo",
+                  "home": {
+                    "slug": "fuenlabrada",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "alcobendas",
                     "score": null
                   },
                   "downloaded": false

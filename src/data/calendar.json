@@ -1545,21 +1545,6 @@
     }
   },
   {
-    "slug": "s67-kdt-oro-f2-gd-j01-alcobendas-b-alcobendas",
-    "date": "2027-01-09T15:00:00Z",
-    "venue": "ferrandiz",
-    "category": "Cadete Masculino LIGA AHORRAMAS",
-    "played": false,
-    "home": {
-      "club": "alcobendas-b",
-      "score": null
-    },
-    "away": {
-      "club": "alcobendas",
-      "score": null
-    }
-  },
-  {
     "slug": "s67-kdt-oro-f2-ga-j01-zentro-real-madrid",
     "date": "2027-01-10T00:00:00Z",
     "venue": "diaz-miguel",
@@ -1650,8 +1635,23 @@
     }
   },
   {
+    "slug": "s67-kdt-oro-f2-gd-j01-alcobendas-b-alcobendas",
+    "date": "2027-01-10T10:30:00Z",
+    "venue": "antela",
+    "category": "Cadete Masculino LIGA AHORRAMAS",
+    "played": false,
+    "home": {
+      "club": "alcobendas-b",
+      "score": null
+    },
+    "away": {
+      "club": "alcobendas",
+      "score": null
+    }
+  },
+  {
     "slug": "s67-jnr-oro-f2-gc-j01-alcobendas-distrito-jnr",
-    "date": "2027-01-10T17:00:00Z",
+    "date": "2027-01-10T12:30:00Z",
     "venue": "antela",
     "category": "Junior Masculino LIGA AHORRAMAS",
     "played": false,
@@ -1766,6 +1766,81 @@
     },
     "away": {
       "club": "alcobendas-b",
+      "score": null
+    }
+  },
+  {
+    "slug": "s67-kdt-oro-f2-ga-j02-sba-zentro",
+    "date": "2027-01-16T13:00:00Z",
+    "venue": "sba",
+    "category": "Cadete Masculino LIGA AHORRAMAS",
+    "played": false,
+    "home": {
+      "club": "sba",
+      "score": null
+    },
+    "away": {
+      "club": "zentro",
+      "score": null
+    }
+  },
+  {
+    "slug": "s67-kdt-oro-f2-gd-j02-sba-b-alcala",
+    "date": "2027-01-16T15:00:00Z",
+    "venue": "sba",
+    "category": "Cadete Masculino LIGA AHORRAMAS",
+    "played": false,
+    "home": {
+      "club": "sba-b",
+      "score": null
+    },
+    "away": {
+      "club": "alcala",
+      "score": null
+    }
+  },
+  {
+    "slug": "s67-kdt-oro-f2-gb-j02-alcorcon-laso-b",
+    "date": "2027-01-17T00:00:00Z",
+    "venue": "canaleja",
+    "category": "Cadete Masculino LIGA AHORRAMAS",
+    "played": false,
+    "home": {
+      "club": "alcorcon",
+      "score": null
+    },
+    "away": {
+      "club": "laso-b",
+      "score": null
+    }
+  },
+  {
+    "slug": "s67-kdt-oro-f2-gc-j02-zentro-b-torrelodones",
+    "date": "2027-01-17T00:00:00Z",
+    "venue": "diaz-miguel",
+    "category": "Cadete Masculino LIGA AHORRAMAS",
+    "played": false,
+    "home": {
+      "club": "zentro-b",
+      "score": null
+    },
+    "away": {
+      "club": "torrelodones",
+      "score": null
+    }
+  },
+  {
+    "slug": "s67-jnr-oro-f2-gc-j02-fuenlabrada-alcobendas",
+    "date": "2027-01-17T00:00:00Z",
+    "venue": "arroyo",
+    "category": "Junior Masculino LIGA AHORRAMAS",
+    "played": false,
+    "home": {
+      "club": "fuenlabrada",
+      "score": null
+    },
+    "away": {
+      "club": "alcobendas",
       "score": null
     }
   }

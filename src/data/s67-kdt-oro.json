@@ -1242,6 +1242,20 @@
                     "score": null
                   },
                   "downloaded": false
+                },
+                {
+                  "id": "4C0034006100760065005800340062006C00460077004F0066004C00680053003800540049004800360077003D003D00",
+                  "date": "2027-01-16T13:00:00Z",
+                  "venue": "sba",
+                  "home": {
+                    "slug": "sba",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "zentro",
+                    "score": null
+                  },
+                  "downloaded": false
                 }
               ]
             }
@@ -1324,6 +1338,20 @@
                   },
                   "away": {
                     "slug": "real-madrid-b",
+                    "score": null
+                  },
+                  "downloaded": false
+                },
+                {
+                  "id": "660057002B0056003300370050003800350038004E0061005000540042004B004100450044003200340077003D003D00",
+                  "date": "2027-01-17T00:00:00Z",
+                  "venue": "canaleja",
+                  "home": {
+                    "slug": "alcorcon",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "laso-b",
                     "score": null
                   },
                   "downloaded": false
@@ -1412,6 +1440,20 @@
                     "score": null
                   },
                   "downloaded": false
+                },
+                {
+                  "id": "6200710066004C0035006B00410030006B00440032007200440041006900650076007500730052006D0067003D003D00",
+                  "date": "2027-01-17T00:00:00Z",
+                  "venue": "diaz-miguel",
+                  "home": {
+                    "slug": "zentro-b",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "torrelodones",
+                    "score": null
+                  },
+                  "downloaded": false
                 }
               ]
             }
@@ -1438,20 +1480,6 @@
                   "downloaded": false
                 },
                 {
-                  "id": "75003500300037005A005100350063006F0052003200640038005A004A0079006E0076006C0065002F0051003D003D00",
-                  "date": "2027-01-09T15:00:00Z",
-                  "venue": "ferrandiz",
-                  "home": {
-                    "slug": "alcobendas-b",
-                    "score": null
-                  },
-                  "away": {
-                    "slug": "alcobendas",
-                    "score": null
-                  },
-                  "downloaded": false
-                },
-                {
                   "id": "32005000640065006F00660063006B0078006C002F0078007400340053006A005700760048003300580077003D003D00",
                   "date": "2027-01-10T00:00:00Z",
                   "venue": "canoe",
@@ -1461,6 +1489,20 @@
                   },
                   "away": {
                     "slug": "sba-b",
+                    "score": null
+                  },
+                  "downloaded": false
+                },
+                {
+                  "id": "75003500300037005A005100350063006F0052003200640038005A004A0079006E0076006C0065002F0051003D003D00",
+                  "date": "2027-01-10T10:30:00Z",
+                  "venue": "antela",
+                  "home": {
+                    "slug": "alcobendas-b",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "alcobendas",
                     "score": null
                   },
                   "downloaded": false
@@ -1480,6 +1522,20 @@
                   },
                   "away": {
                     "slug": "alcobendas-b",
+                    "score": null
+                  },
+                  "downloaded": false
+                },
+                {
+                  "id": "42005400450041005A005200470036003300690034006F00750030003600660048006E0059006B00530041003D003D00",
+                  "date": "2027-01-16T15:00:00Z",
+                  "venue": "sba",
+                  "home": {
+                    "slug": "sba-b",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "alcala",
                     "score": null
                   },
                   "downloaded": false

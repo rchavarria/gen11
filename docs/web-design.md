@@ -6,8 +6,9 @@ sus datos, consulta el [README](../README.md).
 
 ## Privacidad
 
-La interfaz identifica a los jugadores por dorsal y no muestra nombres de jugadores
-ni de entrenadores. Los JSON de partido incluyen identificadores numéricos de
+La interfaz muestra los dorsales y, para jugadores con historial, nombres
+simplificados; no muestra nombres completos de jugadores ni de entrenadores.
+Los nombres simplificados no garantizan anonimato. Los JSON de partido incluyen identificadores numéricos de
 jugadores cuando están disponibles; son públicos y permiten correlacionar sus
 partidos. El calendario omite el `id` del partido, pero el JSON público de detalle
 lo conserva aunque no se muestre en pantalla. `noindex, nofollow` y
@@ -72,6 +73,22 @@ de inicio. Otras URL HTTP(S) se muestran como enlace.
 
 Las pestañas no cambian la URL. Para volver a la lista se usa «Atrás» del navegador.
 También quedan pendientes el filtro por categoría y más columnas de estadísticas.
+
+## Jugador · `/#/player/:id`
+
+Los dorsales con historial generado enlazan a su página. Muestra el nombre
+simplificado, número de partidos registrados, promedios y porcentajes de tiro
+calculados sobre los partidos disponibles. La tabla, ordenada por fecha
+descendente, incluye fecha con enlace al partido, competición, rival, minutos
+y puntos. Si no puede determinarse el rival, se indica como desconocido.
+
+Bajo la cabecera hay filtros de temporada y competición (chips con opción
+«Todas»), que se muestran solo si hay más de una opción. Ambos se deducen del
+prefijo del slug del partido cruzado con `competitions.json`; la competición se
+agrupa por categoría, de modo que una misma categoría reúne varias temporadas.
+Las opciones de competición dependen de la temporada elegida. La selección se
+guarda en la URL (`?t=s67&c=<categoría>`) y filtra resumen y tabla; la cabecera
+mantiene el total de partidos.
 
 ### Pestaña Jugada a jugada
 

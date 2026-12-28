@@ -2,9 +2,6 @@
 
 ## To Do list
 
-- web: players: crear una página de detalle de jugador (boxscore, estadísticas y partidos jugados)
-  - partidos jugados
-  - estadísticas de los partidos?
 - encima de la tabla de clasificación, poner un enlace al FMB calendario, jornadas y clasificación???
 - web: games vs players: relacionar ambos, desde partidos apuntar a jugadores, desde jugadores apuntar a partidos
 - web: play-by-play: mostrar el número de faltas cometidas que lleva cada jugador
@@ -15,6 +12,7 @@
 
 ## Done list
 
+- 2026-12-28: web: players: crear una página de detalle de jugador (boxscore, estadísticas y partidos jugados)
 - 2026-12-22: web: competiciones en móvil: filtros con emoji y chips cortos en una fila deslizable; pabellón con fuente más pequeña
 - 2026-12-22: describir en un documento cómo encontrar partidos ya jugados de un equipo
 - 2026-12-21: describir en un documento cómo buscar equipos (docs/guides/search-team.md)

@@ -126,8 +126,9 @@ export function formatWeek({ start, end }) {
   return `${short(a)} – ${short(b)}`;
 }
 
-/** "sáb 18 oct" */
-export function formatDay(iso) {
+/** "sáb 18 oct", or "18 oct" without the weekday. */
+export function formatDay(iso, { weekday = true } = {}) {
   const d = parseIsoDate(iso);
-  return `${WEEKDAYS[d.getDay()]} ${d.getDate()} ${MONTHS[d.getMonth()].slice(0, 3)}`;
+  const day = `${d.getDate()} ${MONTHS[d.getMonth()].slice(0, 3)}`;
+  return weekday ? `${WEEKDAYS[d.getDay()]} ${day}` : day;
 }

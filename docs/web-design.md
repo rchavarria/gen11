@@ -77,18 +77,21 @@ También quedan pendientes el filtro por categoría y más columnas de estadíst
 ## Jugador · `/#/player/:id`
 
 Los dorsales con historial generado enlazan a su página. Muestra el nombre
-simplificado, número de partidos registrados, promedios y porcentajes de tiro
+simplificado y, en el resumen, el número de partidos, promedios y porcentajes de tiro
 calculados sobre los partidos disponibles. La tabla, ordenada por fecha
-descendente, incluye fecha con enlace al partido, competición, rival, minutos
-y puntos. Si no puede determinarse el rival, se indica como desconocido.
+descendente, incluye fecha, rival con enlace al partido, minutos y puntos.
+Si no puede determinarse el rival, se indica como desconocido.
+El resumen organiza las estadísticas en dos filas de cuatro: puntos, minutos,
+más/menos y valoración; tiros libres, tiros de 2, triples y faltas cometidas /
+recibidas. Las faltas y el más/menos son promedios por partido.
 
 Bajo la cabecera hay filtros de temporada y competición (chips con opción
 «Todas»), que se muestran solo si hay más de una opción. Ambos se deducen del
 prefijo del slug del partido cruzado con `competitions.json`; la competición se
 agrupa por categoría, de modo que una misma categoría reúne varias temporadas.
 Las opciones de competición dependen de la temporada elegida. La selección se
-guarda en la URL (`?t=s67&c=<categoría>`) y filtra resumen y tabla; la cabecera
-mantiene el total de partidos.
+guarda en la URL (`?t=s67&c=<categoría>`) y filtra resumen y tabla; el resumen
+muestra el número de partidos filtrados sobre el total cuando corresponde.
 
 ### Pestaña Jugada a jugada
 

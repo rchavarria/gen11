@@ -14,6 +14,8 @@ const { player, detail } = vi.hoisted(() => {
     threePointers: { made: 1, attempted: 2 },
     rebounds: { defensive: 2, offensive: 1 },
     assists: 2,
+    plusMinus: -2,
+    fouls: { committed: 1, received: 4 },
     efficiency: 8,
   };
   return {
@@ -22,7 +24,7 @@ const { player, detail } = vi.hoisted(() => {
       name: 'He Ma, Al',
       games: [
         { ...stats, slug: 's67-jnr-oro-f1-g1-j01-sbajnr-alcobendas' },
-        { ...stats, slug: 'missing-game' },
+        { ...stats, slug: 'missing-game', plusMinus: 4, fouls: { committed: 4, received: 2 } },
       ],
     },
     detail: {
@@ -69,18 +71,41 @@ function renderPage(id = '619393', search = '') {
 test('shows summary and linked games, including games without details', async () => {
   renderPage();
   expect(await screen.findByRole('heading', { name: 'He Ma, Al' })).toBeInTheDocument();
-  expect(screen.getByText('2 partidos registrados')).toBeInTheDocument();
   const summary = screen.getByRole('region', { name: 'Resumen' });
+  expect(within(summary).getByText('2 partidos registrados')).toBeInTheDocument();
+  expect([...summary.querySelectorAll('dt')].map((label) => label.textContent)).toEqual([
+    'Puntos',
+    'Minutos',
+    'Más/menos',
+    'Valoración',
+    'Tiros libres',
+    'Tiros de 2',
+    'Triples',
+    'Faltas (com. / rec.)',
+  ]);
+  expect(screen.getByRole('heading', { name: 'He Ma, Al' }).parentElement).not.toHaveTextContent('partidos');
   expect(within(summary).getByText('Puntos').nextElementSibling).toHaveTextContent('8');
+  expect(within(summary).getByText('Más/menos').nextElementSibling).toHaveTextContent('1');
+  expect(within(summary).getByText('Faltas (com. / rec.)').nextElementSibling).toHaveTextContent('2,5 / 3');
   expect(within(summary).getByText('10:00')).toBeInTheDocument();
   expect(within(summary).getAllByText('50 %')).toHaveLength(3);
   const rows = within(screen.getByRole('table')).getAllByRole('row');
   expect(rows).toHaveLength(3);
-  expect(within(rows[1]).getByRole('link')).toHaveAttribute('href', '/game/s67-jnr-oro-f1-g1-j01-sbajnr-alcobendas');
-  expect(within(rows[1]).getByText('Júnior')).toBeInTheDocument();
+  expect(
+    within(rows[0])
+      .getAllByRole('columnheader')
+      .map((header) => header.textContent),
+  ).toEqual(['Fecha', 'Rival', 'Min', 'Pts']);
+  expect(within(rows[1]).getByRole('rowheader')).toHaveTextContent(/^20 sep 2026$/);
+  expect(within(rows[1]).getByRole('link', { name: 'Rival de prueba' })).toHaveAttribute(
+    'href',
+    '/game/s67-jnr-oro-f1-g1-j01-sbajnr-alcobendas',
+  );
+  expect(within(rows[1]).getAllByRole('cell')).toHaveLength(3);
   expect(within(rows[1]).getByText('Rival de prueba')).toBeInTheDocument();
   expect(within(rows[1]).getByText('8')).toBeInTheDocument();
   expect(within(rows[2]).getByText('Desconocido')).toBeInTheDocument();
+  expect(within(rows[2]).queryByRole('link')).not.toBeInTheDocument();
 });
 
 test('does not guess the opponent when both teams contain the player', async () => {
@@ -112,23 +137,33 @@ test('calculates shooting percentages from total attempts and handles no attempt
 });
 
 test('filters summary and games by season and competition', async () => {
-  player.games.push({ ...player.games[0], slug: 's56-kdt-oro-f1-g1-j01-a-b', efficiency: 2, assists: 0 });
+  player.games.push({
+    ...player.games[0],
+    slug: 's56-kdt-oro-f1-g1-j01-a-b',
+    efficiency: 2,
+    plusMinus: -8,
+    fouls: { committed: 0, received: 2 },
+  });
   try {
     renderPage('619393', '?t=s56');
     await screen.findByRole('heading', { name: 'He Ma, Al' });
-    expect(screen.getByText('3 partidos registrados')).toBeInTheDocument();
+    expect(within(screen.getByRole('region', { name: 'Resumen' })).getByText('1 de 3 partidos')).toBeInTheDocument();
     const season = screen.getByRole('group', { name: 'Temporada' });
     expect(within(season).getByRole('button', { name: '25/26' })).toHaveAttribute('aria-pressed', 'true');
     expect(screen.queryByRole('group', { name: 'Competición' })).not.toBeInTheDocument();
     expect(screen.getByText('Valoración').nextElementSibling).toHaveTextContent('2');
+    expect(screen.getByText('Más/menos').nextElementSibling).toHaveTextContent('-8');
+    expect(screen.getByText('Faltas (com. / rec.)').nextElementSibling).toHaveTextContent('0 / 2');
     let rows = within(screen.getByRole('table')).getAllByRole('row');
     expect(rows).toHaveLength(2);
-    expect(within(rows[1]).getByText('Cadete')).toBeInTheDocument();
+    expect(within(rows[1]).getByText('Desconocido')).toBeInTheDocument();
 
     fireEvent.click(within(season).getByRole('button', { name: 'Todas' }));
     fireEvent.click(within(screen.getByRole('group', { name: 'Competición' })).getByRole('button', { name: 'Júnior' }));
     expect(screen.getByText(/1 de 3 partidos/)).toBeInTheDocument();
     expect(screen.getByText('Valoración').nextElementSibling).toHaveTextContent('8');
+    expect(screen.getByText('Más/menos').nextElementSibling).toHaveTextContent('-2');
+    expect(screen.getByText('Faltas (com. / rec.)').nextElementSibling).toHaveTextContent('1 / 4');
     rows = within(screen.getByRole('table')).getAllByRole('row');
     expect(rows).toHaveLength(2);
     expect(within(rows[1]).getByText('Rival de prueba')).toBeInTheDocument();

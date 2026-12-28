@@ -99,7 +99,6 @@ function PlayerDetail({ player, details }) {
     <article className="game-detail player-detail">
       <header className="game-detail__header">
         <h1>{player.name}</h1>
-        <p>{total === 1 ? '1 partido registrado' : `${total} partidos registrados`}</p>
       </header>
       {(seasons.length > 1 || categories.length > 1) && (
         <section className="player-detail__filters" aria-label="Filtros">
@@ -119,9 +118,13 @@ function PlayerDetail({ player, details }) {
       <section aria-labelledby="player-summary">
         <h2 id="player-summary">Resumen</h2>
         <p>
-          {count === total ? '' : `${count} de ${total} partidos. `}
-          Promedios por partido; porcentajes sobre el total de intentos.
+          {count === total
+            ? total === 1
+              ? '1 partido registrado'
+              : `${total} partidos registrados`
+            : `${count} de ${total} partidos`}
         </p>
+        <p>Promedios por partido; porcentajes sobre el total de intentos.</p>
         <dl className="player-detail__summary">
           <div>
             <dt>Puntos</dt>
@@ -132,12 +135,8 @@ function PlayerDetail({ player, details }) {
             <dd>{count ? formatPlayed(sum((game) => game.msPlayed) / count) : '–'}</dd>
           </div>
           <div>
-            <dt>Rebotes</dt>
-            <dd>{average((game) => game.rebounds.defensive + game.rebounds.offensive)}</dd>
-          </div>
-          <div>
-            <dt>Asistencias</dt>
-            <dd>{average((game) => game.assists)}</dd>
+            <dt>Más/menos</dt>
+            <dd>{average((game) => game.plusMinus)}</dd>
           </div>
           <div>
             <dt>Valoración</dt>
@@ -155,6 +154,12 @@ function PlayerDetail({ player, details }) {
             <dt>Triples</dt>
             <dd>{percentage('threePointers')}</dd>
           </div>
+          <div>
+            <dt>Faltas (com. / rec.)</dt>
+            <dd>
+              {average((game) => game.fouls.committed)} / {average((game) => game.fouls.received)}
+            </dd>
+          </div>
         </dl>
       </section>
       <section aria-labelledby="player-games">
@@ -168,7 +173,6 @@ function PlayerDetail({ player, details }) {
               <thead>
                 <tr>
                   <th scope="col">Fecha</th>
-                  <th scope="col">Competición</th>
                   <th scope="col">Rival</th>
                   <th scope="col">Min</th>
                   <th scope="col">Pts</th>
@@ -179,16 +183,21 @@ function PlayerDetail({ player, details }) {
                   <tr key={game.slug}>
                     <th scope="row">
                       {game.detail ? (
-                        <Link to={`/game/${game.slug}`}>
-                          {formatDay(gameDay(new Date(game.detail.date)))}{' '}
+                        <>
+                          {formatDay(gameDay(new Date(game.detail.date)), { weekday: false })}{' '}
                           {gameDay(new Date(game.detail.date)).slice(0, 4)}
-                        </Link>
+                        </>
                       ) : (
                         '–'
                       )}
                     </th>
-                    <td>{game.category ?? '–'}</td>
-                    <td>{game.detail ? opponent(game.detail, player.id) : 'Desconocido'}</td>
+                    <td>
+                      {game.detail ? (
+                        <Link to={`/game/${game.slug}`}>{opponent(game.detail, player.id)}</Link>
+                      ) : (
+                        'Desconocido'
+                      )}
+                    </td>
                     <td>{formatPlayed(game.msPlayed)}</td>
                     <td>{playerPoints(game)}</td>
                   </tr>

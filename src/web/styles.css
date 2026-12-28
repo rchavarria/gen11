@@ -644,6 +644,10 @@ a.game-card__venue:hover {
   overflow-x: auto;
 }
 
+.player-detail .game-detail__header h1 {
+  font-size: 2rem;
+}
+
 .player-detail h2 {
   margin-top: 1.5rem;
   font-size: 1rem;
@@ -665,7 +669,7 @@ a.game-card__venue:hover {
 
 .player-detail__summary {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0.75rem;
 }
 
@@ -678,6 +682,7 @@ a.game-card__venue:hover {
 .player-detail__summary dt {
   color: var(--color-text-muted);
   font-size: 0.85rem;
+  overflow-wrap: anywhere;
 }
 
 .player-detail__summary dd {

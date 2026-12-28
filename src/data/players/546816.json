@@ -1,0 +1,216 @@
+{
+  "id": 546816,
+  "name": "Sh, Pl",
+  "games": [
+    {
+      "slug": "s67-kdt-oro-f1-g2-j02-laso-zentro",
+      "jersey": "11",
+      "msPlayed": 1563857,
+      "starter": true,
+      "freeThrows": {
+        "made": 2,
+        "attempted": 5
+      },
+      "twoPointers": {
+        "made": 7,
+        "attempted": 13
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 0
+      },
+      "rebounds": {
+        "defensive": 8,
+        "offensive": 6
+      },
+      "assists": 0,
+      "turnovers": 4,
+      "steals": 0,
+      "blocks": {
+        "made": 5,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 4,
+        "received": 4
+      },
+      "plusMinus": 11,
+      "efficiency": 22
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j03-torrelodones-laso",
+      "jersey": "11",
+      "msPlayed": 1364504,
+      "starter": true,
+      "freeThrows": {
+        "made": 3,
+        "attempted": 8
+      },
+      "twoPointers": {
+        "made": 4,
+        "attempted": 10
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 0
+      },
+      "rebounds": {
+        "defensive": 4,
+        "offensive": 6
+      },
+      "assists": 1,
+      "turnovers": 3,
+      "steals": 0,
+      "blocks": {
+        "made": 0,
+        "received": 1
+      },
+      "fouls": {
+        "committed": 5,
+        "received": 8
+      },
+      "plusMinus": -12,
+      "efficiency": 10
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j05-laso-estudiantes",
+      "jersey": "11",
+      "msPlayed": 1554852,
+      "starter": true,
+      "freeThrows": {
+        "made": 4,
+        "attempted": 7
+      },
+      "twoPointers": {
+        "made": 12,
+        "attempted": 17
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 0
+      },
+      "rebounds": {
+        "defensive": 8,
+        "offensive": 8
+      },
+      "assists": 1,
+      "turnovers": 2,
+      "steals": 0,
+      "blocks": {
+        "made": 4,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 1,
+        "received": 4
+      },
+      "plusMinus": 18,
+      "efficiency": 42
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j06-laso-alcorcon",
+      "jersey": "10",
+      "msPlayed": 613735,
+      "starter": true,
+      "freeThrows": {
+        "made": 2,
+        "attempted": 2
+      },
+      "twoPointers": {
+        "made": 6,
+        "attempted": 10
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 0
+      },
+      "rebounds": {
+        "defensive": 3,
+        "offensive": 4
+      },
+      "assists": 0,
+      "turnovers": 0,
+      "steals": 0,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 1,
+        "received": 2
+      },
+      "plusMinus": 7,
+      "efficiency": 18
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j07-zentro-laso",
+      "jersey": "11",
+      "msPlayed": 1578285,
+      "starter": true,
+      "freeThrows": {
+        "made": 4,
+        "attempted": 8
+      },
+      "twoPointers": {
+        "made": 9,
+        "attempted": 11
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 0
+      },
+      "rebounds": {
+        "defensive": 8,
+        "offensive": 7
+      },
+      "assists": 0,
+      "turnovers": 7,
+      "steals": 2,
+      "blocks": {
+        "made": 3,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 4,
+        "received": 4
+      },
+      "plusMinus": -4,
+      "efficiency": 29
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j08-laso-torrelodones",
+      "jersey": "11",
+      "msPlayed": 1335392,
+      "starter": true,
+      "freeThrows": {
+        "made": 4,
+        "attempted": 6
+      },
+      "twoPointers": {
+        "made": 7,
+        "attempted": 12
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 0
+      },
+      "rebounds": {
+        "defensive": 8,
+        "offensive": 5
+      },
+      "assists": 0,
+      "turnovers": 1,
+      "steals": 2,
+      "blocks": {
+        "made": 1,
+        "received": 1
+      },
+      "fouls": {
+        "committed": 2,
+        "received": 4
+      },
+      "plusMinus": 15,
+      "efficiency": 27
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": 660918,
+  "name": "Ra Us, Di Al",
+  "games": [
+    {
+      "slug": "s67-kdt-oro-f1-g1-j07-distrito-san-jorge",
+      "jersey": "25",
+      "msPlayed": 379364,
+      "starter": false,
+      "freeThrows": {
+        "made": 0,
+        "attempted": 0
+      },
+      "twoPointers": {
+        "made": 1,
+        "attempted": 1
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 1
+      },
+      "rebounds": {
+        "defensive": 0,
+        "offensive": 0
+      },
+      "assists": 0,
+      "turnovers": 6,
+      "steals": 2,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 1,
+        "received": 0
+      },
+      "plusMinus": -16,
+      "efficiency": -4
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g1-j08-san-jorge-real-madrid",
+      "jersey": "25",
+      "msPlayed": 1025577,
+      "starter": false,
+      "freeThrows": {
+        "made": 0,
+        "attempted": 0
+      },
+      "twoPointers": {
+        "made": 2,
+        "attempted": 5
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 3
+      },
+      "rebounds": {
+        "defensive": 4,
+        "offensive": 1
+      },
+      "assists": 2,
+      "turnovers": 0,
+      "steals": 0,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 1,
+        "received": 2
+      },
+      "plusMinus": 3,
+      "efficiency": 6
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g1-j09-sba-san-jorge",
+      "jersey": "25",
+      "msPlayed": 1121792,
+      "starter": false,
+      "freeThrows": {
+        "made": 0,
+        "attempted": 0
+      },
+      "twoPointers": {
+        "made": 1,
+        "attempted": 2
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 2
+      },
+      "rebounds": {
+        "defensive": 1,
+        "offensive": 0
+      },
+      "assists": 1,
+      "turnovers": 1,
+      "steals": 2,
+      "blocks": {
+        "made": 1,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 4,
+        "received": 0
+      },
+      "plusMinus": -7,
+      "efficiency": -1
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g1-j10-san-jorge-fuenlabrada",
+      "jersey": "25",
+      "msPlayed": 1047938,
+      "starter": false,
+      "freeThrows": {
+        "made": 0,
+        "attempted": 0
+      },
+      "twoPointers": {
+        "made": 1,
+        "attempted": 3
+      },
+      "threePointers": {
+        "made": 3,
+        "attempted": 6
+      },
+      "rebounds": {
+        "defensive": 1,
+        "offensive": 1
+      },
+      "assists": 2,
+      "turnovers": 3,
+      "steals": 3,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 1,
+        "received": 2
+      },
+      "plusMinus": -12,
+      "efficiency": 11
+    }
+  ]
+}

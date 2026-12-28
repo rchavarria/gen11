@@ -1,0 +1,356 @@
+{
+  "id": 58560,
+  "name": "Co Ma, Se",
+  "games": [
+    {
+      "slug": "s67-kdt-oro-f1-g1-j01-distrito-fuenlabrada",
+      "jersey": "19",
+      "msPlayed": 1661150,
+      "starter": true,
+      "freeThrows": {
+        "made": 5,
+        "attempted": 10
+      },
+      "twoPointers": {
+        "made": 5,
+        "attempted": 10
+      },
+      "threePointers": {
+        "made": 3,
+        "attempted": 6
+      },
+      "rebounds": {
+        "defensive": 2,
+        "offensive": 0
+      },
+      "assists": 3,
+      "turnovers": 3,
+      "steals": 2,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 2,
+        "received": 6
+      },
+      "plusMinus": 55,
+      "efficiency": 19
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g1-j02-san-jorge-distrito",
+      "jersey": "19",
+      "msPlayed": 1333571,
+      "starter": true,
+      "freeThrows": {
+        "made": 6,
+        "attempted": 7
+      },
+      "twoPointers": {
+        "made": 5,
+        "attempted": 10
+      },
+      "threePointers": {
+        "made": 3,
+        "attempted": 3
+      },
+      "rebounds": {
+        "defensive": 3,
+        "offensive": 0
+      },
+      "assists": 9,
+      "turnovers": 2,
+      "steals": 6,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 3,
+        "received": 5
+      },
+      "plusMinus": 54,
+      "efficiency": 37
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g1-j03-canoe-distrito",
+      "jersey": "19",
+      "msPlayed": 1353409,
+      "starter": true,
+      "freeThrows": {
+        "made": 6,
+        "attempted": 6
+      },
+      "twoPointers": {
+        "made": 3,
+        "attempted": 9
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 1
+      },
+      "rebounds": {
+        "defensive": 2,
+        "offensive": 2
+      },
+      "assists": 7,
+      "turnovers": 0,
+      "steals": 2,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 2,
+        "received": 4
+      },
+      "plusMinus": 42,
+      "efficiency": 20
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g1-j04-distrito-real-madrid",
+      "jersey": "19",
+      "msPlayed": 1530796,
+      "starter": true,
+      "freeThrows": {
+        "made": 4,
+        "attempted": 4
+      },
+      "twoPointers": {
+        "made": 2,
+        "attempted": 8
+      },
+      "threePointers": {
+        "made": 1,
+        "attempted": 6
+      },
+      "rebounds": {
+        "defensive": 2,
+        "offensive": 0
+      },
+      "assists": 3,
+      "turnovers": 2,
+      "steals": 1,
+      "blocks": {
+        "made": 1,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 4,
+        "received": 3
+      },
+      "plusMinus": 3,
+      "efficiency": 4
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g1-j05-sba-distrito",
+      "jersey": "19",
+      "msPlayed": 1913656,
+      "starter": true,
+      "freeThrows": {
+        "made": 4,
+        "attempted": 8
+      },
+      "twoPointers": {
+        "made": 3,
+        "attempted": 5
+      },
+      "threePointers": {
+        "made": 1,
+        "attempted": 2
+      },
+      "rebounds": {
+        "defensive": 7,
+        "offensive": 0
+      },
+      "assists": 12,
+      "turnovers": 2,
+      "steals": 2,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 0,
+        "received": 10
+      },
+      "plusMinus": 19,
+      "efficiency": 35
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g1-j06-fuenlabrada-distrito",
+      "jersey": "19",
+      "msPlayed": 1245157,
+      "starter": true,
+      "freeThrows": {
+        "made": 5,
+        "attempted": 5
+      },
+      "twoPointers": {
+        "made": 4,
+        "attempted": 5
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 0
+      },
+      "rebounds": {
+        "defensive": 3,
+        "offensive": 0
+      },
+      "assists": 5,
+      "turnovers": 1,
+      "steals": 2,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 2,
+        "received": 8
+      },
+      "plusMinus": 41,
+      "efficiency": 27
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g1-j07-distrito-san-jorge",
+      "jersey": "19",
+      "msPlayed": 1039977,
+      "starter": true,
+      "freeThrows": {
+        "made": 3,
+        "attempted": 4
+      },
+      "twoPointers": {
+        "made": 3,
+        "attempted": 4
+      },
+      "threePointers": {
+        "made": 1,
+        "attempted": 1
+      },
+      "rebounds": {
+        "defensive": 4,
+        "offensive": 2
+      },
+      "assists": 5,
+      "turnovers": 2,
+      "steals": 1,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 1,
+        "received": 5
+      },
+      "plusMinus": 27,
+      "efficiency": 24
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g1-j08-distrito-canoe",
+      "jersey": "19",
+      "msPlayed": 1079313,
+      "starter": true,
+      "freeThrows": {
+        "made": 2,
+        "attempted": 2
+      },
+      "twoPointers": {
+        "made": 4,
+        "attempted": 5
+      },
+      "threePointers": {
+        "made": 1,
+        "attempted": 2
+      },
+      "rebounds": {
+        "defensive": 1,
+        "offensive": 0
+      },
+      "assists": 2,
+      "turnovers": 0,
+      "steals": 3,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 2,
+        "received": 1
+      },
+      "plusMinus": 38,
+      "efficiency": 16
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g1-j09-real-madrid-distrito",
+      "jersey": "19",
+      "msPlayed": 1819267,
+      "starter": true,
+      "freeThrows": {
+        "made": 6,
+        "attempted": 8
+      },
+      "twoPointers": {
+        "made": 8,
+        "attempted": 15
+      },
+      "threePointers": {
+        "made": 1,
+        "attempted": 9
+      },
+      "rebounds": {
+        "defensive": 2,
+        "offensive": 0
+      },
+      "assists": 2,
+      "turnovers": 2,
+      "steals": 7,
+      "blocks": {
+        "made": 1,
+        "received": 2
+      },
+      "fouls": {
+        "committed": 2,
+        "received": 9
+      },
+      "plusMinus": 15,
+      "efficiency": 23
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g1-j10-distrito-sba",
+      "jersey": "19",
+      "msPlayed": 0,
+      "starter": true,
+      "freeThrows": {
+        "made": 0,
+        "attempted": 0
+      },
+      "twoPointers": {
+        "made": 0,
+        "attempted": 0
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 0
+      },
+      "rebounds": {
+        "defensive": 0,
+        "offensive": 0
+      },
+      "assists": 0,
+      "turnovers": 0,
+      "steals": 0,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 0,
+        "received": 0
+      },
+      "plusMinus": 0,
+      "efficiency": 0
+    }
+  ]
+}

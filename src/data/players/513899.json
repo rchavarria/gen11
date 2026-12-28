@@ -631,6 +631,41 @@
       },
       "plusMinus": 23,
       "efficiency": 6
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g4-j10-zentro-b-alcobendas-b",
+      "jersey": "14",
+      "msPlayed": 1604405,
+      "starter": true,
+      "freeThrows": {
+        "made": 4,
+        "attempted": 6
+      },
+      "twoPointers": {
+        "made": 3,
+        "attempted": 3
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 0
+      },
+      "rebounds": {
+        "defensive": 0,
+        "offensive": 0
+      },
+      "assists": 0,
+      "turnovers": 0,
+      "steals": 0,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 4,
+        "received": 0
+      },
+      "plusMinus": -6,
+      "efficiency": 4
     }
   ]
 }

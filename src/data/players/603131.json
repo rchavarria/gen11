@@ -1,0 +1,146 @@
+{
+  "id": 603131,
+  "name": "Bu Ca, Ma",
+  "games": [
+    {
+      "slug": "s67-kdt-oro-f1-g1-j01-real-madrid-sba",
+      "jersey": "12",
+      "msPlayed": 1103453,
+      "starter": false,
+      "freeThrows": {
+        "made": 1,
+        "attempted": 3
+      },
+      "twoPointers": {
+        "made": 8,
+        "attempted": 8
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 0
+      },
+      "rebounds": {
+        "defensive": 1,
+        "offensive": 0
+      },
+      "assists": 4,
+      "turnovers": 4,
+      "steals": 3,
+      "blocks": {
+        "made": 1,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 2,
+        "received": 3
+      },
+      "plusMinus": 36,
+      "efficiency": 21
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g1-j04-distrito-real-madrid",
+      "jersey": "12",
+      "msPlayed": 1493436,
+      "starter": true,
+      "freeThrows": {
+        "made": 0,
+        "attempted": 0
+      },
+      "twoPointers": {
+        "made": 2,
+        "attempted": 7
+      },
+      "threePointers": {
+        "made": 1,
+        "attempted": 2
+      },
+      "rebounds": {
+        "defensive": 3,
+        "offensive": 4
+      },
+      "assists": 2,
+      "turnovers": 2,
+      "steals": 2,
+      "blocks": {
+        "made": 1,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 1,
+        "received": 0
+      },
+      "plusMinus": 5,
+      "efficiency": 10
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g1-j06-sba-real-madrid",
+      "jersey": "12",
+      "msPlayed": 723230,
+      "starter": true,
+      "freeThrows": {
+        "made": 0,
+        "attempted": 0
+      },
+      "twoPointers": {
+        "made": 3,
+        "attempted": 4
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 2
+      },
+      "rebounds": {
+        "defensive": 1,
+        "offensive": 0
+      },
+      "assists": 0,
+      "turnovers": 1,
+      "steals": 0,
+      "blocks": {
+        "made": 1,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 5,
+        "received": 0
+      },
+      "plusMinus": 19,
+      "efficiency": -1
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g1-j09-real-madrid-distrito",
+      "jersey": "12",
+      "msPlayed": 1355831,
+      "starter": false,
+      "freeThrows": {
+        "made": 0,
+        "attempted": 1
+      },
+      "twoPointers": {
+        "made": 6,
+        "attempted": 10
+      },
+      "threePointers": {
+        "made": 2,
+        "attempted": 2
+      },
+      "rebounds": {
+        "defensive": 0,
+        "offensive": 2
+      },
+      "assists": 1,
+      "turnovers": 2,
+      "steals": 1,
+      "blocks": {
+        "made": 2,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 1,
+        "received": 3
+      },
+      "plusMinus": -9,
+      "efficiency": 19
+    }
+  ]
+}

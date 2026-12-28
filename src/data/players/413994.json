@@ -1,0 +1,356 @@
+{
+  "id": 413994,
+  "name": "Ca Pe, Jo",
+  "games": [
+    {
+      "slug": "s67-kdt-oro-f1-g2-j01-alcobendas-estudiantes",
+      "jersey": "32",
+      "msPlayed": 960914,
+      "starter": false,
+      "freeThrows": {
+        "made": 0,
+        "attempted": 0
+      },
+      "twoPointers": {
+        "made": 0,
+        "attempted": 0
+      },
+      "threePointers": {
+        "made": 2,
+        "attempted": 4
+      },
+      "rebounds": {
+        "defensive": 1,
+        "offensive": 3
+      },
+      "assists": 0,
+      "turnovers": 0,
+      "steals": 0,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 0,
+        "received": 0
+      },
+      "plusMinus": -7,
+      "efficiency": 8
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j02-estudiantes-alcorcon",
+      "jersey": "32",
+      "msPlayed": 1192565,
+      "starter": false,
+      "freeThrows": {
+        "made": 0,
+        "attempted": 0
+      },
+      "twoPointers": {
+        "made": 3,
+        "attempted": 3
+      },
+      "threePointers": {
+        "made": 2,
+        "attempted": 2
+      },
+      "rebounds": {
+        "defensive": 2,
+        "offensive": 3
+      },
+      "assists": 0,
+      "turnovers": 5,
+      "steals": 1,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 2,
+        "received": 0
+      },
+      "plusMinus": 24,
+      "efficiency": 11
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j03-zentro-estudiantes",
+      "jersey": "32",
+      "msPlayed": 638428,
+      "starter": false,
+      "freeThrows": {
+        "made": 0,
+        "attempted": 0
+      },
+      "twoPointers": {
+        "made": 1,
+        "attempted": 3
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 0
+      },
+      "rebounds": {
+        "defensive": 1,
+        "offensive": 0
+      },
+      "assists": 0,
+      "turnovers": 0,
+      "steals": 0,
+      "blocks": {
+        "made": 0,
+        "received": 1
+      },
+      "fouls": {
+        "committed": 0,
+        "received": 0
+      },
+      "plusMinus": -4,
+      "efficiency": 0
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j04-estudiantes-torrelodones",
+      "jersey": "32",
+      "msPlayed": 903400,
+      "starter": false,
+      "freeThrows": {
+        "made": 0,
+        "attempted": 0
+      },
+      "twoPointers": {
+        "made": 0,
+        "attempted": 1
+      },
+      "threePointers": {
+        "made": 1,
+        "attempted": 1
+      },
+      "rebounds": {
+        "defensive": 3,
+        "offensive": 0
+      },
+      "assists": 1,
+      "turnovers": 0,
+      "steals": 1,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 3,
+        "received": 0
+      },
+      "plusMinus": 7,
+      "efficiency": 4
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j05-laso-estudiantes",
+      "jersey": "32",
+      "msPlayed": 804951,
+      "starter": false,
+      "freeThrows": {
+        "made": 0,
+        "attempted": 0
+      },
+      "twoPointers": {
+        "made": 2,
+        "attempted": 3
+      },
+      "threePointers": {
+        "made": 1,
+        "attempted": 3
+      },
+      "rebounds": {
+        "defensive": 3,
+        "offensive": 1
+      },
+      "assists": 1,
+      "turnovers": 3,
+      "steals": 1,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 0,
+        "received": 0
+      },
+      "plusMinus": 5,
+      "efficiency": 7
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j06-estudiantes-alcobendas",
+      "jersey": "32",
+      "msPlayed": 790603,
+      "starter": false,
+      "freeThrows": {
+        "made": 0,
+        "attempted": 2
+      },
+      "twoPointers": {
+        "made": 2,
+        "attempted": 2
+      },
+      "threePointers": {
+        "made": 1,
+        "attempted": 3
+      },
+      "rebounds": {
+        "defensive": 1,
+        "offensive": 1
+      },
+      "assists": 0,
+      "turnovers": 2,
+      "steals": 3,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 0,
+        "received": 1
+      },
+      "plusMinus": -1,
+      "efficiency": 7
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j07-alcorcon-estudiantes",
+      "jersey": "32",
+      "msPlayed": 1022406,
+      "starter": true,
+      "freeThrows": {
+        "made": 1,
+        "attempted": 2
+      },
+      "twoPointers": {
+        "made": 1,
+        "attempted": 4
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 2
+      },
+      "rebounds": {
+        "defensive": 1,
+        "offensive": 0
+      },
+      "assists": 1,
+      "turnovers": 1,
+      "steals": 0,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 2,
+        "received": 1
+      },
+      "plusMinus": 15,
+      "efficiency": -3
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j08-estudiantes-zentro",
+      "jersey": "32",
+      "msPlayed": 1198197,
+      "starter": false,
+      "freeThrows": {
+        "made": 0,
+        "attempted": 0
+      },
+      "twoPointers": {
+        "made": 1,
+        "attempted": 3
+      },
+      "threePointers": {
+        "made": 1,
+        "attempted": 6
+      },
+      "rebounds": {
+        "defensive": 1,
+        "offensive": 0
+      },
+      "assists": 0,
+      "turnovers": 2,
+      "steals": 0,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 0,
+        "received": 0
+      },
+      "plusMinus": -30,
+      "efficiency": -3
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j09-torrelodones-estudiantes",
+      "jersey": "32",
+      "msPlayed": 747088,
+      "starter": true,
+      "freeThrows": {
+        "made": 0,
+        "attempted": 0
+      },
+      "twoPointers": {
+        "made": 2,
+        "attempted": 2
+      },
+      "threePointers": {
+        "made": 0,
+        "attempted": 2
+      },
+      "rebounds": {
+        "defensive": 0,
+        "offensive": 1
+      },
+      "assists": 0,
+      "turnovers": 0,
+      "steals": 0,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 0,
+        "received": 1
+      },
+      "plusMinus": -10,
+      "efficiency": 4
+    },
+    {
+      "slug": "s67-kdt-oro-f1-g2-j10-estudiantes-laso",
+      "jersey": "32",
+      "msPlayed": 1356986,
+      "starter": false,
+      "freeThrows": {
+        "made": 2,
+        "attempted": 2
+      },
+      "twoPointers": {
+        "made": 2,
+        "attempted": 3
+      },
+      "threePointers": {
+        "made": 2,
+        "attempted": 7
+      },
+      "rebounds": {
+        "defensive": 1,
+        "offensive": 1
+      },
+      "assists": 3,
+      "turnovers": 1,
+      "steals": 1,
+      "blocks": {
+        "made": 0,
+        "received": 0
+      },
+      "fouls": {
+        "committed": 0,
+        "received": 1
+      },
+      "plusMinus": 0,
+      "efficiency": 12
+    }
+  ]
+}

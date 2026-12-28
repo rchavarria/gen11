@@ -23,8 +23,9 @@ flowchart TD
     scores --> calendar["Generar calendar.json con los partidos asignados"]
     calendar --> details["Generar el detalle de los que tienen ambos marcadores"]
     details --> standings["Actualizar las clasificaciones calculadas en standings.json"]
-    standings --> report
-    report -.->|Si quedan pendientes| manual["Asignarlos a su jornada a mano y ejecutar npm run build-data"]
+    standings --> players["Generar historiales con build-players"]
+    players --> report
+    report -.->|Si quedan pendientes| manual["Asignarlos a su jornada y ejecutar npm run build-data y npm run build-players"]
 ```
 
 **Partidos nuevos.** Se busca una competición de la temporada actual comparando
@@ -41,6 +42,11 @@ fases con `standings.type: "computed"` en `src/data/competitions.json`. Una fase
 o grupo `manual` no calcula ninguna clasificación.
 El cálculo usa los marcadores guardados en `src/data/<competitionId>.json` y
 actualiza `src/data/standings.json` sin reemplazar las clasificaciones manuales.
+
+**Jugadores.** Se regeneran los historiales de los jugadores seleccionados en
+`src/data/players.json` a partir de las descargas locales de partidos asignados
+a una jornada. Una descarga incompleta o un jugador sin partidos detiene el
+proceso y su error se incluye en el informe.
 
 **Informe.** Si falla la configuración, el proceso termina sin informe. Ante un
 fallo posterior que interrumpa la ejecución, se intenta guardar el progreso y el

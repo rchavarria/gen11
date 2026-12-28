@@ -27,14 +27,15 @@ Set `baseUrl`, `deviceId` and `key`; the API client saves rotated keys.
 Optional `outputDir` controls where downloads and reports go (default: project root).
 
 1. Run `npm run sync` to fetch upcoming games, update schedules, download scores
-   and stats, and rebuild the web data. If the upcoming-games request returns an API
-   error, sync renews the key and retries once.
+   and stats, and rebuild the web data and selected player histories. If the
+   upcoming-games request returns an API error, sync renews the key and retries once.
 2. Read `<outputDir>/sync-reports/<YYYY-MM-DD>.md`. New games go into `pending-games`
    for their category in `CURRENT_SEASON` (`src/core/competitions.js`). Games with
    no matching competition or an invalid date are reported and skipped.
 3. Move pending games into their rounds in `src/data/<competition>.json`. Resolve
    unknown teams and correct venues there, not in the generated calendar. Run
-   `npm run build-data` to rebuild without fetching, then commit the updated `src/data/`.
+   `npm run build-data` and `npm run build-players` to rebuild without fetching,
+   then commit the updated `src/data/`.
 
 To run individual API steps:
 
@@ -47,7 +48,8 @@ node src/renew-key.js
 
 ## Build player histories
 
-Run `npm run build-players` independently of sync and build-data. It reads
+`npm run sync` rebuilds player histories after the other web data. To rebuild
+them separately without fetching data, run `npm run build-players`. It reads
 `src/data/players.json` (a `players` array of unique positive safe integers),
 the local score and stats downloads configured in `config.json`, and
 `src/data/teams.json`. It traverses games placed in rounds in the competition

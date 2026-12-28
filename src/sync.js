@@ -23,7 +23,8 @@
  *   4. Rebuilds the calendar, game details and computed standings (build-data.js).
  *   5. Rebuilds src/data/games/<slug>.json for games with scores, including
  *      the play-by-play (score evolution is computed by the web from it).
- *   6. Writes the report to <outputDir>/sync-reports/<YYYY-MM-DD>.md (an
+ *   6. Rebuilds the selected player histories (build-players.js).
+ *   7. Writes the report to <outputDir>/sync-reports/<YYYY-MM-DD>.md (an
  *      existing report of the same day is overwritten) and prints it.
  *
  * Requests are sent strictly sequentially, with a random pause between them
@@ -44,6 +45,7 @@ const { listGames, loadTeams, readCompetitionTrees, writeCompetitionTree } = req
 const { fetchNextGamesRenewingKey, DAYS } = require('./core/next-games');
 const download = require('./core/download');
 const { buildCalendar, buildGameFiles, buildStandings } = require('./build-data');
+const { buildPlayers } = require('./build-players');
 const { buildReport, writeReport } = require('./core/report');
 
 const SEPARATOR = '='.repeat(50);
@@ -146,6 +148,9 @@ async function run(config, result) {
 
   step('5. Computed standings');
   await buildStandings();
+
+  step('6. Player histories');
+  await buildPlayers(config);
 }
 
 async function main() {

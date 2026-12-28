@@ -251,6 +251,158 @@
                   "downloaded": false
                 }
               ]
+            },
+            {
+              "id": "j03",
+              "games": [
+                {
+                  "id": "300049002B006C004F00390063006C0041004900770070006100440075006C006100570048003800680041003D003D00",
+                  "date": "2027-01-24T17:00:00Z",
+                  "venue": "antela",
+                  "home": {
+                    "slug": "alcobendas",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "canoe-b",
+                    "score": null
+                  },
+                  "downloaded": false
+                }
+              ]
+            },
+            {
+              "id": "j04",
+              "games": [
+                {
+                  "id": "6500330035007A006D005700510036002F006E00670077002B006D00620074006400760061006B00720077003D003D00",
+                  "date": "2027-01-31T17:00:00Z",
+                  "venue": "antela",
+                  "home": {
+                    "slug": "alcobendas",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "alcorcon",
+                    "score": null
+                  },
+                  "downloaded": false
+                }
+              ]
+            },
+            {
+              "id": "j05",
+              "games": [
+                {
+                  "id": "75005200520045007600480030002F006F0043005200720048004B006E0049002F0078004C007200580077003D003D00",
+                  "date": "2027-02-07T00:00:00Z",
+                  "venue": "torrelodones-pequeno",
+                  "home": {
+                    "slug": "torrelodones-b",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "alcobendas",
+                    "score": null
+                  },
+                  "downloaded": false
+                }
+              ]
+            },
+            {
+              "id": "j06",
+              "games": [
+                {
+                  "id": "3400720045007300680033006E0035006B00550050005400410032004A0071004400610059003100510067003D003D00",
+                  "date": "2027-02-14T00:00:00Z",
+                  "venue": "circular",
+                  "home": {
+                    "slug": "distrito-jnr",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "alcobendas",
+                    "score": null
+                  },
+                  "downloaded": false
+                }
+              ]
+            },
+            {
+              "id": "j07",
+              "games": [
+                {
+                  "id": "5400540065006E003400450046005100510031004D006B006100680065002B0036006C00640035004C0051003D003D00",
+                  "date": "2027-02-21T17:00:00Z",
+                  "venue": "antela",
+                  "home": {
+                    "slug": "alcobendas",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "fuenlabrada",
+                    "score": null
+                  },
+                  "downloaded": false
+                }
+              ]
+            },
+            {
+              "id": "j08",
+              "games": [
+                {
+                  "id": "700035004700720070003100780070006C00350030003400640076003600790067006D0053004B005A0077003D003D00",
+                  "date": "2027-02-28T00:00:00Z",
+                  "venue": "canoe",
+                  "home": {
+                    "slug": "canoe-b",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "alcobendas",
+                    "score": null
+                  },
+                  "downloaded": false
+                }
+              ]
+            },
+            {
+              "id": "j09",
+              "games": [
+                {
+                  "id": "790068006F0044004F00680067005A0037004E0069004100680030007500690072007800560044006D0067003D003D00",
+                  "date": "2027-03-07T00:00:00Z",
+                  "venue": "canaleja",
+                  "home": {
+                    "slug": "alcorcon",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "alcobendas",
+                    "score": null
+                  },
+                  "downloaded": false
+                }
+              ]
+            },
+            {
+              "id": "j10",
+              "games": [
+                {
+                  "id": "46005500450062004F0072004A006300510066003400370042006400430042004C00740078006A00390067003D003D00",
+                  "date": "2027-03-14T17:00:00Z",
+                  "venue": "antela",
+                  "home": {
+                    "slug": "alcobendas",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "torrelodones-b",
+                    "score": null
+                  },
+                  "downloaded": false
+                }
+              ]
             }
           ]
         }

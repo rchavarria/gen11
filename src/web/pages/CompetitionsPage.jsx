@@ -3,6 +3,8 @@ import { useSearchParams } from 'react-router-dom';
 import competitionsData from '../../data/competitions.json';
 import standingsData from '../../data/standings.json';
 import teams from '../../data/teams.json';
+import FbmCalendarLink from '../components/FbmCalendarLink.jsx';
+import FbmStandingsLink from '../components/FbmStandingsLink.jsx';
 import GameCard from '../components/GameCard.jsx';
 import { findRounds, phaseGroupOptions, roundLabel, sortRounds, toCardGame } from '../lib/competitions.js';
 
@@ -114,6 +116,9 @@ export default function CompetitionsPage() {
     .find((item) => item.id === competition?.id)
     ?.phases.find((phase) => phase.id === phaseOption?.phaseId);
   const standings = standingsPhase?.groups?.find((group) => group.id === phaseOption?.groupId)?.standings;
+  const fbm = competition?.phases
+    .find((phase) => phase.id === phaseOption?.phaseId)
+    ?.groups.find((group) => group.id === phaseOption?.groupId)?.fbm;
 
   useEffect(() => {
     if (selectedRound) {
@@ -241,7 +246,15 @@ export default function CompetitionsPage() {
       <div className="competitions__games" ref={gamesRef} key={treeKey}>
         {phaseOption && (
           <section className="competitions__section" aria-labelledby="standings-title">
-            <h2 id="standings-title">Clasificación</h2>
+            <div className="competitions__standings-header">
+              <h2 id="standings-title">Clasificación</h2>
+              {fbm && (
+                <nav className="competitions__fbm-links" aria-label="Enlaces a la FBM">
+                  <FbmStandingsLink groupId={fbm.id} lastRound={fbm.lastRound} />
+                  <FbmCalendarLink groupId={fbm.id} />
+                </nav>
+              )}
+            </div>
             {standings?.length ? (
               // biome-ignore lint/a11y/noNoninteractiveTabindex: Keyboard users need to scroll the table horizontally.
               <section className="game-detail__table-scroll" aria-label="Tabla de clasificación" tabIndex={0}>

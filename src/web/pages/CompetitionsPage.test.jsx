@@ -90,6 +90,33 @@ test('scrolls to a URL-selected round after the competition loads without hiding
   expect(screen.getByRole('region', { name: 'Jornada 1', exact: true })).toBeInTheDocument();
 });
 
+test('links the selected group calendar to the FBM next to the standings title', () => {
+  renderPage('/?c=s67-kdt-oro&ph=f1&g=g1');
+
+  const groupLink = screen.getByRole('link', { name: 'Calendario' });
+  expect(groupLink).toHaveAttribute('href', 'https://fbm.es/informes.aspx?delegacion=1&grupo=17502&informe=calendario');
+  expect(groupLink).toHaveAttribute('target', '_blank');
+  expect(screen.getByRole('heading', { name: 'Clasificación' }).parentElement).toContainElement(groupLink);
+
+  fireEvent.click(screen.getByRole('button', { name: 'Primera fase · Grupo 2' }));
+  expect(screen.getByRole('link', { name: 'Calendario' })).toHaveAttribute(
+    'href',
+    'https://fbm.es/informes.aspx?delegacion=1&grupo=17503&informe=calendario',
+  );
+});
+
+test('links the last round of the selected group to the FBM next to the standings title', () => {
+  renderPage('/?c=s67-kdt-oro&ph=f1&g=g1');
+
+  const roundLink = screen.getByRole('link', { name: 'Clasificación FBM' });
+  expect(roundLink).toHaveAttribute(
+    'href',
+    'https://fbm.es/informes.aspx?delegacion=1&grupo=17502&informe=resultados-clasificacion-proxima&ultima_jornada=110839&proxima_jornada=-1',
+  );
+  expect(roundLink).toHaveAttribute('target', '_blank');
+  expect(screen.getByRole('heading', { name: 'Clasificación' }).parentElement).toContainElement(roundLink);
+});
+
 test('ignores the j URL parameter', async () => {
   renderPage('/?c=s67-kdt-oro&ph=f1&g=g1&j=J07');
 

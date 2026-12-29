@@ -70,6 +70,50 @@ button {
   margin: 1.5rem 0;
 }
 
+.competitions__standings-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem 0.75rem;
+  margin-bottom: 0.6rem;
+}
+
+.competitions__standings-header h2 {
+  margin: 0;
+}
+
+.competitions__fbm-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
+  font-size: 0.85rem;
+}
+
+.competitions__fbm-links a {
+  color: var(--color-primary);
+}
+
+@media (max-width: 600px) {
+  .competitions__standings-header,
+  .competitions__fbm-links {
+    column-gap: 0.5rem;
+  }
+
+  .competitions__fbm-links {
+    font-size: 0.8rem;
+  }
+
+  .competitions__fbm-suffix {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+}
+
 .competitions__section h2 {
   margin: 0 0 0.6rem;
   font-size: 1rem;

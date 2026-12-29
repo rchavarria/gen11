@@ -9,7 +9,8 @@ no se revierten.
 ## Entradas comunes
 
 - `src/data/competitions.json` define las competiciones, sus categorías,
-  fases, grupos y reglas de clasificación.
+  fases, grupos y reglas de clasificación (ver su
+  [formato](schemas/competitions.md)).
 - `src/data/<competitionId>.json` contiene los partidos por fase, grupo
   opcional y jornada. Solo se usan partidos asignados a una jornada;
   `pending-games` se ignora en el calendario y los detalles. Un árbol ausente

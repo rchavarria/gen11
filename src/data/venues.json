@@ -108,6 +108,12 @@
     "maps": "https://maps.app.goo.gl/Xpc2RDMhFjRPGN8P9"
   },
   {
+    "slug": "nuria-fernandez",
+    "name": "NURIA FERNANDEZ, PABELLON",
+    "address": "JOAQUIN BLUME, S/N, Torrejón de Ardoz, Madrid",
+    "maps": "https://maps.app.goo.gl/mbAgncRqSPNcyScj8"
+  },
+  {
     "slug": "retamar",
     "name": "RETAMAR, PABELLON COLEGIO",
     "address": "PAJARES, 22 (vía de servicio M-502), Pozuelo de Alarcón, Madrid",
@@ -136,6 +142,12 @@
     "name": "TRIANGULO DE ORO, PABELLON",
     "address": "BRAVO MURILLO, 376, Madrid, Madrid",
     "maps": "https://maps.app.goo.gl/GeTR1VyHre3BrNwQA"
+  },
+  {
+    "slug": "ucjc-laso",
+    "name": "UCJC SPORTS CLUB",
+    "address": "Universidad Camilo José Cela, CASTILLO DE ALARCON, 47 URB. VILLAFRANCA DEL CASTILLO, Villanueva de la Cañada, Madrid",
+    "maps": "https://maps.app.goo.gl/cu6xv7HTb1JZA5R49"
   },
   {
     "slug": "valdebebas",

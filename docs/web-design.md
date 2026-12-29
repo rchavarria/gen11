@@ -21,7 +21,17 @@ en `HOME` (`src/web/main.jsx`). La URL conserva competición (`c`), fase (`ph`),
 grupo opcional (`g`) y jornada (`r`): `/#/competitions?c=s67-kdt-oro&ph=f1&g=g2&r=j08`.
 
 Al elegir fase o grupo se ven todas sus jornadas, ordenadas por identificador,
-y los partidos de cada una por fecha y hora. Las filas de competición y de
+y los partidos de cada una por fecha y hora. En la misma línea que el título
+«Clasificación» hay dos enlaces a la FBM, que se abren en otra pestaña y usan el
+`fbm` del grupo en `competitions.json` (en móvil, el primero sin «FBM»):
+
+- «📊 Clasificación FBM»:
+  `https://fbm.es/informes.aspx?delegacion=1&grupo={id}&informe=resultados-clasificacion-proxima&ultima_jornada={lastRound}&proxima_jornada=-1`
+- «📅 Calendario»:
+  `https://fbm.es/informes.aspx?delegacion=1&grupo={id}&informe=calendario`
+
+Ambos se muestran siempre,
+incluso con `lastRound` igual a `-1`. Las filas de competición y de
 fase y grupo se identifican con un emoji (🏆 y 👥) y muestran sus chips en una
 sola línea con desplazamiento horizontal; el chip activo se centra.
 Los chips muestran el `shortName` de `competitions.json`: el de la competición

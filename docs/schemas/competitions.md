@@ -84,6 +84,11 @@ Los dos campos son obligatorios.
 lleva una copia, también obligatoria, que se sobrescribe con este valor cada vez
 que los scripts guardan el fichero.
 
+La web enlaza con estos valores al calendario
+(`https://fbm.es/informes.aspx?delegacion=1&grupo={id}&informe=calendario`) y a
+la clasificación
+(`https://fbm.es/informes.aspx?delegacion=1&grupo={id}&informe=resultados-clasificacion-proxima&ultima_jornada={lastRound}&proxima_jornada=-1`).
+
 ## `standings` de una fase
 
 | Campo            | Tipo     | Descripción                                                           |

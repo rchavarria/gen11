@@ -5,6 +5,10 @@
       "groups": [
         {
           "id": "g1",
+          "fbm": {
+            "id": 17494,
+            "lastRound": 110619
+          },
           "rounds": [
             {
               "id": "j01",
@@ -213,6 +217,10 @@
       "groups": [
         {
           "id": "gc",
+          "fbm": {
+            "id": 18256,
+            "lastRound": -1
+          },
           "rounds": [
             {
               "id": "j01",

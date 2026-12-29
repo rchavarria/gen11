@@ -13,7 +13,7 @@ const competition = {
   id: 's67-c',
   season: 's67',
   category: 'Cat',
-  phases: [{ id: 'f1', type: 'league', groups: [{ id: 'g1', teams: [] }] }],
+  phases: [{ id: 'f1', type: 'league', groups: [{ id: 'g1', fbm: { id: 1, lastRound: -1 }, teams: [] }] }],
 };
 const oldCompetition = { ...competition, id: 's56-c', season: 's56' };
 

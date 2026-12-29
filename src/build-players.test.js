@@ -17,16 +17,23 @@ function fixture(t) {
     { name: 'FUNDAL ALCOBENDAS "A"', slug: 'alcobendas' },
     { name: 'OPONENTE', slug: 'oponente' },
   ]);
+  const fbm = { id: 1, lastRound: -1 };
   write(path.join(dataDir, 'competitions.json'), {
     competitions: [
       {
         id: 'c1',
         phases: [
-          { id: 'f1', groups: [{ id: 'g1' }, { id: 'g2' }] },
-          { id: 'f2', groups: [{ id: 'g1' }] },
+          {
+            id: 'f1',
+            groups: [
+              { id: 'g1', fbm },
+              { id: 'g2', fbm },
+            ],
+          },
+          { id: 'f2', groups: [{ id: 'g1', fbm }] },
         ],
       },
-      { id: 'c2', phases: [{ id: 'f1', groups: [{ id: 'g1' }] }] },
+      { id: 'c2', phases: [{ id: 'f1', groups: [{ id: 'g1', fbm }] }] },
     ],
   });
   write(path.join(dataDir, 'c1.json'), {
@@ -34,16 +41,16 @@ function fixture(t) {
       {
         id: 'f1',
         groups: [
-          { id: 'g1', rounds: [] },
-          { id: 'g2', rounds: [] },
+          { id: 'g1', fbm, rounds: [] },
+          { id: 'g2', fbm, rounds: [] },
         ],
       },
-      { id: 'f2', groups: [{ id: 'g1', rounds: [] }] },
+      { id: 'f2', groups: [{ id: 'g1', fbm, rounds: [] }] },
     ],
     'pending-games': [],
   });
   write(path.join(dataDir, 'c2.json'), {
-    phases: [{ id: 'f1', groups: [{ id: 'g1', rounds: [] }] }],
+    phases: [{ id: 'f1', groups: [{ id: 'g1', fbm, rounds: [] }] }],
     'pending-games': [],
   });
   return { dataDir, scores, stats, config: { paths: { gamesScores: scores, gamesStats: stats } } };

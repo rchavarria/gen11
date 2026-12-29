@@ -21,11 +21,18 @@ function rounds(...games) {
   return [{ id: 'j01', games }];
 }
 
+function withFbm(phases) {
+  return phases.map((phase) => ({
+    ...phase,
+    groups: phase.groups.map((group) => ({ fbm: { id: 1, lastRound: -1 }, ...group })),
+  }));
+}
+
 async function fixture(t, phases, tree, previous) {
   const dataDir = await fs.mkdtemp(path.join(os.tmpdir(), 'gen11-build-standings-'));
   t.onTestFinished(() => fs.rm(dataDir, { recursive: true, force: true }));
-  await writeJson(dataDir, 'competitions.json', { competitions: [{ id: 'cup', phases }] });
-  await writeJson(dataDir, 'cup.json', tree);
+  await writeJson(dataDir, 'competitions.json', { competitions: [{ id: 'cup', phases: withFbm(phases) }] });
+  await writeJson(dataDir, 'cup.json', { ...tree, phases: withFbm(tree.phases) });
   if (previous) await writeJson(dataDir, 'standings.json', previous);
   return dataDir;
 }

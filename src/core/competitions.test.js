@@ -18,13 +18,15 @@ import {
   writeCompetitionTree,
 } from './competitions.js';
 
+const fbm = { id: 1, lastRound: -1 };
+
 const competition = {
   id: 's67-kdt-oro',
   season: 's67',
   category: 'Cat',
   phases: [
-    { id: 'f1', type: 'league', groups: [{ id: 'g1', teams: [] }] },
-    { id: 'playoffs', type: 'knockout', groups: [{ id: 'g1', teams: [] }] },
+    { id: 'f1', type: 'league', groups: [{ id: 'g1', fbm, teams: [] }] },
+    { id: 'playoffs', type: 'knockout', groups: [{ id: 'g1', fbm: { id: 2, lastRound: 30 }, teams: [] }] },
   ],
 };
 
@@ -76,7 +78,7 @@ test('competitions reject group standings types other than manual', async (t) =>
   for (const type of invalidTypes) {
     const invalidCompetition = {
       ...competition,
-      phases: [{ id: 'f1', groups: [{ id: 'g1', standings: { type } }] }],
+      phases: [{ id: 'f1', groups: [{ id: 'g1', fbm, standings: { type } }] }],
     };
     await fs.writeFile(path.join(dir, 'competitions.json'), JSON.stringify({ competitions: [invalidCompetition] }));
     await assert.rejects(readCompetitions(dir), /standings\.type must be "manual"/);
@@ -87,11 +89,43 @@ test('missing tree files return an empty tree with phases and groups', async (t)
   const dir = await tempDir(t);
   assert.deepEqual(await readCompetitionTree(competition, dir), {
     phases: [
-      { id: 'f1', groups: [{ id: 'g1', rounds: [] }] },
-      { id: 'playoffs', groups: [{ id: 'g1', rounds: [] }] },
+      { id: 'f1', groups: [{ id: 'g1', fbm, rounds: [] }] },
+      { id: 'playoffs', groups: [{ id: 'g1', fbm: { id: 2, lastRound: 30 }, rounds: [] }] },
     ],
     'pending-games': [],
   });
+});
+
+test('groups require a valid fbm in competitions.json and in tree files', async (t) => {
+  const dir = await tempDir(t);
+  const invalid = [
+    undefined,
+    null,
+    {},
+    { id: 1 },
+    { lastRound: 1 },
+    { id: '1', lastRound: 1 },
+    { id: 0, lastRound: 1 },
+    { id: 1, lastRound: -2 },
+    { id: 1, lastRound: 1.5 },
+  ];
+  for (const value of invalid) {
+    const phases = [{ id: 'f1', groups: [{ id: 'g1', fbm: value, rounds: [] }] }];
+    await fs.writeFile(path.join(dir, 's67-kdt-oro.json'), JSON.stringify({ phases, 'pending-games': [] }));
+    await assert.rejects(readCompetitionTree(competition, dir), /Invalid.*"f1-g1" needs an "fbm"/);
+    await fs.writeFile(path.join(dir, 'competitions.json'), JSON.stringify({ competitions: [{ id: 'x', phases }] }));
+    await assert.rejects(readCompetitions(dir), /Invalid.*"x-f1-g1" needs an "fbm"/);
+  }
+});
+
+test('written trees take fbm from the competition', async (t) => {
+  const dir = await tempDir(t);
+  const tree = emptyTree(competition);
+  tree.phases[0].groups[0].fbm = { id: 99, lastRound: 99 };
+  await writeCompetitionTree(competition, tree, dir);
+
+  const read = await readCompetitionTree(competition, dir);
+  assert.deepEqual(read.phases[0].groups[0].fbm, fbm);
 });
 
 test('trees are written, read back and walked with positions', async (t) => {

@@ -191,7 +191,7 @@ test('calendar builds from competition trees, sorting, computing slugs and skipp
           id: 'c',
           season: 's67',
           category: ' Cadete ',
-          phases: [{ id: 'f1', type: 'league', groups: [{ id: 'g1', teams: [] }] }],
+          phases: [{ id: 'f1', type: 'league', groups: [{ id: 'g1', fbm: { id: 1, lastRound: -1 }, teams: [] }] }],
         },
       ],
     }),
@@ -208,6 +208,7 @@ test('calendar builds from competition trees, sorting, computing slugs and skipp
           groups: [
             {
               id: 'g1',
+              fbm: { id: 1, lastRound: -1 },
               rounds: [
                 round('j03', { id: 'BCD', date: '2026-09-22T09:30:00Z' }),
                 round('j02', {}),

@@ -22,6 +22,13 @@ const COMPETITIONS_FILE = 'competitions.json';
 const TEAMS_FILE = 'teams.json';
 const PENDING = 'pending-games';
 
+/** `fbm.lastRound` is -1 while unknown. */
+function isValidFbm(fbm) {
+  return Number.isInteger(fbm?.id) && fbm.id > 0 && Number.isInteger(fbm.lastRound) && fbm.lastRound >= -1;
+}
+
+const FBM_ERROR = 'needs an "fbm" object with a positive integer "id" and an integer "lastRound" (-1 or greater).';
+
 function normalizeName(name) {
   return String(name || '')
     .trim()
@@ -62,6 +69,9 @@ async function readCompetitions(dataDir = DATA_DIR) {
           throw new Error(
             `Invalid group in ${file}: "${phase.id}-${group?.id}" standings.type must be "manual" when specified.`,
           );
+        }
+        if (!isValidFbm(group?.fbm)) {
+          throw new Error(`Invalid group in ${file}: "${competition.id}-${phase.id}-${group?.id}" ${FBM_ERROR}`);
         }
       }
     }
@@ -105,7 +115,7 @@ function emptyTree(competition) {
   return {
     phases: competition.phases.map((phase) => ({
       id: phase.id,
-      groups: phase.groups.map((group) => ({ id: group.id, rounds: [] })),
+      groups: phase.groups.map((group) => ({ id: group.id, fbm: { ...group.fbm }, rounds: [] })),
     })),
     [PENDING]: [],
   };
@@ -138,6 +148,7 @@ function validateTree(tree, competition, file) {
     }
     for (const group of phase.groups) {
       if (!known.groups.some((item) => item.id === group?.id)) fail(`unknown group "${phase.id}-${group?.id}".`);
+      if (!isValidFbm(group.fbm)) fail(`group "${phase.id}-${group.id}" ${FBM_ERROR}`);
       if (!Array.isArray(group.rounds)) fail(`group "${phase.id}-${group.id}" needs a "rounds" array.`);
     }
   }
@@ -186,9 +197,20 @@ async function readCompetitionTrees(dataDir = DATA_DIR) {
 
 /**
  * Writes the game tree of a competition to src/data/<competitionId>.json.
+ * The `fbm` of every group is taken from the competition.
  */
 async function writeCompetitionTree(competition, tree, dataDir = DATA_DIR) {
-  await writeJson(dataDir, path.basename(competitionFile(dataDir, competition.id)), tree);
+  const phases = tree.phases.map((phase) => {
+    const known = competition.phases.find((item) => item.id === phase.id);
+    const groups = phase.groups.map(({ id, fbm, rounds, ...rest }) => ({
+      id,
+      fbm: { ...(known?.groups.find((item) => item.id === id)?.fbm ?? fbm) },
+      rounds,
+      ...rest,
+    }));
+    return { ...phase, groups };
+  });
+  await writeJson(dataDir, path.basename(competitionFile(dataDir, competition.id)), { ...tree, phases });
 }
 
 /**

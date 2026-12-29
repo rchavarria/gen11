@@ -19,12 +19,20 @@
               "id": "g1",
               "name": "Grupo 1",
               "shortName": "G1",
+              "fbm": {
+                "id": 17502,
+                "lastRound": 110839
+              },
               "teams": ["real-madrid", "sba", "distrito", "fuenlabrada", "canoe", "san-jorge"]
             },
             {
               "id": "g2",
               "name": "Grupo 2",
               "shortName": "G2",
+              "fbm": {
+                "id": 17503,
+                "lastRound": 110849
+              },
               "teams": ["alcobendas", "estudiantes", "alcorcon", "laso", "zentro", "torrelodones"]
             },
             {
@@ -34,6 +42,10 @@
               },
               "name": "Grupo 4",
               "shortName": "G4",
+              "fbm": {
+                "id": 17505,
+                "lastRound": 110879
+              },
               "teams": ["zentro-b", "estudiantes-b", "alcobendas-b", "distrito-b", "atocha", "alcorcon-b"]
             }
           ]
@@ -55,24 +67,40 @@
               "id": "ga",
               "name": "Grupo A",
               "shortName": "GA",
+              "fbm": {
+                "id": 18262,
+                "lastRound": -1
+              },
               "teams": ["real-madrid", "distrito", "sba", "laso", "zentro", "estudiantes"]
             },
             {
               "id": "gb",
               "name": "Grupo B",
               "shortName": "GB",
+              "fbm": {
+                "id": 18263,
+                "lastRound": -1
+              },
               "teams": ["alcorcon", "estudiantes-b", "fuenlabrada", "laso-b", "real-madrid-b", "torrejon"]
             },
             {
               "id": "gc",
               "name": "Grupo C",
               "shortName": "GC",
+              "fbm": {
+                "id": 18264,
+                "lastRound": -1
+              },
               "teams": ["distrito-b", "rozas", "san-jorge", "torrelodones", "uros", "zentro-b"]
             },
             {
               "id": "gd",
               "name": "Grupo D",
               "shortName": "GD",
+              "fbm": {
+                "id": 18265,
+                "lastRound": -1
+              },
               "teams": ["alcala", "alcobendas", "alcobendas-b", "canoe", "sba-b", "tres-cantos"]
             }
           ]
@@ -98,6 +126,10 @@
               "id": "g1",
               "name": "Grupo 1",
               "shortName": "G1",
+              "fbm": {
+                "id": 17494,
+                "lastRound": 110619
+              },
               "teams": ["alcobendas", "sbajnr", "torrejon", "san-jorge", "canoe", "real-madrid-jnr"]
             }
           ]
@@ -115,6 +147,10 @@
               "id": "gc",
               "name": "Grupo C",
               "shortName": "GC",
+              "fbm": {
+                "id": 18256,
+                "lastRound": -1
+              },
               "teams": ["alcobendas", "fuenlabrada", "alcorcon", "distrito-jnr", "canoe-b", "torrelodones-b"]
             }
           ]
@@ -140,6 +176,10 @@
               "id": "g1",
               "name": "Grupo 1",
               "shortName": "G1",
+              "fbm": {
+                "id": 14615,
+                "lastRound": 93798
+              },
               "teams": ["real-madrid", "alcobendas", "rozas", "patrocinio", "estudiantes", "fuenlabrada"]
             }
           ]
@@ -157,6 +197,10 @@
               "id": "g1",
               "name": "Grupo 1",
               "shortName": "G1",
+              "fbm": {
+                "id": 16446,
+                "lastRound": 107208
+              },
               "teams": ["zentro", "alcobendas"]
             }
           ]
@@ -174,6 +218,10 @@
               "id": "g1",
               "name": "Grupo 1",
               "shortName": "G1",
+              "fbm": {
+                "id": 16719,
+                "lastRound": 108378
+              },
               "teams": ["torrelodones", "alcobendas", "fuenlabrada", "distritokdtantiguo"]
             }
           ]

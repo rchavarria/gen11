@@ -1186,7 +1186,7 @@
               "games": [
                 {
                   "id": "34007100760037004D0045003800770061006700420075006A00710038004D006E00650049004800530067003D003D00",
-                  "date": "2027-01-09T00:00:00Z",
+                  "date": "2027-01-09T10:30:00Z",
                   "venue": "circular",
                   "home": {
                     "slug": "distrito",
@@ -1194,20 +1194,6 @@
                   },
                   "away": {
                     "slug": "sba",
-                    "score": null
-                  },
-                  "downloaded": false
-                },
-                {
-                  "id": "4F0043006A006B0043006100570065002B0065004C00570036004E00620039007500750072006E00330051003D003D00",
-                  "date": "2027-01-10T00:00:00Z",
-                  "venue": "magariños",
-                  "home": {
-                    "slug": "estudiantes",
-                    "score": null
-                  },
-                  "away": {
-                    "slug": "laso",
                     "score": null
                   },
                   "downloaded": false
@@ -1222,6 +1208,20 @@
                   },
                   "away": {
                     "slug": "real-madrid",
+                    "score": null
+                  },
+                  "downloaded": false
+                },
+                {
+                  "id": "4F0043006A006B0043006100570065002B0065004C00570036004E00620039007500750072006E00330051003D003D00",
+                  "date": "2027-01-10T17:30:00Z",
+                  "venue": "magariños",
+                  "home": {
+                    "slug": "estudiantes",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "laso",
                     "score": null
                   },
                   "downloaded": false
@@ -1665,8 +1665,8 @@
               "games": [
                 {
                   "id": "5A00520033004600790079004A00750077002B007400750037007300650053003900750078005900520067003D003D00",
-                  "date": "2027-01-09T00:00:00Z",
-                  "venue": "limones",
+                  "date": "2027-01-09T11:00:00Z",
+                  "venue": "nuria-fernandez",
                   "home": {
                     "slug": "torrejon",
                     "score": null
@@ -1693,8 +1693,8 @@
                 },
                 {
                   "id": "43002B00490074007300500035006E0044004600570073006F0072006C0062005000620066003500620077003D003D00",
-                  "date": "2027-01-10T00:00:00Z",
-                  "venue": "retamar",
+                  "date": "2027-02-02T18:45:00Z",
+                  "venue": "ucjc-laso",
                   "home": {
                     "slug": "laso-b",
                     "score": null
@@ -1788,7 +1788,7 @@
                 {
                   "id": "49003100610065006400760046006700730058004400650039005700620036006C004B0038004F00420077003D003D00",
                   "date": "2027-01-26T18:45:00Z",
-                  "venue": "",
+                  "venue": "ucjc-laso",
                   "home": {
                     "slug": "laso-b",
                     "score": null
@@ -2144,7 +2144,7 @@
               "games": [
                 {
                   "id": "66004F0053006500410031005700640050002F0057006300680033006D0064004A00470057006B006B0067003D003D00",
-                  "date": "2027-01-09T00:00:00Z",
+                  "date": "2027-01-09T16:30:00Z",
                   "venue": "torrelodones",
                   "home": {
                     "slug": "torrelodones",
@@ -2158,7 +2158,7 @@
                 },
                 {
                   "id": "6F004A006A00360071003300680057004B00500064003700590048004F005700490046006B0058006A0077003D003D00",
-                  "date": "2027-01-10T00:00:00Z",
+                  "date": "2027-01-10T19:15:00Z",
                   "venue": "diaz-miguel",
                   "home": {
                     "slug": "san-jorge",
@@ -2623,7 +2623,7 @@
               "games": [
                 {
                   "id": "3900750067005500330066007500650044005A007800480038006E003700760033004C0065004B00590051003D003D00",
-                  "date": "2027-01-09T00:00:00Z",
+                  "date": "2027-01-09T12:00:00Z",
                   "venue": "espartales",
                   "home": {
                     "slug": "alcala",
@@ -2631,20 +2631,6 @@
                   },
                   "away": {
                     "slug": "tres-cantos",
-                    "score": null
-                  },
-                  "downloaded": false
-                },
-                {
-                  "id": "32005000640065006F00660063006B0078006C002F0078007400340053006A005700760048003300580077003D003D00",
-                  "date": "2027-01-10T00:00:00Z",
-                  "venue": "canoe",
-                  "home": {
-                    "slug": "canoe",
-                    "score": null
-                  },
-                  "away": {
-                    "slug": "sba-b",
                     "score": null
                   },
                   "downloaded": false
@@ -2659,6 +2645,20 @@
                   },
                   "away": {
                     "slug": "alcobendas",
+                    "score": null
+                  },
+                  "downloaded": false
+                },
+                {
+                  "id": "32005000640065006F00660063006B0078006C002F0078007400340053006A005700760048003300580077003D003D00",
+                  "date": "2027-01-10T13:15:00Z",
+                  "venue": "canoe",
+                  "home": {
+                    "slug": "canoe",
+                    "score": null
+                  },
+                  "away": {
+                    "slug": "sba-b",
                     "score": null
                   },
                   "downloaded": false
